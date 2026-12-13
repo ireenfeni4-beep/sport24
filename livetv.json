@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 13, 2026, 07:20 PM",
+  "last_updated": "Dec 13, 2026, 07:29 PM",
   "event_count": 256,
   "events": {
     "events": [
@@ -229,6 +229,31 @@
         "channels": []
       },
       {
+        "title": "Exeter Chiefs – Connacht",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "exeter-chiefs-connacht",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 13, 2026, 05:14 AM",
+          "end_time_bst": "Dec 13, 2026, 08:14 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Exeter Chiefs",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Connacht",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "World Tour Finals",
         "sport": "Football",
         "sub_category": "Football",
@@ -247,31 +272,6 @@
           },
           "team_b": {
             "name": "World Tour Finals",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "LCC (W) – Neptunas (W)",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "lcc-w-neptunas-w",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 12:19 PM",
-          "end_time_bst": "Dec 13, 2026, 03:19 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "LCC (W)",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Neptunas (W)",
             "logo": null
           }
         },
@@ -2829,31 +2829,6 @@
         "channels": []
       },
       {
-        "title": "Exeter Chiefs – Connacht",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "exeter-chiefs-connacht",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 07:00 PM",
-          "end_time_bst": "Dec 13, 2026, 10:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Exeter Chiefs",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Connacht",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Vilnius – Bruklinas",
         "sport": "Football",
         "sub_category": "Football",
@@ -3387,8 +3362,8 @@
         "slug": "lleida-malaga",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 07:18 PM",
-          "end_time_bst": "Dec 13, 2026, 10:18 PM"
+          "start_time_bst": "Dec 13, 2026, 07:26 PM",
+          "end_time_bst": "Dec 13, 2026, 10:26 PM"
         },
         "teams": {
           "team_a": {
@@ -3422,8 +3397,8 @@
         "slug": "leyma-coruna-baskonia",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 07:18 PM",
-          "end_time_bst": "Dec 13, 2026, 10:18 PM"
+          "start_time_bst": "Dec 13, 2026, 07:26 PM",
+          "end_time_bst": "Dec 13, 2026, 10:26 PM"
         },
         "teams": {
           "team_a": {
@@ -3447,8 +3422,8 @@
         "slug": "bursaspor-esenler-erokspor",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 07:18 PM",
-          "end_time_bst": "Dec 13, 2026, 10:18 PM"
+          "start_time_bst": "Dec 13, 2026, 07:26 PM",
+          "end_time_bst": "Dec 13, 2026, 10:26 PM"
         },
         "teams": {
           "team_a": {
@@ -3472,8 +3447,8 @@
         "slug": "zielona-gora-arka-gdynia",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 07:18 PM",
-          "end_time_bst": "Dec 13, 2026, 10:18 PM"
+          "start_time_bst": "Dec 13, 2026, 07:26 PM",
+          "end_time_bst": "Dec 13, 2026, 10:26 PM"
         },
         "teams": {
           "team_a": {
@@ -3497,8 +3472,8 @@
         "slug": "cadi-la-seu-w-zaragoza-w",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 07:18 PM",
-          "end_time_bst": "Dec 13, 2026, 10:18 PM"
+          "start_time_bst": "Dec 13, 2026, 07:26 PM",
+          "end_time_bst": "Dec 13, 2026, 10:26 PM"
         },
         "teams": {
           "team_a": {
@@ -3522,8 +3497,8 @@
         "slug": "celta-w-spar-girona-w",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 07:18 PM",
-          "end_time_bst": "Dec 13, 2026, 10:18 PM"
+          "start_time_bst": "Dec 13, 2026, 07:26 PM",
+          "end_time_bst": "Dec 13, 2026, 10:26 PM"
         },
         "teams": {
           "team_a": {
@@ -3547,8 +3522,8 @@
         "slug": "shenzhen-leopards-xinjiang-flying-tigers",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 07:18 PM",
-          "end_time_bst": "Dec 13, 2026, 10:18 PM"
+          "start_time_bst": "Dec 13, 2026, 07:26 PM",
+          "end_time_bst": "Dec 13, 2026, 10:26 PM"
         },
         "teams": {
           "team_a": {
@@ -3572,8 +3547,8 @@
         "slug": "shanxi-loongs-qingdao-eagles",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 07:18 PM",
-          "end_time_bst": "Dec 13, 2026, 10:18 PM"
+          "start_time_bst": "Dec 13, 2026, 07:26 PM",
+          "end_time_bst": "Dec 13, 2026, 10:26 PM"
         },
         "teams": {
           "team_a": {
@@ -3597,8 +3572,8 @@
         "slug": "ningbo-rockets-shandong-kirin",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 07:18 PM",
-          "end_time_bst": "Dec 13, 2026, 10:18 PM"
+          "start_time_bst": "Dec 13, 2026, 07:26 PM",
+          "end_time_bst": "Dec 13, 2026, 10:26 PM"
         },
         "teams": {
           "team_a": {
@@ -3622,8 +3597,8 @@
         "slug": "nanjing-monkey-kings-shanghai-sharks",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 07:18 PM",
-          "end_time_bst": "Dec 13, 2026, 10:18 PM"
+          "start_time_bst": "Dec 13, 2026, 07:26 PM",
+          "end_time_bst": "Dec 13, 2026, 10:26 PM"
         },
         "teams": {
           "team_a": {
@@ -3647,8 +3622,8 @@
         "slug": "tft-skopje-pelister",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 07:18 PM",
-          "end_time_bst": "Dec 13, 2026, 10:18 PM"
+          "start_time_bst": "Dec 13, 2026, 07:26 PM",
+          "end_time_bst": "Dec 13, 2026, 10:26 PM"
         },
         "teams": {
           "team_a": {
@@ -3672,8 +3647,8 @@
         "slug": "manchester-w-oaklands-wolves-w",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 07:18 PM",
-          "end_time_bst": "Dec 13, 2026, 10:18 PM"
+          "start_time_bst": "Dec 13, 2026, 07:26 PM",
+          "end_time_bst": "Dec 13, 2026, 10:26 PM"
         },
         "teams": {
           "team_a": {
@@ -4050,7 +4025,7 @@
           {
             "channel_name": "Stream #1",
             "stream_type": "HLS",
-            "url": "https://embedded.slevel.ru/translations/ZWMyNTY4YzhmOWU1ZWM4NGVjYzI5YTRkZDUxYmI2YTk6NDU0MTIyMDoyNzo6/playlist3.m3u8?sign=MTc5NzE3NTIyMTo5NjgwZmFkMTdhMzQwYmUxZmRiMmI5OTI1ODIzZmQ1ZTZiOTlmZTk5",
+            "url": "https://embedded.slevel.ru/translations/ZWMyNTY4YzhmOWU1ZWM4NGVjYzI5YTRkZDUxYmI2YTk6NDU0MTIyMDoyNzo6/playlist3.m3u8?sign=MTc5NzE3NTcyMDo0MjJjM2FjZTI5OWY2YmFiOTQ0Yjc5MzBkOGY3MmE1OWUwOWFkNDA2",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -4085,7 +4060,7 @@
           {
             "channel_name": "Stream #1",
             "stream_type": "HLS",
-            "url": "https://embedded.slevel.ru/translations/YmEwZDYzZGI0NWJlY2NhOWIzNTc2Y2VhZjJlYjZiZjI6NDU0MTIyMToyNzo6/playlist3.m3u8?sign=MTc5NzE3NTIyMzo0ZDU5MjkxNjk1MDM3MTRlNTEwYTQ1ODgwNzU1YjU4YzRjNDA2YjI1",
+            "url": "https://embedded.slevel.ru/translations/YmEwZDYzZGI0NWJlY2NhOWIzNTc2Y2VhZjJlYjZiZjI6NDU0MTIyMToyNzo6/playlist3.m3u8?sign=MTc5NzE3NTcyMDo5NDVlM2QwNzc2YjU2MDE5Y2Q0OTg3YzBkYzQzZDFiNjFkMGFkZmEw",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -5769,31 +5744,6 @@
         "channels": []
       },
       {
-        "title": "Slovan Bratislava – Siroki",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "slovan-bratislava-siroki",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 11:10 PM",
-          "end_time_bst": "Dec 14, 2026, 02:10 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Slovan Bratislava",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Siroki",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Amsterdam – Eindhoven",
         "sport": "Football",
         "sub_category": "Football",
@@ -6487,6 +6437,56 @@
           },
           "team_b": {
             "name": "World Championships",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "LCC (W) – Neptunas (W)",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "lcc-w-neptunas-w",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 14, 2026, 01:29 AM",
+          "end_time_bst": "Dec 14, 2026, 04:29 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "LCC (W)",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Neptunas (W)",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Slovan Bratislava – Siroki",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "slovan-bratislava-siroki",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 14, 2026, 03:17 AM",
+          "end_time_bst": "Dec 14, 2026, 06:17 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Slovan Bratislava",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Siroki",
             "logo": null
           }
         },
