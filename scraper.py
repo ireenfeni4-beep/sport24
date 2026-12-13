@@ -16,9 +16,7 @@ from selectolax.lexbor import LexborHTMLParser as HTMLParser
 ROOT_DIR = Path(__file__).resolve().parent
 
 BASE_URL = "https://livetv.sx"
-ALT_MIRRORS = ["https://livetv.sx", "https://livetv937.me", "https://livetv.ru"]
 MAIN_UPCOMING_PATH = "/enx/allupcoming/"
-
 TAG = "LIVETV"
 
 JSON_OUTPUT = ROOT_DIR / "livetv.json"
@@ -32,7 +30,7 @@ STREAM_UA = (
     "Chrome/120.0.0.0 Safari/537.36"
 )
 
-HTTP_SEMAPHORE = asyncio.Semaphore(6)
+HTTP_SEMAPHORE = asyncio.Semaphore(5)
 BST_TZ = ZoneInfo("Asia/Dhaka")
 CET_TZ = ZoneInfo("Europe/Berlin")
 
@@ -99,6 +97,7 @@ def parse_livetv_time(time_str: str) -> datetime:
     return datetime.now(timezone.utc)
 
 def calculate_match_status(start_dt: datetime, is_live_site: bool, early_minutes: int = 15) -> str:
+    """১৫ মিনিট আগে LIVE হবে"""
     if is_live_site:
         return "LIVE"
 
@@ -111,37 +110,29 @@ def calculate_match_status(start_dt: datetime, is_live_site: bool, early_minutes
     return "LIVE"
 
 def extract_m3u8_links(text: str, base_url: str = "") -> list[str]:
-    """টোকেনসহ m3u8 লিংক এক্সট্রাক্ট করে"""
     found = []
     if not text:
         return found
     clean_text = html.unescape(text).replace(r"\/", "/")
 
-    # ১. azplay / টোকেনযুক্ত m3u8 লিংক (যেমন: index.m3u8?cst=...)
+    # ২ নম্বর স্ক্রিনশটের azplay / টোকেনযুক্ত m3u8 লিংক
     for m in re.findall(r'(https?://[a-zA-Z0-9_\-\.]+(?::\d+)?/[^\s"\'<>\\]*?\.m3u8(?:\?[^\s"\'<>\\]+)?)', clean_text):
         link = m.strip("\"' ")
         if link not in found:
             found.append(link)
 
-    # ২. Clappr, videojs বা প্লেয়ার স্ক্রিপ্ট সোর্স
+    # সাধারণ সোর্স কনফিগ
     for m in re.findall(r'(?:file|source|src|url)\s*[:=]\s*["\'](https?://[^"\']+\.m3u8(?:\?[^"\']*)?)["\']', clean_text, re.IGNORECASE):
         link = m.strip("\"' ")
         if link not in found:
             found.append(link)
 
-    # ৩. রিলেটিভ লিংক থাকলে
-    if not found and base_url:
-        for m in re.findall(r'["\'](/hls/[^"\'\s]+\.m3u8(?:\?[^"\'\s]*)?)["\']', clean_text):
-            link = urljoin(base_url, m.strip("\"' "))
-            if link not in found:
-                found.append(link)
-
     return found
 
 async def resolve_webplayer_deep(client: httpx.AsyncClient, player_url: str, base_site: str) -> list[str]:
     """
-    webplayer2.php -> emb.tvp59.xyz/p2p/?id=... -> index.m3u8?cst=...
-    গভীর চেইন রেজোলিউশন
+    ৩ নম্বর ও ২ নম্বর স্ক্রিনশট অনুযায়ী রেজোলিউশন:
+    /export/webplayer.iframe.php -> emb.tvpXX.xyz/p2p/?id=... -> index.m3u8?cst=...
     """
     streams = []
     visited = set()
@@ -175,7 +166,6 @@ async def resolve_webplayer_deep(client: httpx.AsyncClient, player_url: str, bas
             for iframe in soup.css("iframe"):
                 src = iframe.attributes.get("src", "")
                 if src and not src.startswith("javascript:") and not src.startswith("about:"):
-                    # ডাবল স্ল্যাশ ঠিক করা
                     if src.startswith("//"):
                         inner_url = "https:" + src
                     else:
@@ -190,7 +180,9 @@ async def resolve_webplayer_deep(client: httpx.AsyncClient, player_url: str, bas
     return list(dict.fromkeys(streams))
 
 async def resolve_event_streams(client: httpx.AsyncClient, event_url: str, base_site: str) -> list[str]:
-    """ইভেন্ট পেজে থাকা webplayer2 লিঙ্কগুলো পার্স করে স্ট্রিম সংগ্রহ করা"""
+    """
+    ৩ নম্বর স্ক্রিনশটের আসল পাথ /export/webplayer.iframe.php পার্স করা
+    """
     async with HTTP_SEMAPHORE:
         stream_urls = []
         try:
@@ -202,30 +194,24 @@ async def resolve_event_streams(client: httpx.AsyncClient, event_url: str, base_
             raw_html = resp.text
             player_links = []
 
-            # ১. স্ক্রিনশট ৩ এ পাওয়া show_webplayer(...) ফাংশনের প্যারামিটার থেকে লিঙ্ক তৈরি
-            # show_webplayer('tvope', '271566', 729532854, 3099395, 1451, 1, 'en')
-            for m in re.finditer(r"show_webplayer\(\s*['\"]([^'\"]+)['\"]\s*,\s*['\"]?(\d+)['\"]?\s*,\s*(\d+)\s*,\s*(\d+)", raw_html):
-                t, c, eid, lid = m.group(1), m.group(2), m.group(3), m.group(4)
-                target = f"{base_site}/webplayer2.php?t={t}&c={c}&lang=en&eid={eid}&lid={lid}"
+            # ৩ নম্বর স্ক্রিনশটের আসল ইউআরএল প্যাটার্ন:
+            # /export/webplayer.iframe.php?t=tvope&c=271566&lang=en&eid=729532854&lid=3099395&ci=1451&si=1
+            for m in re.finditer(r"show_webplayer\(\s*['\"]([^'\"]+)['\"]\s*,\s*['\"]?(\d+)['\"]?\s*,\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)", raw_html):
+                t, c, eid, lid, ci, si = m.group(1), m.group(2), m.group(3), m.group(4), m.group(5), m.group(6)
+                target = f"{base_site}/export/webplayer.iframe.php?t={t}&c={c}&lang=en&eid={eid}&lid={lid}&ci={ci}&si={si}"
                 if target not in player_links:
                     player_links.append(target)
 
-            # ২. ৩ নম্বর স্ক্রিনশটের href="//webplayer2.php?..." ফিক্স করা
-            for href in re.findall(r'href=["\'](//webplayer\d?\.php\?[^"\']+)["\']', raw_html):
-                clean_link = "https:" + href  # // এর আগে https: যোগ করা
+            # সরাসরি href এ থাকা webplayer.iframe.php অথবা webplayer2.php খোঁজা
+            for href in re.findall(r'href=["\']([^"\']*webplayer(?:\.iframe)?\d?\.php\?[^"\']+)["\']', raw_html):
+                if href.startswith("//"):
+                    clean_link = "https:" + href
+                else:
+                    clean_link = urljoin(str(resp.url), href)
                 if clean_link not in player_links:
                     player_links.append(clean_link)
 
-            # ৩. সাধারণ webplayer.php লিঙ্ক খোঁজা
-            for a_href in re.findall(r'["\']([^"\']*webplayer\d?\.php\?[^"\']+)["\']', raw_html):
-                if a_href.startswith("//"):
-                    full_link = "https:" + a_href
-                else:
-                    full_link = urljoin(str(resp.url), a_href)
-                if full_link not in player_links:
-                    player_links.append(full_link)
-
-            # সংগৃহীত প্লেয়ার লিঙ্ক থেকে টোকেনসহ আসল m3u8 এক্সট্রাক্ট করা
+            # সংগৃহীত প্লেয়ার লিঙ্ক থেকে টোকেনসহ m3u8 নিয়ে আসা
             for pl_url in player_links[:4]:
                 found = await resolve_webplayer_deep(client, pl_url, base_site)
                 if found:
@@ -240,70 +226,67 @@ async def resolve_event_streams(client: httpx.AsyncClient, event_url: str, base_
 
 async def fetch_livetv_events(client: httpx.AsyncClient) -> tuple[str, list[ScrapedMatch]]:
     matches = []
-    active_base = BASE_URL
+    url = f"{BASE_URL}{MAIN_UPCOMING_PATH}"
+    
+    try:
+        log.info(f"Connecting to LiveTV: {url}")
+        resp = await client.get(url, headers={"User-Agent": STREAM_UA}, follow_redirects=True, timeout=15.0)
+        if resp.status_code == 200 and "/eventinfo/" in resp.text:
+            active_base = f"{resp.url.scheme}://{resp.url.netloc}"
+            soup = HTMLParser(resp.content)
 
-    for mirror in ALT_MIRRORS:
-        url = f"{mirror}{MAIN_UPCOMING_PATH}"
-        try:
-            log.info(f"Connecting to LiveTV: {url}")
-            resp = await client.get(url, headers={"User-Agent": STREAM_UA}, follow_redirects=True, timeout=15.0)
-            if resp.status_code == 200 and "/eventinfo/" in resp.text:
-                active_base = f"{resp.url.scheme}://{resp.url.netloc}"
-                soup = HTMLParser(resp.content)
+            event_links = soup.css("a[href*='/eventinfo/']")
+            seen_events = set()
 
-                event_links = soup.css("a[href*='/eventinfo/']")
-                seen_events = set()
+            for a in event_links:
+                href = a.attributes.get("href", "")
+                if not href or href in seen_events:
+                    continue
 
-                for a in event_links:
-                    href = a.attributes.get("href", "")
-                    if not href or href in seen_events:
-                        continue
+                full_event_url = urljoin(active_base, href)
+                title = cleanup_text(a.text())
 
-                    full_event_url = urljoin(active_base, href)
-                    title = cleanup_text(a.text())
+                if not title or len(title) < 3 or "more" in title.lower():
+                    continue
 
-                    if not title or len(title) < 3 or "more" in title.lower():
-                        continue
+                seen_events.add(href)
 
-                    seen_events.add(href)
+                row = a.parent
+                while row and row.tag not in ("tr", "table", "div"):
+                    row = row.parent
 
-                    row = a.parent
-                    while row and row.tag not in ("tr", "table", "div"):
-                        row = row.parent
+                row_text = row.text() if row else ""
+                is_live = bool(a.attributes.get("class") == "live" or "live" in a.attributes.get("class", "").lower() or "LIVE" in row_text)
 
-                    row_text = row.text() if row else ""
-                    is_live = bool(a.attributes.get("class") == "live" or "live" in a.attributes.get("class", "").lower() or "LIVE" in row_text)
+                sport = "Football"
+                if row:
+                    sport_img = row.css_first("img[src*='sports/']")
+                    if sport_img:
+                        sport_id = re.search(r'sports/(\d+)', sport_img.attributes.get("src", ""))
+                        sport_map = {"1": "Football", "2": "Ice Hockey", "3": "Basketball", "4": "Tennis", "5": "Volleyball", "6": "Handball"}
+                        if sport_id:
+                            sport = sport_map.get(sport_id.group(1), "Sports")
 
-                    sport = "Football"
-                    if row:
-                        sport_img = row.css_first("img[src*='sports/']")
-                        if sport_img:
-                            sport_id = re.search(r'sports/(\d+)', sport_img.attributes.get("src", ""))
-                            sport_map = {"1": "Football", "2": "Ice Hockey", "3": "Basketball", "4": "Tennis", "5": "Volleyball", "6": "Handball"}
-                            if sport_id:
-                                sport = sport_map.get(sport_id.group(1), "Sports")
+                start_dt = parse_livetv_time(row_text)
+                team_a, team_b = parse_teams(title)
 
-                    start_dt = parse_livetv_time(row_text)
-                    team_a, team_b = parse_teams(title)
+                matches.append(ScrapedMatch(
+                    sport=sport,
+                    title=title,
+                    event_url=full_event_url,
+                    start_dt=start_dt,
+                    is_live_site=is_live,
+                    team_a_name=team_a,
+                    team_b_name=team_b
+                ))
 
-                    matches.append(ScrapedMatch(
-                        sport=sport,
-                        title=title,
-                        event_url=full_event_url,
-                        start_dt=start_dt,
-                        is_live_site=is_live,
-                        team_a_name=team_a,
-                        team_b_name=team_b
-                    ))
+            log.info(f"Successfully loaded {len(matches)} matches from {active_base}")
+            return active_base, matches
 
-                if matches:
-                    log.info(f"Successfully loaded {len(matches)} matches from {active_base}")
-                    return active_base, matches
+    except Exception as e:
+        log.error(f"Failed to fetch LiveTV: {e}")
 
-        except Exception as e:
-            log.warning(f"Failed to fetch from {mirror}: {e}")
-
-    return active_base, matches
+    return BASE_URL, matches
 
 async def main():
     log.info("Starting LiveTV.sx Playlist Generator...")
@@ -313,7 +296,7 @@ async def main():
             log.warning("No matches found from LiveTV.sx!")
             return
 
-        # লাইভ ম্যাচগুলোর স্ট্রিম সংগ্রহ
+        # শুধুমাত্র যে ম্যাচগুলো প্রকৃত অর্থে LIVE চলছে সেগুলোর লিঙ্ক প্রসেস করা
         live_matches = [
             m for m in matches 
             if calculate_match_status(m.start_dt, m.is_live_site, early_minutes=15) == "LIVE"
@@ -401,7 +384,7 @@ async def main():
 
         M3U_OUTPUT.write_text("\n".join(m3u_lines) + "\n", encoding="utf-8")
 
-        log.info(f"Done! Successfully generated {len(final_playlist)} matches and {stream_count} active streams in {M3U_OUTPUT.name}.")
+        log.info(f"Done! Saved {len(final_playlist)} matches and {stream_count} active streams in {M3U_OUTPUT.name}.")
 
 if __name__ == "__main__":
     asyncio.run(main())
