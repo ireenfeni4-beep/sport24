@@ -1,16 +1,4 @@
 #EXTM3U
-#EXTINF:-1 group-title="Football", ZTE – Honved | Stream #1
-https://edge.wedd48c.top/premium265/index.m3u8
-#EXTINF:-1 group-title="Football", Anderlecht – Charleroi | Stream #1
-https://edge.wedd48c.top/premium68/index.m3u8
-#EXTINF:-1 group-title="Football", Tallon Griekspoor – Alexander Blockx | Stream #1
-https://edge.wedd48c.top/premium40/index.m3u8
-#EXTINF:-1 group-title="Football", Balikesirspor – Karsiyaka | Stream #1
-https://edge.wedd48c.top/premium10/index.m3u8
-#EXTINF:-1 group-title="Football", Russia 25 – Kazakhstan | Stream #1
-https://hlsplayers.pages.dev/player2?url=https://edge52.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5.smil/playlist.m3u8
-#EXTINF:-1 group-title="Football", Xamax – Wil | Stream #1
-https://edge.wedd48c.top/premium153/index.m3u8
 #EXTINF:-1 group-title="Football", Felix Auger-Aliassime – Ugo Humbert | Stream #1
 https://edge.wedd48c.top/premium40/index.m3u8
 #EXTINF:-1 group-title="Football", Pergolettese – Desenzano Calvina | Stream #1
@@ -23,11 +11,53 @@ https://edge.wedd48c.top/premium172/index.m3u8
 https://edge.wedd48c.top/premium872/index.m3u8
 #EXTINF:-1 group-title="Football", Potenza – Giugliano | Stream #1
 https://edge.wedd48c.top/premium872/index.m3u8
+#EXTINF:-1 group-title="Football", AGF – Brabrand | Stream #1
+https://edge.wedd48c.top/premium806/index.m3u8
+#EXTINF:-1 group-title="Football", Virtus Entella – Arezzo | Stream #1
+https://edge.wedd48c.top/premium108/index.m3u8
+#EXTINF:-1 group-title="Football", Cremonese – Carrarese | Stream #1
+https://edge.wedd48c.top/premium109/index.m3u8
+#EXTINF:-1 group-title="Football", Simulcast | Stream #1
+https://edge.wedd48c.top/premium107/index.m3u8
 #EXTINF:-1 group-title="Football", Ryazan – Rubin Tyumen | Stream #1
-https://embedded.slevel.ru/translations/ZWMyNTY4YzhmOWU1ZWM4NGVjYzI5YTRkZDUxYmI2YTk6NDU0MTIyMDoyNzo6/playlist3.m3u8?sign=MTc5NzE3NzU3MzoxNDgzODA2NWJmYzFlNDIzNDg2YTg4OGU5YWIzZjMwZGJmZWY5MDdm
+https://embedded.slevel.ru/translations/ZWMyNTY4YzhmOWU1ZWM4NGVjYzI5YTRkZDUxYmI2YTk6NDU0MTIyMDoyNzo6/playlist3.m3u8?sign=MTc5NzE4MTQ2MjowZWYyOThlZWEyYzFiZTQ0ODc4ODAyMmMyYmQ5NTE3OWEzYmVjZmFi
 #EXTINF:-1 group-title="Football", SKA-VMF – Toros | Stream #1
-https://embedded.slevel.ru/translations/YmEwZDYzZGI0NWJlY2NhOWIzNTc2Y2VhZjJlYjZiZjI6NDU0MTIyMToyNzo6/playlist3.m3u8?sign=MTc5NzE3NzU3Mzo4NWU0ODViNjZkMGJmYTY3NTc4YjgyZTFlNjlkMTAwMTQ0ZWYzOTdj
+https://embedded.slevel.ru/translations/YmEwZDYzZGI0NWJlY2NhOWIzNTc2Y2VhZjJlYjZiZjI6NDU0MTIyMToyNzo6/playlist3.m3u8?sign=MTc5NzE4MTQ2MjplMGEyNTFmM2ZjMzc1MGUxNDUxOTMxNjdjNmRjMWY1MjE3NjVkOTY0
+#EXTINF:-1 group-title="Football", Zeljeznicar – Radnik Bijeljina | Stream #1
+https://edge.wedd48c.top/premium6/index.m3u8
+#EXTINF:-1 group-title="Football", Gwardia Opole – KPR Legionowo | Stream #1
+https://edge.wedd48c.top/premium50/index.m3u8
+#EXTINF:-1 group-title="Football", Wetzlar – Flensburg | Stream #1
+https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/bitrate_4.m3u8
+#EXTINF:-1 group-title="Football", Ryazan – Rubin Tyumen | Stream #1
+https://embedded.slevel.ru/translations/ZWMyNTY4YzhmOWU1ZWM4NGVjYzI5YTRkZDUxYmI2YTk6NDU0MTIyMDoyNzo6/playlist3.m3u8?sign=MTc5NzE4MTU2NDpmYThkNGQ2NmZlMTc5ODM2NDUwMDM3NmI2N2M0YWY1NjJjMDIwYjJh
+#EXTINF:-1 group-title="Football", SKA-VMF – Toros | Stream #1
+https://embedded.slevel.ru/translations/YmEwZDYzZGI0NWJlY2NhOWIzNTc2Y2VhZjJlYjZiZjI6NDU0MTIyMToyNzo6/playlist3.m3u8?sign=MTc5NzE4MTU2NjpjOTJkMjM3MDIzZDc4Yjc5ZjUwZDY4NzhkYjAzOTIwZWI2YTNiNTQy
+#EXTINF:-1 group-title="Football", Al-Sulaibikhat – Tadhamon | Stream #1
+https://edge.wedd48c.top/premium24/index.m3u8
 #EXTINF:-1 group-title="Football", Brandon Nakashima – Holger Vitus Nodskov Rune | Stream #1
 https://edge.wedd48c.top/premium40/index.m3u8
-#EXTINF:-1 group-title="Football", Dubai Capitals – MI Emirates | Stream #1
-https://edge.wedd48c.top/premium598/index.m3u8
+#EXTINF:-1 group-title="Football", MTK – Debrecen | Stream #1
+https://edge.wedd48c.top/premium265/index.m3u8
+#EXTINF:-1 group-title="Football", Brugge – Westerlo | Stream #1
+https://edge.wedd48c.top/premium55/index.m3u8
+#EXTINF:-1 group-title="Football", Dender EH – Lierse | Stream #1
+https://edge.wedd48c.top/premium59/index.m3u8
+#EXTINF:-1 group-title="Football", Espanyol (W) – Sevilla (W) | Stream #1
+https://edge.wedd48c.top/premium448/index.m3u8
+#EXTINF:-1 group-title="Football", Martin – Detva | Stream #1
+https://cdn.hdm1.net/SPORT2CZ/index.m3u8?token=U1BPUlQyQ1p8bm9fY2hlY2tfaXB8MTc5NzE3NDU5NA==.da96d0123d01c0ade878aa2c9971561ab55631cffe872907aa6409d8b0dd3421
+#EXTINF:-1 group-title="Football", Marina Kastela (W) – Brda (W) | Stream #1
+https://edge.wedd48c.top/premium780/index.m3u8
+#EXTINF:-1 group-title="Football", Sporting (W) – Fiaes (W) | Stream #1
+https://edge.wedd48c.top/premium716/index.m3u8
+#EXTINF:-1 group-title="Football", Bourges (W) – BLMA Montpellier (W) | Stream #1
+https://edge.wedd48c.top/premium965/index.m3u8
+#EXTINF:-1 group-title="Football", Granada – Girona | Stream #1
+https://edge.wedd48c.top/premium539/index.m3u8
+#EXTINF:-1 group-title="Football", Andrey Rublev – Leo Borg | Stream #1
+https://edge.wedd48c.top/premium40/index.m3u8
+#EXTINF:-1 group-title="Football", European Championship | Stream #1
+https://edge.wedd48c.top/premium882/index.m3u8
+#EXTINF:-1 group-title="Football", Wetzlar – Flensburg | Stream #1
+https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/bitrate_4.m3u8
