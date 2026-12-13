@@ -6,7 +6,7 @@ import re
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlsplit
 from zoneinfo import ZoneInfo
 
 import httpx
@@ -97,7 +97,6 @@ def parse_livetv_time(time_str: str) -> datetime:
     return datetime.now(timezone.utc)
 
 def calculate_match_status(start_dt: datetime, is_live_site: bool, early_minutes: int = 15) -> str:
-    """১৫ মিনিট আগে LIVE হবে"""
     if is_live_site:
         return "LIVE"
 
@@ -115,13 +114,13 @@ def extract_m3u8_links(text: str, base_url: str = "") -> list[str]:
         return found
     clean_text = html.unescape(text).replace(r"\/", "/")
 
-    # ২ নম্বর স্ক্রিনশটের azplay / টোকেনযুক্ত m3u8 লিংক
+    # azplay / টোকেনযুক্ত m3u8 লিংক
     for m in re.findall(r'(https?://[a-zA-Z0-9_\-\.]+(?::\d+)?/[^\s"\'<>\\]*?\.m3u8(?:\?[^\s"\'<>\\]+)?)', clean_text):
         link = m.strip("\"' ")
         if link not in found:
             found.append(link)
 
-    # সাধারণ সোর্স কনফিগ
+    # প্লেয়ার সোর্স লিংক
     for m in re.findall(r'(?:file|source|src|url)\s*[:=]\s*["\'](https?://[^"\']+\.m3u8(?:\?[^"\']*)?)["\']', clean_text, re.IGNORECASE):
         link = m.strip("\"' ")
         if link not in found:
@@ -131,8 +130,8 @@ def extract_m3u8_links(text: str, base_url: str = "") -> list[str]:
 
 async def resolve_webplayer_deep(client: httpx.AsyncClient, player_url: str, base_site: str) -> list[str]:
     """
-    ৩ নম্বর ও ২ নম্বর স্ক্রিনশট অনুযায়ী রেজোলিউশন:
-    /export/webplayer.iframe.php -> emb.tvpXX.xyz/p2p/?id=... -> index.m3u8?cst=...
+    স্ক্রিনশট ১ ও ৩ অনুযায়ী:
+    webplayer.iframe.php -> emb.tvpXX.xyz/p2p/?id=... -> aXX.azplay.../index.m3u8?cst=...
     """
     streams = []
     visited = set()
@@ -161,7 +160,6 @@ async def resolve_webplayer_deep(client: httpx.AsyncClient, player_url: str, bas
                 streams.extend(found_m3u8)
                 break
 
-            # আইফ্রেম খোঁজা
             soup = HTMLParser(resp.content)
             for iframe in soup.css("iframe"):
                 src = iframe.attributes.get("src", "")
@@ -180,9 +178,6 @@ async def resolve_webplayer_deep(client: httpx.AsyncClient, player_url: str, bas
     return list(dict.fromkeys(streams))
 
 async def resolve_event_streams(client: httpx.AsyncClient, event_url: str, base_site: str) -> list[str]:
-    """
-    ৩ নম্বর স্ক্রিনশটের আসল পাথ /export/webplayer.iframe.php পার্স করা
-    """
     async with HTTP_SEMAPHORE:
         stream_urls = []
         try:
@@ -194,7 +189,7 @@ async def resolve_event_streams(client: httpx.AsyncClient, event_url: str, base_
             raw_html = resp.text
             player_links = []
 
-            # ৩ নম্বর স্ক্রিনশটের আসল ইউআরএল প্যাটার্ন:
+            # ১. স্ক্রিনশট ১ এর আসল প্লেয়ার আইফ্রেম লিঙ্ক তৈরি:
             # /export/webplayer.iframe.php?t=tvope&c=271566&lang=en&eid=729532854&lid=3099395&ci=1451&si=1
             for m in re.finditer(r"show_webplayer\(\s*['\"]([^'\"]+)['\"]\s*,\s*['\"]?(\d+)['\"]?\s*,\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)", raw_html):
                 t, c, eid, lid, ci, si = m.group(1), m.group(2), m.group(3), m.group(4), m.group(5), m.group(6)
@@ -202,8 +197,17 @@ async def resolve_event_streams(client: httpx.AsyncClient, event_url: str, base_
                 if target not in player_links:
                     player_links.append(target)
 
-            # সরাসরি href এ থাকা webplayer.iframe.php অথবা webplayer2.php খোঁজা
-            for href in re.findall(r'href=["\']([^"\']*webplayer(?:\.iframe)?\d?\.php\?[^"\']+)["\']', raw_html):
+            # ২. পেজে কোনো iframe src="/export/webplayer.iframe.php..." থাকলে তা সংগ্রহ
+            for href in re.findall(r'src=["\']([^"\']*webplayer\.iframe\.php\?[^"\']+)["\']', raw_html):
+                if href.startswith("//"):
+                    clean_link = "https:" + href
+                else:
+                    clean_link = urljoin(str(resp.url), href)
+                if clean_link not in player_links:
+                    player_links.append(clean_link)
+
+            # ৩. সাধারণ webplayer2.php লিঙ্ক খোঁজা
+            for href in re.findall(r'href=["\']([^"\']*webplayer\d?\.php\?[^"\']+)["\']', raw_html):
                 if href.startswith("//"):
                     clean_link = "https:" + href
                 else:
@@ -212,11 +216,11 @@ async def resolve_event_streams(client: httpx.AsyncClient, event_url: str, base_
                     player_links.append(clean_link)
 
             # সংগৃহীত প্লেয়ার লিঙ্ক থেকে টোকেনসহ m3u8 নিয়ে আসা
-            for pl_url in player_links[:4]:
+            for pl_url in player_links[:3]:
                 found = await resolve_webplayer_deep(client, pl_url, base_site)
                 if found:
                     stream_urls.extend(found)
-                    if len(stream_urls) >= 2:
+                    if len(stream_urls) >= 1:
                         break
 
         except Exception as e:
@@ -226,13 +230,16 @@ async def resolve_event_streams(client: httpx.AsyncClient, event_url: str, base_
 
 async def fetch_livetv_events(client: httpx.AsyncClient) -> tuple[str, list[ScrapedMatch]]:
     matches = []
-    url = f"{BASE_URL}{MAIN_UPCOMING_PATH}"
+    # পরিষ্কার স্ট্রিং ইউআরএল নিশ্চিত করা (যাতে কোনো b' ' বাইট না থাকে)
+    clean_base = "https://livetv.sx"
+    url = f"{clean_base}{MAIN_UPCOMING_PATH}"
     
     try:
         log.info(f"Connecting to LiveTV: {url}")
         resp = await client.get(url, headers={"User-Agent": STREAM_UA}, follow_redirects=True, timeout=15.0)
         if resp.status_code == 200 and "/eventinfo/" in resp.text:
-            active_base = f"{resp.url.scheme}://{resp.url.netloc}"
+            parts = urlsplit(str(resp.url))
+            active_base = f"{parts.scheme}://{parts.netloc}"
             soup = HTMLParser(resp.content)
 
             event_links = soup.css("a[href*='/eventinfo/']")
@@ -286,7 +293,7 @@ async def fetch_livetv_events(client: httpx.AsyncClient) -> tuple[str, list[Scra
     except Exception as e:
         log.error(f"Failed to fetch LiveTV: {e}")
 
-    return BASE_URL, matches
+    return clean_base, matches
 
 async def main():
     log.info("Starting LiveTV.sx Playlist Generator...")
@@ -296,7 +303,7 @@ async def main():
             log.warning("No matches found from LiveTV.sx!")
             return
 
-        # শুধুমাত্র যে ম্যাচগুলো প্রকৃত অর্থে LIVE চলছে সেগুলোর লিঙ্ক প্রসেস করা
+        # লাইভ ম্যাচগুলোর স্ট্রিম সংগ্রহ
         live_matches = [
             m for m in matches 
             if calculate_match_status(m.start_dt, m.is_live_site, early_minutes=15) == "LIVE"
@@ -384,7 +391,7 @@ async def main():
 
         M3U_OUTPUT.write_text("\n".join(m3u_lines) + "\n", encoding="utf-8")
 
-        log.info(f"Done! Saved {len(final_playlist)} matches and {stream_count} active streams in {M3U_OUTPUT.name}.")
+        log.info(f"Done! Successfully generated {len(final_playlist)} matches and {stream_count} active streams in {M3U_OUTPUT.name}.")
 
 if __name__ == "__main__":
     asyncio.run(main())
