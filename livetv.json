@@ -1,6 +1,6 @@
 {
-  "last_updated": "Dec 13, 2026, 07:10 PM",
-  "event_count": 255,
+  "last_updated": "Dec 13, 2026, 07:20 PM",
+  "event_count": 256,
   "events": {
     "events": [
       {
@@ -262,8 +262,8 @@
         "slug": "lcc-w-neptunas-w",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 08:13 AM",
-          "end_time_bst": "Dec 13, 2026, 11:13 AM"
+          "start_time_bst": "Dec 13, 2026, 12:19 PM",
+          "end_time_bst": "Dec 13, 2026, 03:19 PM"
         },
         "teams": {
           "team_a": {
@@ -347,31 +347,6 @@
           },
           "team_b": {
             "name": "Sri Lanka",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Czech Republic – Sweden",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "czech-republic-sweden",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 04:45 PM",
-          "end_time_bst": "Dec 13, 2026, 07:45 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Czech Republic",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Sweden",
             "logo": null
           }
         },
@@ -1251,7 +1226,17 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://edge.wedd48c.top/premium886/index.m3u8",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          }
+        ]
       },
       {
         "title": "Juventus NG U-23 – Folgore Caratese",
@@ -1602,31 +1587,6 @@
           },
           "team_b": {
             "name": "Borac Banja Luka",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Crvena Zvezda – Borac",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "crvena-zvezda-borac",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 06:00 PM",
-          "end_time_bst": "Dec 13, 2026, 09:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Crvena Zvezda",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Borac",
             "logo": null
           }
         },
@@ -2271,7 +2231,17 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://hlsplayers.pages.dev/player2?url=https://edge52.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5.smil/playlist.m3u8",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          }
+        ]
       },
       {
         "title": "Poland U18 (W) – Slovakia U18 (W)",
@@ -2646,7 +2616,17 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://edge.wedd48c.top/premium153/index.m3u8",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          }
+        ]
       },
       {
         "title": "Ingolstadt – Grizzlys Wolfsburg",
@@ -2817,31 +2797,6 @@
           },
           "team_b": {
             "name": "Dragons",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Slovan Bratislava – Siroki",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "slovan-bratislava-siroki",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 07:00 PM",
-          "end_time_bst": "Dec 13, 2026, 10:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Slovan Bratislava",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Siroki",
             "logo": null
           }
         },
@@ -3092,31 +3047,6 @@
           },
           "team_b": {
             "name": "High Touch",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Manchester (W) – Oaklands Wolves (W)",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "manchester-w-oaklands-wolves-w",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 07:00 PM",
-          "end_time_bst": "Dec 13, 2026, 10:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Manchester (W)",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Oaklands Wolves (W)",
             "logo": null
           }
         },
@@ -3424,6 +3354,31 @@
         "channels": []
       },
       {
+        "title": "Al-Zawraa – Newroz",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "al-zawraa-newroz",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 13, 2026, 07:15 PM",
+          "end_time_bst": "Dec 13, 2026, 10:15 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Al-Zawraa",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Newroz",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Lleida – Malaga",
         "sport": "Football",
         "sub_category": "Football",
@@ -3432,8 +3387,8 @@
         "slug": "lleida-malaga",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 07:08 PM",
-          "end_time_bst": "Dec 13, 2026, 10:08 PM"
+          "start_time_bst": "Dec 13, 2026, 07:18 PM",
+          "end_time_bst": "Dec 13, 2026, 10:18 PM"
         },
         "teams": {
           "team_a": {
@@ -3467,8 +3422,8 @@
         "slug": "leyma-coruna-baskonia",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 07:08 PM",
-          "end_time_bst": "Dec 13, 2026, 10:08 PM"
+          "start_time_bst": "Dec 13, 2026, 07:18 PM",
+          "end_time_bst": "Dec 13, 2026, 10:18 PM"
         },
         "teams": {
           "team_a": {
@@ -3492,8 +3447,8 @@
         "slug": "bursaspor-esenler-erokspor",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 07:08 PM",
-          "end_time_bst": "Dec 13, 2026, 10:08 PM"
+          "start_time_bst": "Dec 13, 2026, 07:18 PM",
+          "end_time_bst": "Dec 13, 2026, 10:18 PM"
         },
         "teams": {
           "team_a": {
@@ -3517,8 +3472,8 @@
         "slug": "zielona-gora-arka-gdynia",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 07:08 PM",
-          "end_time_bst": "Dec 13, 2026, 10:08 PM"
+          "start_time_bst": "Dec 13, 2026, 07:18 PM",
+          "end_time_bst": "Dec 13, 2026, 10:18 PM"
         },
         "teams": {
           "team_a": {
@@ -3542,8 +3497,8 @@
         "slug": "cadi-la-seu-w-zaragoza-w",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 07:08 PM",
-          "end_time_bst": "Dec 13, 2026, 10:08 PM"
+          "start_time_bst": "Dec 13, 2026, 07:18 PM",
+          "end_time_bst": "Dec 13, 2026, 10:18 PM"
         },
         "teams": {
           "team_a": {
@@ -3567,8 +3522,8 @@
         "slug": "celta-w-spar-girona-w",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 07:08 PM",
-          "end_time_bst": "Dec 13, 2026, 10:08 PM"
+          "start_time_bst": "Dec 13, 2026, 07:18 PM",
+          "end_time_bst": "Dec 13, 2026, 10:18 PM"
         },
         "teams": {
           "team_a": {
@@ -3592,8 +3547,8 @@
         "slug": "shenzhen-leopards-xinjiang-flying-tigers",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 07:08 PM",
-          "end_time_bst": "Dec 13, 2026, 10:08 PM"
+          "start_time_bst": "Dec 13, 2026, 07:18 PM",
+          "end_time_bst": "Dec 13, 2026, 10:18 PM"
         },
         "teams": {
           "team_a": {
@@ -3617,8 +3572,8 @@
         "slug": "shanxi-loongs-qingdao-eagles",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 07:08 PM",
-          "end_time_bst": "Dec 13, 2026, 10:08 PM"
+          "start_time_bst": "Dec 13, 2026, 07:18 PM",
+          "end_time_bst": "Dec 13, 2026, 10:18 PM"
         },
         "teams": {
           "team_a": {
@@ -3642,8 +3597,8 @@
         "slug": "ningbo-rockets-shandong-kirin",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 07:08 PM",
-          "end_time_bst": "Dec 13, 2026, 10:08 PM"
+          "start_time_bst": "Dec 13, 2026, 07:18 PM",
+          "end_time_bst": "Dec 13, 2026, 10:18 PM"
         },
         "teams": {
           "team_a": {
@@ -3667,8 +3622,8 @@
         "slug": "nanjing-monkey-kings-shanghai-sharks",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 07:08 PM",
-          "end_time_bst": "Dec 13, 2026, 10:08 PM"
+          "start_time_bst": "Dec 13, 2026, 07:18 PM",
+          "end_time_bst": "Dec 13, 2026, 10:18 PM"
         },
         "teams": {
           "team_a": {
@@ -3692,8 +3647,8 @@
         "slug": "tft-skopje-pelister",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 07:08 PM",
-          "end_time_bst": "Dec 13, 2026, 10:08 PM"
+          "start_time_bst": "Dec 13, 2026, 07:18 PM",
+          "end_time_bst": "Dec 13, 2026, 10:18 PM"
         },
         "teams": {
           "team_a": {
@@ -3709,24 +3664,24 @@
         "channels": []
       },
       {
-        "title": "Al-Zawraa – Newroz",
+        "title": "Manchester (W) – Oaklands Wolves (W)",
         "sport": "Football",
         "sub_category": "Football",
         "status": "LIVE",
         "is_hot": true,
-        "slug": "al-zawraa-newroz",
+        "slug": "manchester-w-oaklands-wolves-w",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 07:15 PM",
-          "end_time_bst": "Dec 13, 2026, 10:15 PM"
+          "start_time_bst": "Dec 13, 2026, 07:18 PM",
+          "end_time_bst": "Dec 13, 2026, 10:18 PM"
         },
         "teams": {
           "team_a": {
-            "name": "Al-Zawraa",
+            "name": "Manchester (W)",
             "logo": null
           },
           "team_b": {
-            "name": "Newroz",
+            "name": "Oaklands Wolves (W)",
             "logo": null
           }
         },
@@ -3752,6 +3707,56 @@
           },
           "team_b": {
             "name": "Den Haag",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Groningen – Feyenoord",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "groningen-feyenoord",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 13, 2026, 07:30 PM",
+          "end_time_bst": "Dec 13, 2026, 10:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Groningen",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Feyenoord",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "RB Salzburg – WAC",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "rb-salzburg-wac",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 13, 2026, 07:30 PM",
+          "end_time_bst": "Dec 13, 2026, 10:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "RB Salzburg",
+            "logo": null
+          },
+          "team_b": {
+            "name": "WAC",
             "logo": null
           }
         },
@@ -4041,7 +4046,17 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://embedded.slevel.ru/translations/ZWMyNTY4YzhmOWU1ZWM4NGVjYzI5YTRkZDUxYmI2YTk6NDU0MTIyMDoyNzo6/playlist3.m3u8?sign=MTc5NzE3NTIyMTo5NjgwZmFkMTdhMzQwYmUxZmRiMmI5OTI1ODIzZmQ1ZTZiOTlmZTk5",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          }
+        ]
       },
       {
         "title": "SKA-VMF – Toros",
@@ -4066,7 +4081,17 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://embedded.slevel.ru/translations/YmEwZDYzZGI0NWJlY2NhOWIzNTc2Y2VhZjJlYjZiZjI6NDU0MTIyMToyNzo6/playlist3.m3u8?sign=MTc5NzE3NTIyMzo0ZDU5MjkxNjk1MDM3MTRlNTEwYTQ1ODgwNzU1YjU4YzRjNDA2YjI1",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          }
+        ]
       },
       {
         "title": "Slepsk Suwalki – Resovia Rzeszow",
@@ -4112,31 +4137,6 @@
           },
           "team_b": {
             "name": "German Championship",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "World Cup, Glasgow",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "world-cup-glasgow",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 08:00 PM",
-          "end_time_bst": "Dec 13, 2026, 11:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "World Cup, Glasgow",
-            "logo": null
-          },
-          "team_b": {
-            "name": "World Cup, Glasgow",
             "logo": null
           }
         },
@@ -4244,6 +4244,31 @@
         "channels": []
       },
       {
+        "title": "World Cup, Glasgow",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "world-cup-glasgow",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 13, 2026, 08:00 PM",
+          "end_time_bst": "Dec 13, 2026, 11:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "World Cup, Glasgow",
+            "logo": null
+          },
+          "team_b": {
+            "name": "World Cup, Glasgow",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Slovan – Zilina",
         "sport": "Football",
         "sub_category": "Football",
@@ -4344,6 +4369,56 @@
         "channels": []
       },
       {
+        "title": "Croatia (W) – Poland (W)",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "croatia-w-poland-w",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 13, 2026, 08:30 PM",
+          "end_time_bst": "Dec 13, 2026, 11:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Croatia (W)",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Poland (W)",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Gold Cup, Rio de Janeiro",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "gold-cup-rio-de-janeiro",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 13, 2026, 08:30 PM",
+          "end_time_bst": "Dec 13, 2026, 11:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Gold Cup, Rio de Janeiro",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Gold Cup, Rio de Janeiro",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "World Cup, Titisee-Neustadt",
         "sport": "Football",
         "sub_category": "Football",
@@ -4387,56 +4462,6 @@
           },
           "team_b": {
             "name": "Scottish Cup",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Gold Cup, Rio de Janeiro",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "gold-cup-rio-de-janeiro",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 08:30 PM",
-          "end_time_bst": "Dec 13, 2026, 11:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Gold Cup, Rio de Janeiro",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Gold Cup, Rio de Janeiro",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Croatia (W) – Poland (W)",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "croatia-w-poland-w",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 08:30 PM",
-          "end_time_bst": "Dec 13, 2026, 11:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Croatia (W)",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Poland (W)",
             "logo": null
           }
         },
@@ -4819,6 +4844,31 @@
         "channels": []
       },
       {
+        "title": "European Championship",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "european-championship",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 13, 2026, 09:30 PM",
+          "end_time_bst": "Dec 14, 2026, 12:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "European Championship",
+            "logo": null
+          },
+          "team_b": {
+            "name": "European Championship",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Zeytinburnu – Buzadam",
         "sport": "Football",
         "sub_category": "Football",
@@ -4994,31 +5044,6 @@
         "channels": []
       },
       {
-        "title": "European Championship",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "european-championship",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 09:30 PM",
-          "end_time_bst": "Dec 14, 2026, 12:30 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "European Championship",
-            "logo": null
-          },
-          "team_b": {
-            "name": "European Championship",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Martin Landaluce – Darwin Blanch",
         "sport": "Football",
         "sub_category": "Football",
@@ -5119,6 +5144,31 @@
         "channels": []
       },
       {
+        "title": "Serbian Championship",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "serbian-championship",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 13, 2026, 10:00 PM",
+          "end_time_bst": "Dec 14, 2026, 01:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Serbian Championship",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Serbian Championship",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Lueneburg – Ludwigsburg",
         "sport": "Football",
         "sub_category": "Football",
@@ -5212,31 +5262,6 @@
           },
           "team_b": {
             "name": "PSG",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Serbian Championship",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "serbian-championship",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 10:00 PM",
-          "end_time_bst": "Dec 14, 2026, 01:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Serbian Championship",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Serbian Championship",
             "logo": null
           }
         },
@@ -5744,6 +5769,31 @@
         "channels": []
       },
       {
+        "title": "Slovan Bratislava – Siroki",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "slovan-bratislava-siroki",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 13, 2026, 11:10 PM",
+          "end_time_bst": "Dec 14, 2026, 02:10 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Slovan Bratislava",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Siroki",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Amsterdam – Eindhoven",
         "sport": "Football",
         "sub_category": "Football",
@@ -5819,31 +5869,6 @@
         "channels": []
       },
       {
-        "title": "Racing 92 – Gloucester",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "racing-92-gloucester",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 11:30 PM",
-          "end_time_bst": "Dec 14, 2026, 02:30 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Racing 92",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Gloucester",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "World Surf League",
         "sport": "Football",
         "sub_category": "Football",
@@ -5869,6 +5894,31 @@
         "channels": []
       },
       {
+        "title": "Racing 92 – Gloucester",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "racing-92-gloucester",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 13, 2026, 11:30 PM",
+          "end_time_bst": "Dec 14, 2026, 02:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Racing 92",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Gloucester",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "World Cup, Beaver Creek",
         "sport": "Football",
         "sub_category": "Football",
@@ -5887,6 +5937,31 @@
           },
           "team_b": {
             "name": "World Cup, Beaver Creek",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Grant Thornton Invitational",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "grant-thornton-invitational",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 14, 2026, 12:00 AM",
+          "end_time_bst": "Dec 14, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Grant Thornton Invitational",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Grant Thornton Invitational",
             "logo": null
           }
         },
@@ -6269,31 +6344,6 @@
         "channels": []
       },
       {
-        "title": "Grant Thornton Invitational",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "grant-thornton-invitational",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 12:00 AM",
-          "end_time_bst": "Dec 14, 2026, 03:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Grant Thornton Invitational",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Grant Thornton Invitational",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Werder Bremen – Leverkusen",
         "sport": "Football",
         "sub_category": "Football",
@@ -6337,6 +6387,31 @@
           },
           "team_b": {
             "name": "Manchester Utd",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Korn Ferry Tour Championship",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "korn-ferry-tour-championship",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 14, 2026, 01:00 AM",
+          "end_time_bst": "Dec 14, 2026, 04:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Korn Ferry Tour Championship",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Korn Ferry Tour Championship",
             "logo": null
           }
         },
@@ -6394,24 +6469,24 @@
         "channels": []
       },
       {
-        "title": "Korn Ferry Tour Championship",
+        "title": "World Championships",
         "sport": "Football",
         "sub_category": "Football",
         "status": "LIVE",
         "is_hot": true,
-        "slug": "korn-ferry-tour-championship",
+        "slug": "world-championships",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 01:00 AM",
-          "end_time_bst": "Dec 14, 2026, 04:00 AM"
+          "start_time_bst": "Dec 14, 2026, 01:15 AM",
+          "end_time_bst": "Dec 14, 2026, 04:15 AM"
         },
         "teams": {
           "team_a": {
-            "name": "Korn Ferry Tour Championship",
+            "name": "World Championships",
             "logo": null
           },
           "team_b": {
-            "name": "Korn Ferry Tour Championship",
+            "name": "World Championships",
             "logo": null
           }
         },

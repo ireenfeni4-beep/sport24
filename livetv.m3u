@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 group-title="Football", Mumbai City – East Bengal | Stream #1
+https://edge.wedd48c.top/premium886/index.m3u8
 #EXTINF:-1 group-title="Football", Lleida – Malaga | Stream #1
 https://edge.wedd48c.top/premium181/index.m3u8
 #EXTINF:-1 group-title="Football", Sigma – Slovacko | Stream #1
@@ -13,9 +15,17 @@ https://edge.wedd48c.top/premium68/index.m3u8
 https://edge.wedd48c.top/premium40/index.m3u8
 #EXTINF:-1 group-title="Football", Balikesirspor – Karsiyaka | Stream #1
 https://edge.wedd48c.top/premium10/index.m3u8
+#EXTINF:-1 group-title="Football", Russia 25 – Kazakhstan | Stream #1
+https://hlsplayers.pages.dev/player2?url=https://edge52.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5.smil/playlist.m3u8
+#EXTINF:-1 group-title="Football", Xamax – Wil | Stream #1
+https://edge.wedd48c.top/premium153/index.m3u8
 #EXTINF:-1 group-title="Football", Lleida – Malaga | Stream #1
 https://edge.wedd48c.top/premium181/index.m3u8
 #EXTINF:-1 group-title="Football", Felix Auger-Aliassime – Ugo Humbert | Stream #1
 https://edge.wedd48c.top/premium40/index.m3u8
+#EXTINF:-1 group-title="Football", Ryazan – Rubin Tyumen | Stream #1
+https://embedded.slevel.ru/translations/ZWMyNTY4YzhmOWU1ZWM4NGVjYzI5YTRkZDUxYmI2YTk6NDU0MTIyMDoyNzo6/playlist3.m3u8?sign=MTc5NzE3NTIyMTo5NjgwZmFkMTdhMzQwYmUxZmRiMmI5OTI1ODIzZmQ1ZTZiOTlmZTk5
+#EXTINF:-1 group-title="Football", SKA-VMF – Toros | Stream #1
+https://embedded.slevel.ru/translations/YmEwZDYzZGI0NWJlY2NhOWIzNTc2Y2VhZjJlYjZiZjI6NDU0MTIyMToyNzo6/playlist3.m3u8?sign=MTc5NzE3NTIyMzo0ZDU5MjkxNjk1MDM3MTRlNTEwYTQ1ODgwNzU1YjU4YzRjNDA2YjI1
 #EXTINF:-1 group-title="Football", Dubai Capitals – MI Emirates | Stream #1
 https://edge.wedd48c.top/premium598/index.m3u8
