@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 13, 2026, 06:05 PM",
+  "last_updated": "Dec 13, 2026, 06:10 PM",
   "event_count": 245,
   "events": {
     "events": [
@@ -2662,8 +2662,8 @@
         "slug": "joventut-obradoiro",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 06:05 PM",
-          "end_time_bst": "Dec 13, 2026, 09:05 PM"
+          "start_time_bst": "Dec 13, 2026, 06:10 PM",
+          "end_time_bst": "Dec 13, 2026, 09:10 PM"
         },
         "teams": {
           "team_a": {
@@ -2687,8 +2687,8 @@
         "slug": "bilbao-zaragoza",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 06:05 PM",
-          "end_time_bst": "Dec 13, 2026, 09:05 PM"
+          "start_time_bst": "Dec 13, 2026, 06:10 PM",
+          "end_time_bst": "Dec 13, 2026, 09:10 PM"
         },
         "teams": {
           "team_a": {
@@ -2712,8 +2712,8 @@
         "slug": "varese-maxima-roma",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 06:05 PM",
-          "end_time_bst": "Dec 13, 2026, 09:05 PM"
+          "start_time_bst": "Dec 13, 2026, 06:10 PM",
+          "end_time_bst": "Dec 13, 2026, 09:10 PM"
         },
         "teams": {
           "team_a": {
@@ -2737,8 +2737,8 @@
         "slug": "milan-reggiana",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 06:05 PM",
-          "end_time_bst": "Dec 13, 2026, 09:05 PM"
+          "start_time_bst": "Dec 13, 2026, 06:10 PM",
+          "end_time_bst": "Dec 13, 2026, 09:10 PM"
         },
         "teams": {
           "team_a": {
@@ -2762,8 +2762,8 @@
         "slug": "lleida-malaga",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 06:05 PM",
-          "end_time_bst": "Dec 13, 2026, 09:05 PM"
+          "start_time_bst": "Dec 13, 2026, 06:10 PM",
+          "end_time_bst": "Dec 13, 2026, 09:10 PM"
         },
         "teams": {
           "team_a": {
@@ -2787,8 +2787,8 @@
         "slug": "leyma-coruna-baskonia",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 06:05 PM",
-          "end_time_bst": "Dec 13, 2026, 09:05 PM"
+          "start_time_bst": "Dec 13, 2026, 06:10 PM",
+          "end_time_bst": "Dec 13, 2026, 09:10 PM"
         },
         "teams": {
           "team_a": {
@@ -2812,8 +2812,8 @@
         "slug": "lokomotiv-kuban-uralmash",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 06:05 PM",
-          "end_time_bst": "Dec 13, 2026, 09:05 PM"
+          "start_time_bst": "Dec 13, 2026, 06:10 PM",
+          "end_time_bst": "Dec 13, 2026, 09:10 PM"
         },
         "teams": {
           "team_a": {
@@ -2837,8 +2837,8 @@
         "slug": "olympiacos-paok",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 06:05 PM",
-          "end_time_bst": "Dec 13, 2026, 09:05 PM"
+          "start_time_bst": "Dec 13, 2026, 06:10 PM",
+          "end_time_bst": "Dec 13, 2026, 09:10 PM"
         },
         "teams": {
           "team_a": {
@@ -2862,8 +2862,8 @@
         "slug": "avenida-w-mallorca-w",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 06:05 PM",
-          "end_time_bst": "Dec 13, 2026, 09:05 PM"
+          "start_time_bst": "Dec 13, 2026, 06:10 PM",
+          "end_time_bst": "Dec 13, 2026, 09:10 PM"
         },
         "teams": {
           "team_a": {
@@ -2887,8 +2887,8 @@
         "slug": "gernika-bizkaia-w-estepona-w",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 06:05 PM",
-          "end_time_bst": "Dec 13, 2026, 09:05 PM"
+          "start_time_bst": "Dec 13, 2026, 06:10 PM",
+          "end_time_bst": "Dec 13, 2026, 09:10 PM"
         },
         "teams": {
           "team_a": {
@@ -2912,8 +2912,8 @@
         "slug": "idk-gipuzkoa-w-jairis-w",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 06:05 PM",
-          "end_time_bst": "Dec 13, 2026, 09:05 PM"
+          "start_time_bst": "Dec 13, 2026, 06:10 PM",
+          "end_time_bst": "Dec 13, 2026, 09:10 PM"
         },
         "teams": {
           "team_a": {
@@ -2937,8 +2937,8 @@
         "slug": "zielona-gora-arka-gdynia",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 06:05 PM",
-          "end_time_bst": "Dec 13, 2026, 09:05 PM"
+          "start_time_bst": "Dec 13, 2026, 06:10 PM",
+          "end_time_bst": "Dec 13, 2026, 09:10 PM"
         },
         "teams": {
           "team_a": {
@@ -2954,6 +2954,31 @@
         "channels": []
       },
       {
+        "title": "Cadi La Seu (W) – Zaragoza (W)",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "cadi-la-seu-w-zaragoza-w",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 13, 2026, 06:10 PM",
+          "end_time_bst": "Dec 13, 2026, 09:10 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Cadi La Seu (W)",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Zaragoza (W)",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Celta (W) – Spar Girona (W)",
         "sport": "Football",
         "sub_category": "Football",
@@ -2962,8 +2987,8 @@
         "slug": "celta-w-spar-girona-w",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 06:05 PM",
-          "end_time_bst": "Dec 13, 2026, 09:05 PM"
+          "start_time_bst": "Dec 13, 2026, 06:10 PM",
+          "end_time_bst": "Dec 13, 2026, 09:10 PM"
         },
         "teams": {
           "team_a": {
@@ -2987,8 +3012,8 @@
         "slug": "shenzhen-leopards-xinjiang-flying-tigers",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 06:05 PM",
-          "end_time_bst": "Dec 13, 2026, 09:05 PM"
+          "start_time_bst": "Dec 13, 2026, 06:10 PM",
+          "end_time_bst": "Dec 13, 2026, 09:10 PM"
         },
         "teams": {
           "team_a": {
@@ -3004,6 +3029,31 @@
         "channels": []
       },
       {
+        "title": "Shanxi Loongs – Qingdao Eagles",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "shanxi-loongs-qingdao-eagles",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 13, 2026, 06:10 PM",
+          "end_time_bst": "Dec 13, 2026, 09:10 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Shanxi Loongs",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Qingdao Eagles",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Ningbo Rockets – Shandong Kirin",
         "sport": "Football",
         "sub_category": "Football",
@@ -3012,8 +3062,8 @@
         "slug": "ningbo-rockets-shandong-kirin",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 06:05 PM",
-          "end_time_bst": "Dec 13, 2026, 09:05 PM"
+          "start_time_bst": "Dec 13, 2026, 06:10 PM",
+          "end_time_bst": "Dec 13, 2026, 09:10 PM"
         },
         "teams": {
           "team_a": {
@@ -3037,8 +3087,8 @@
         "slug": "nanjing-monkey-kings-shanghai-sharks",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 13, 2026, 06:05 PM",
-          "end_time_bst": "Dec 13, 2026, 09:05 PM"
+          "start_time_bst": "Dec 13, 2026, 06:10 PM",
+          "end_time_bst": "Dec 13, 2026, 09:10 PM"
         },
         "teams": {
           "team_a": {
@@ -5972,56 +6022,6 @@
           },
           "team_b": {
             "name": "Barcelona",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Shanxi Loongs – Qingdao Eagles",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "shanxi-loongs-qingdao-eagles",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 02:26 AM",
-          "end_time_bst": "Dec 14, 2026, 05:26 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Shanxi Loongs",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Qingdao Eagles",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Cadi La Seu (W) – Zaragoza (W)",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "cadi-la-seu-w-zaragoza-w",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 02:28 AM",
-          "end_time_bst": "Dec 14, 2026, 05:28 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Cadi La Seu (W)",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Zaragoza (W)",
             "logo": null
           }
         },
