@@ -17,7 +17,7 @@ ROOT_DIR = Path(__file__).resolve().parent
 
 BASE_URL = "https://livetv.sx"
 # ২ নম্বর স্ক্রিনশটের সেন্ট্রাল ফুটবল পেজ
-FOOTBALL_UPCOMING_PATH = "/enx/allupcomingsports/1/"
+FOOTBALL_UPCOMING_PATH = "/enx/allupcomingsports/1/football/"
 ALT_MIRRORS = [
     "https://livetv.sx",
     "https://livetv940.me",
