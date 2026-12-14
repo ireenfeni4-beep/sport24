@@ -1,29 +1,41 @@
 #EXTM3U
-#EXTINF:-1 group-title="Football", Obolon – Epitsentr | Stream #1
-https://a115.azplay59.me/hls/streama270935/index.m3u8?cst=f0a8cde1362fd7e33ed64d4ccc22edad
-#EXTINF:-1 group-title="Football", Obolon – Epitsentr | Stream #2
-https://a59.azplay59.me/hls/streama270935/index.m3u8?cst=3f320c9643c9edaaa2c3ce6590b08d36
-#EXTINF:-1 group-title="Football", Obolon – Epitsentr | Stream #3
-https://a27.azplay59.me/hls/streama270955/index.m3u8?cst=e002a2ec1a8c8233802b475b1bcf727b
-#EXTINF:-1 group-title="Football", Obolon – Epitsentr | Stream #4
-https://a51.azplay59.me/hls/streama270955/index.m3u8?cst=61eef0ffb92505ed53c67f9c439d9888
-#EXTINF:-1 group-title="Football", Sokol Krasnoyarsk – Norilsk | Stream #1
-https://embedded.slevel.ru/translations/OTk5NGY4YzJkNjA1ZGY2ZjQwYTIyZTQ0ZGJiMjcyZGY6NDU0Mzk4NzoyNzo6/playlist3.m3u8?sign=MTc5NzI2MDA0NDowZDgyODQ0ZTE4N2FjOTEzMjc1MzVlMzZlYWMxMDVjMTYwMTgxMzZk
-#EXTINF:-1 group-title="Football", Sokol Krasnoyarsk – Norilsk | Stream #1
-https://embedded.slevel.ru/translations/OTk5NGY4YzJkNjA1ZGY2ZjQwYTIyZTQ0ZGJiMjcyZGY6NDU0Mzk4NzoyNzo6/playlist3.m3u8?sign=MTc5NzI2MDA1MTpmZjJhZWJjZTBmZjVhMjEyZGRkNzM0NGI0ZWMzODE0YjM1N2FjNTZh
-#EXTINF:-1 group-title="Football", Turan Tovuz – Araz-Naxcivan | Stream #1
-https://a80.azplay59.me/hls/streama272439/index.m3u8?cst=78e2b5b8eff296db791ea2e735fe540b
-#EXTINF:-1 group-title="Football", Turan Tovuz – Araz-Naxcivan | Stream #2
-https://a122.azplay59.me/hls/streama272439/index.m3u8?cst=a02d5504e6474b1c1eca77fb5639e069
-#EXTINF:-1 group-title="Football", Scottish Open | Stream #1
-https://a73.azplay59.me/hls/streama268837/index.m3u8?cst=438b77d38de3f01fd2b44ff64c9a0e0f
-#EXTINF:-1 group-title="Football", Scottish Open | Stream #2
-https://a51.azplay59.me/hls/streama268837/index.m3u8?cst=ae07fa707d8f12ad2b8242ca16300946
-#EXTINF:-1 group-title="Football", Scottish Open | Stream #3
-https://a94.azplay59.me/hls/streama269484/index.m3u8?cst=32e7bd8c48ffb6d31f3f9d7a10ee3440
-#EXTINF:-1 group-title="Football", Scottish Open | Stream #4
-https://a74.azplay59.me/hls/streama269484/index.m3u8?cst=6972e61bde137378319aa6e5061a329c
-#EXTINF:-1 group-title="Football", Scottish Open | Stream #5
-https://a115.azplay59.me/hls/streama270465/index.m3u8?cst=f011376e88744f99d425fa41dee6bce1
-#EXTINF:-1 group-title="Football", Scottish Open | Stream #6
-https://a49.azplay59.me/hls/streama270465/index.m3u8?cst=55dac990db7529715bb1c6a6c880f9a4
+#EXTINF:-1 tvg-logo="" group-title="Football", Sokol Krasnoyarsk – Norilsk | Stream #1
+https://embedded.slevel.ru/translations/OTk5NGY4YzJkNjA1ZGY2ZjQwYTIyZTQ0ZGJiMjcyZGY6NDU0Mzk4NzoyNzo6/playlist3.m3u8?sign=MTc5NzI2MDY1NToxM2RiNDRlN2YzYWU0YzZiODU5ODRkYzIyYTgyYTc4NjVhODQwNDk0
+#EXTINF:-1 tvg-logo="" group-title="Football", Sokol Krasnoyarsk – Norilsk | Stream #1
+https://embedded.slevel.ru/translations/OTk5NGY4YzJkNjA1ZGY2ZjQwYTIyZTQ0ZGJiMjcyZGY6NDU0Mzk4NzoyNzo6/playlist3.m3u8?sign=MTc5NzI2MDY2NDphZTJiNzk3ZTcyMmU4ODNmODQ5ZThjN2UyODdjODVhYThiNDU2MDNm
+#EXTINF:-1 tvg-logo="" group-title="Football", Turan Tovuz – Araz-Naxcivan | Stream #1
+https://a85.azplay59.me/hls/streama272439/index.m3u8?cst=8a71e4555f9af29305193193c38286b6
+#EXTINF:-1 tvg-logo="" group-title="Football", Turan Tovuz – Araz-Naxcivan | Stream #2
+https://a116.azplay59.me/hls/streama272439/index.m3u8?cst=004928b559570de84b13ff9424cf0454
+#EXTINF:-1 tvg-logo="" group-title="Football", Scottish Open | Stream #1
+https://a115.azplay59.me/hls/streama268837/index.m3u8?cst=acdb5b04e6a4efe196ee1b2db36fc3a2
+#EXTINF:-1 tvg-logo="" group-title="Football", Scottish Open | Stream #2
+https://a122.azplay59.me/hls/streama268837/index.m3u8?cst=de9016a69b64535b6858ef1e09f18f4b
+#EXTINF:-1 tvg-logo="" group-title="Football", Scottish Open | Stream #3
+https://a118.azplay59.me/hls/streama269484/index.m3u8?cst=fe76b56020e77e2b71068536180d8ec4
+#EXTINF:-1 tvg-logo="" group-title="Football", Scottish Open | Stream #4
+https://a27.azplay59.me/hls/streama269484/index.m3u8?cst=d83232fd199b75737c9ea74b6f454b74
+#EXTINF:-1 tvg-logo="" group-title="Football", Scottish Open | Stream #5
+https://a117.azplay59.me/hls/streama270465/index.m3u8?cst=35ac9e6fef16ca6d2ef4a87261e2e124
+#EXTINF:-1 tvg-logo="" group-title="Football", Scottish Open | Stream #6
+https://a120.azplay59.me/hls/streama270465/index.m3u8?cst=f974d3b70e268b557590ce945ba97a72
+#EXTINF:-1 tvg-logo="" group-title="Football", Kerala Blasters – Punjab | Stream #1
+https://a121.azplay59.me/hls/streama270016/index.m3u8?cst=5d84355de896d2f1dc697737f9ba8585
+#EXTINF:-1 tvg-logo="" group-title="Football", Kerala Blasters – Punjab | Stream #2
+https://a59.azplay59.me/hls/streama270016/index.m3u8?cst=cbe46c55d8c65fbfd23f2d90525372fc
+#EXTINF:-1 tvg-logo="" group-title="Football", Montenegro (W) – Romania (W) | Stream #1
+https://a78.azplay59.me/hls/streama271147/index.m3u8?cst=9d19373ffb302aa14d89c6ff25aca994
+#EXTINF:-1 tvg-logo="" group-title="Football", Montenegro (W) – Romania (W) | Stream #2
+https://a49.azplay59.me/hls/streama271147/index.m3u8?cst=5560f461da1567376f405d7cefd12407
+#EXTINF:-1 tvg-logo="" group-title="Football", Montenegro (W) – Romania (W) | Stream #3
+https://a93.azplay59.me/hls/streama271428/index.m3u8?cst=cfcdfbb1af34095f240cf29d52f9c013
+#EXTINF:-1 tvg-logo="" group-title="Football", Montenegro (W) – Romania (W) | Stream #4
+https://a51.azplay59.me/hls/streama271428/index.m3u8?cst=6022f75e1a96f666a0222805a65ad9d7
+#EXTINF:-1 tvg-logo="" group-title="Football", Montenegro (W) – Romania (W) | Stream #1
+https://a119.azplay59.me/hls/streama271147/index.m3u8?cst=8d57e1e2959f0879ed47295d2b1bac31
+#EXTINF:-1 tvg-logo="" group-title="Football", Montenegro (W) – Romania (W) | Stream #2
+https://a116.azplay59.me/hls/streama271147/index.m3u8?cst=0e295229c5472122d898c7c09c00c724
+#EXTINF:-1 tvg-logo="" group-title="Football", Montenegro (W) – Romania (W) | Stream #3
+https://a85.azplay59.me/hls/streama271428/index.m3u8?cst=a214ac1a662fcd27a426e0d8c4c9f4e7
+#EXTINF:-1 tvg-logo="" group-title="Football", Montenegro (W) – Romania (W) | Stream #4
+https://a78.azplay59.me/hls/streama271428/index.m3u8?cst=98afc2c4da1842e28872375f86489a3c
