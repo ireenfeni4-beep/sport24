@@ -1,41 +1,77 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="Football", World Championships | Stream #1
-https://a25.azplay59.me/hls/streama266079/index.m3u8?cst=8adf6c83ee1b1b1a00fbad74fc1db6a7
-#EXTINF:-1 tvg-logo="" group-title="Football", World Championships | Stream #2
-https://a115.azplay59.me/hls/streama266079/index.m3u8?cst=be1cc8af4b79c0ce3d0a416db25b5658
-#EXTINF:-1 tvg-logo="" group-title="Football", World Championships | Stream #3
-https://a75.azplay59.me/hls/streama270518/index.m3u8?cst=6c0d318dcdc2c7c55d8c7d3441d0bbbd
-#EXTINF:-1 tvg-logo="" group-title="Football", World Championships | Stream #4
-https://a74.azplay59.me/hls/streama270518/index.m3u8?cst=d32657f3c2276261c0a4efb27388baa3
-#EXTINF:-1 tvg-logo="" group-title="Football", World Championships | Stream #5
-https://a80.azplay59.me/hls/streama272290/index.m3u8?cst=2f1d1ee48efc364b02bd0ac34d327ae8
-#EXTINF:-1 tvg-logo="" group-title="Football", World Championships | Stream #6
-https://a51.azplay59.me/hls/streama272290/index.m3u8?cst=a73037c4c42458ba3c657599a6f32875
-#EXTINF:-1 tvg-logo="" group-title="Football", World Championships | Stream #7
-https://a121.azplay59.me/hls/streama272532/index.m3u8?cst=8c41927a86157a4919ed566c611398a1
-#EXTINF:-1 tvg-logo="" group-title="Football", World Championships | Stream #8
-https://a49.azplay59.me/hls/streama272532/index.m3u8?cst=259a421de358b3faee18af9132cd2659
-#EXTINF:-1 tvg-logo="" group-title="Football", World Championships | Stream #9
-https://a118.azplay59.me/hls/streama271163/index.m3u8?cst=b1ead0e2cc28c44ba2d928c60640b95f
-#EXTINF:-1 tvg-logo="" group-title="Football", World Championships | Stream #10
-https://a85.azplay59.me/hls/streama271163/index.m3u8?cst=352dd09b39f4cf8b64c8b6a7eacf83c4
-#EXTINF:-1 tvg-logo="" group-title="Football", World Championships | Stream #11
-https://a27.azplay59.me/hls/streama271221/index.m3u8?cst=6ee0b7db375286eed575d028dcb213e8
-#EXTINF:-1 tvg-logo="" group-title="Football", World Championships | Stream #12
-https://a50.azplay59.me/hls/streama271221/index.m3u8?cst=8ed581717c614afd97eab9769ed731c1
-#EXTINF:-1 tvg-logo="" group-title="Football", World Championships | Stream #13
-https://a117.azplay59.me/hls/streama272021/index.m3u8?cst=b7fe25e6f4cfeb80a7abe2538ac6dbf7
-#EXTINF:-1 tvg-logo="" group-title="Football", World Championships | Stream #14
-https://a116.azplay59.me/hls/streama272021/index.m3u8?cst=7f20ac03f399f6343a0f721214dfc133
-#EXTINF:-1 tvg-logo="" group-title="Football", World Championships | Stream #15
-https://a115.azplay59.me/hls/streama272156/index.m3u8?cst=ed2cf35bf6081e885bdd0c02a9ce8f77
-#EXTINF:-1 tvg-logo="" group-title="Football", World Championships | Stream #16
-https://a27.azplay59.me/hls/streama272156/index.m3u8?cst=08bd4cd617e18db12b2590a3b2cf2bed
-#EXTINF:-1 tvg-logo="" group-title="Football", Chaves – Porto B | Stream #1
-https://a51.azplay59.me/hls/streama270509/index.m3u8?cst=022a45c751ad09f59eb7b58c08a75557
-#EXTINF:-1 tvg-logo="" group-title="Football", Chaves – Porto B | Stream #2
-https://a118.azplay59.me/hls/streama270509/index.m3u8?cst=a6b68b2d8f6384d273bd7c05d2b50343
+#EXTINF:-1 tvg-logo="" group-title="Football", Philadelphia – Florida | Stream #1
+https://a73.azplay59.me/hls/streama270144/index.m3u8?cst=ba22715c9ca3a4cd2633c2184495ee20
+#EXTINF:-1 tvg-logo="" group-title="Football", Philadelphia – Florida | Stream #2
+https://a122.azplay59.me/hls/streama270144/index.m3u8?cst=38220a23aadd663ee0d50e794ed3b193
+#EXTINF:-1 tvg-logo="" group-title="Football", Philadelphia – Florida | Stream #3
+https://a74.azplay59.me/hls/streama269850/index.m3u8?cst=f963fd3b8d1256c38706f93ec436faad
+#EXTINF:-1 tvg-logo="" group-title="Football", Philadelphia – Florida | Stream #4
+https://a118.azplay59.me/hls/streama269850/index.m3u8?cst=43db66a06cb400860c771a4273d269c7
+#EXTINF:-1 tvg-logo="" group-title="Football", Philadelphia – Florida | Stream #5
+https://a27.azplay59.me/hls/streama270127/index.m3u8?cst=c29764cf4e86f569140a1b1e214c2a40
+#EXTINF:-1 tvg-logo="" group-title="Football", Philadelphia – Florida | Stream #6
+https://a49.azplay59.me/hls/streama270127/index.m3u8?cst=f5b404b9eb9779cbdf32d5b5c1308479
+#EXTINF:-1 tvg-logo="" group-title="Football", Philadelphia – Florida | Stream #7
+https://a78.azplay59.me/hls/streama271227/index.m3u8?cst=f08aa3d576821f37c65c59cde4a7878b
+#EXTINF:-1 tvg-logo="" group-title="Football", Philadelphia – Florida | Stream #8
+https://a120.azplay59.me/hls/streama271227/index.m3u8?cst=573f55eb2668a749cd3b7a7f20ef29c6
+#EXTINF:-1 tvg-logo="" group-title="Football", Detroit – Brooklyn Nets | Stream #1
+https://a25.azplay59.me/hls/streama270346/index.m3u8?cst=e97dd6ad6ad73f7eba205a077842d702
+#EXTINF:-1 tvg-logo="" group-title="Football", Detroit – Brooklyn Nets | Stream #2
+https://a52.azplay59.me/hls/streama270346/index.m3u8?cst=eafea65e706988b1b5c04e8da20d7eaf
+#EXTINF:-1 tvg-logo="" group-title="Football", Orlando – Philadelphia | Stream #1
+https://a51.azplay59.me/hls/streama269469/index.m3u8?cst=8d6d524ccb9003ff5c2410d7c52eef14
+#EXTINF:-1 tvg-logo="" group-title="Football", Orlando – Philadelphia | Stream #2
+https://a121.azplay59.me/hls/streama269469/index.m3u8?cst=4d8ce2cc49cc50e06d78f02bccb3cbe3
+#EXTINF:-1 tvg-logo="" group-title="Football", Orlando – Philadelphia | Stream #3
+https://a119.azplay59.me/hls/streama266079/index.m3u8?cst=c850a4fdf6e6cc6a3de7978a71a9a9d7
+#EXTINF:-1 tvg-logo="" group-title="Football", Orlando – Philadelphia | Stream #4
+https://a50.azplay59.me/hls/streama266079/index.m3u8?cst=8b978b3ad41c67a8338addb090aab7c2
+#EXTINF:-1 tvg-logo="" group-title="Football", Orlando – Philadelphia | Stream #5
+https://a78.azplay59.me/hls/streama270622/index.m3u8?cst=221deba0a886baf94be61f2ac3b216ef
+#EXTINF:-1 tvg-logo="" group-title="Football", Orlando – Philadelphia | Stream #6
+https://a27.azplay59.me/hls/streama270622/index.m3u8?cst=b2f3e901672be84a7b0c878324d00356
+#EXTINF:-1 tvg-logo="" group-title="Football", Orlando – Philadelphia | Stream #7
+https://a75.azplay59.me/hls/streama271463/index.m3u8?cst=74eafe73beef4f705edfca568a740343
+#EXTINF:-1 tvg-logo="" group-title="Football", Orlando – Philadelphia | Stream #8
+https://a50.azplay59.me/hls/streama271463/index.m3u8?cst=5e3eaad69c9e3015e37dcd76c2147cca
+#EXTINF:-1 tvg-logo="" group-title="Football", Orlando – Philadelphia | Stream #9
+https://a78.azplay59.me/hls/streama268668/index.m3u8?cst=00fe5e7d06d720167e486344d332e7b2
+#EXTINF:-1 tvg-logo="" group-title="Football", Orlando – Philadelphia | Stream #10
+https://a115.azplay59.me/hls/streama268668/index.m3u8?cst=646271119a56c1d41456f554030634ec
+#EXTINF:-1 tvg-logo="" group-title="Football", Orlando – Philadelphia | Stream #11
+https://a78.azplay59.me/hls/streama270620/index.m3u8?cst=ecebaa894656da868db7e08d625af905
+#EXTINF:-1 tvg-logo="" group-title="Football", Orlando – Philadelphia | Stream #12
+https://a51.azplay59.me/hls/streama270620/index.m3u8?cst=25b6b4fa3b9268ab641b3a8e12a1d474
+#EXTINF:-1 tvg-logo="" group-title="Football", Orlando – Philadelphia | Stream #13
+https://a59.azplay59.me/hls/streama270624/index.m3u8?cst=207c3a10b9e5ae36cd4015bcdd853a07
+#EXTINF:-1 tvg-logo="" group-title="Football", Orlando – Philadelphia | Stream #14
+https://a114.azplay59.me/hls/streama270624/index.m3u8?cst=66aa939dd658ddfa49b268e3a71af171
+#EXTINF:-1 tvg-logo="" group-title="Football", Orlando – Philadelphia | Stream #15
+https://a78.azplay59.me/hls/streama271212/index.m3u8?cst=1fb20f3a69eb75839cc1c9dcaeb6915a
+#EXTINF:-1 tvg-logo="" group-title="Football", Orlando – Philadelphia | Stream #16
+https://a119.azplay59.me/hls/streama271212/index.m3u8?cst=7faeabdd53db5000eaf82ec07b4f65ed
+#EXTINF:-1 tvg-logo="" group-title="Football", Orlando – Philadelphia | Stream #17
+https://a117.azplay59.me/hls/streama272421/index.m3u8?cst=337cf88f1ab3662bc7ee2ac3352e427f
+#EXTINF:-1 tvg-logo="" group-title="Football", Orlando – Philadelphia | Stream #18
+https://a25.azplay59.me/hls/streama272421/index.m3u8?cst=18fac4eb2a9dd04b74ffa0ee23ff046a
+#EXTINF:-1 tvg-logo="" group-title="Football", Charlotte – Toronto | Stream #1
+https://a51.azplay59.me/hls/streama272424/index.m3u8?cst=098c2ba6d19cdc80665857ce4475f173
+#EXTINF:-1 tvg-logo="" group-title="Football", Charlotte – Toronto | Stream #2
+https://a117.azplay59.me/hls/streama272424/index.m3u8?cst=38464fa92d9060e96db0c83a7e86de09
+#EXTINF:-1 tvg-logo="" group-title="Football", Charlotte – Toronto | Stream #3
+https://a114.azplay59.me/hls/streama272559/index.m3u8?cst=bf7dfc7ae07d1eb6f0375b49650823f1
+#EXTINF:-1 tvg-logo="" group-title="Football", Charlotte – Toronto | Stream #4
+https://a90.azplay59.me/hls/streama272559/index.m3u8?cst=89cca7b814de9f860851aa8f5181fc86
+#EXTINF:-1 tvg-logo="" group-title="Football", SESC RJ (W) – Praia Clube (W) | Stream #1
+https://a27.azplay59.me/hls/streama269538/index.m3u8?cst=338ceb38791113011e119807c53d6dfc
+#EXTINF:-1 tvg-logo="" group-title="Football", SESC RJ (W) – Praia Clube (W) | Stream #2
+https://a49.azplay59.me/hls/streama269538/index.m3u8?cst=4605ebb62bd27890f347ce13b70a1d74
+#EXTINF:-1 tvg-logo="" group-title="Football", SESC RJ (W) – Praia Clube (W) | Stream #3
+https://a51.azplay59.me/hls/streama271031/index.m3u8?cst=a6232c0432229dd244d5d36b1b956375
+#EXTINF:-1 tvg-logo="" group-title="Football", SESC RJ (W) – Praia Clube (W) | Stream #4
+https://a78.azplay59.me/hls/streama271031/index.m3u8?cst=8b2581cf175c476ebe41c1dedaa43035
 #EXTINF:-1 tvg-logo="" group-title="Football", Fluminense (W) – Brasilia Volei (W) | Stream #1
-https://a80.azplay59.me/hls/streama271031/index.m3u8?cst=9568b8629f4240e94357b7fa3c946a13
+https://a49.azplay59.me/hls/streama271031/index.m3u8?cst=2f0ea694e8a5e5902989146bc828a55f
 #EXTINF:-1 tvg-logo="" group-title="Football", Fluminense (W) – Brasilia Volei (W) | Stream #2
-https://a119.azplay59.me/hls/streama271031/index.m3u8?cst=88339654ee65e6dc79d2cd0656907e64
+https://a59.azplay59.me/hls/streama271031/index.m3u8?cst=78c3b7fc4a136c1fec649c4ec15345d8
