@@ -3,7 +3,7 @@ import html
 import json
 import logging
 import re
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
@@ -16,8 +16,8 @@ from selectolax.lexbor import LexborHTMLParser as HTMLParser
 ROOT_DIR = Path(__file__).resolve().parent
 
 BASE_URL = "https://livetv.sx"
-# ২ নম্বর স্ক্রিনশটের সেন্ট্রাল ফুটবল পেজ
-FOOTBALL_UPCOMING_PATH = "enx/allupcomingsports/1/"
+# ১ নম্বর স্ক্রিনশটের আসল ইউআরএল (ক্যাটেগরি ১ = Football)
+FOOTBALL_UPCOMING_PATH = "/enx/allupcomingsports/1/football/"
 ALT_MIRRORS = [
     "https://livetv.sx",
     "https://livetv940.me",
@@ -77,11 +77,10 @@ def parse_teams(title: str) -> tuple[str, str]:
     return title.strip(), title.strip()
 
 def parse_livetv_football_time(time_str: str) -> datetime:
-    """ফুটবল পেজের সময় পার্স করে (যেমন: '14 December at 17:00' বা '12:10')"""
+    """ফুটবল পেজের সময় পার্স করে (যেমন: '14 December at 17:00' বা '17:00')"""
     now_cet = datetime.now(CET_TZ)
     clean_str = cleanup_text(time_str)
 
-    # ১. তারিখ + মাস + সময় (যেমন: '14 December at 17:00')
     m_full = re.search(r'(\d{1,2})\s+([A-Za-z]+)(?:\s+at)?\s+(\d{1,2}):(\d{2})', clean_str, re.IGNORECASE)
     if m_full:
         day = int(m_full.group(1))
@@ -98,7 +97,6 @@ def parse_livetv_football_time(time_str: str) -> datetime:
         except Exception:
             pass
 
-    # ২. শুধুমাত্র সময় (যেমন: '12:10')
     m_time = re.search(r'(\d{1,2}):(\d{2})', clean_str)
     if m_time:
         hour = int(m_time.group(1))
@@ -137,26 +135,32 @@ def extract_all_m3u8(text: str, base_url: str = "") -> list[str]:
         return found
     clean_text = html.unescape(text).replace(r"\/", "/")
 
-    # ১. _p2pPlayer কনফিগের azplay লিঙ্ক
+    # _p2pPlayer কনফিগের azplay লিঙ্ক
     for m in re.finditer(r'stream\s*:\s*["\']((?:https?:)?//[^\s"\'<>]+\.m3u8(?:\?[^\s"\'<>]*)?)["\']', clean_text, re.IGNORECASE):
         raw_url = m.group(1).strip()
         full_url = "https:" + raw_url if raw_url.startswith("//") else raw_url
         if is_valid_persistent_stream(full_url) and full_url not in found:
             found.append(full_url)
 
-    # ২. azplay টোকেনযুক্ত সরাসরি লিঙ্ক
+    # azplay টোকেনযুক্ত লিঙ্ক
     for m in re.findall(r'((?:https?:)?//[a-zA-Z0-9_\-\.]*azplay[^\s"\'<>\\]*?\.m3u8(?:\?[^\s"\'<>\\]+)?)', clean_text):
         link = m.strip("\"' ")
         full_url = "https:" + link if link.startswith("//") else link
         if is_valid_persistent_stream(full_url) and full_url not in found:
             found.append(full_url)
 
-    # ৩. অন্যান্য টোকেনযুক্ত লিঙ্ক (?cst=, ?sign=, ?st=)
+    # অন্যান্য দীর্ঘস্থায়ী টোকেনযুক্ত লিঙ্ক (?cst=, ?sign=, ?st=)
     for m in re.findall(r'((?:https?:)?//[a-zA-Z0-9_\-\.]+(?::\d+)?/[^\s"\'<>\\]*?\.m3u8\?[^\s"\'<>\\]+)', clean_text):
         link = m.strip("\"' ")
         full_url = "https:" + link if link.startswith("//") else link
         if is_valid_persistent_stream(full_url) and full_url not in found:
             found.append(full_url)
+
+    # সরাসরি akamaized বা slevel ব্রডকাস্ট
+    for m in re.findall(r'(https?://[a-zA-Z0-9_\-\.]*(?:akamaized|slevel)[^\s"\'<>\\]*?\.m3u8(?:\?[^\s"\'<>\\]+)?)', clean_text):
+        link = m.strip("\"' ")
+        if is_valid_persistent_stream(link) and link not in found:
+            found.append(link)
 
     return found
 
@@ -213,7 +217,6 @@ async def resolve_event_streams(client: httpx.AsyncClient, event_url: str, base_
             raw_html = resp.text
             player_links = []
 
-            # ১. show_webplayer এর দৃশ্যমান ও হিডেন সব ব্রাউজার লিঙ্ক
             for m in re.finditer(r"show_webplayer\(\s*['\"]([^'\"]+)['\"]\s*,\s*['\"]?([^,'\"\)]+)['\"]?\s*,\s*([^,'\"\)]+)\s*,\s*([^,'\"\)]+)\s*,\s*([^,'\"\)]+)\s*,\s*([^,'\"\)]+)", raw_html):
                 t, c, eid, lid, ci, si = m.group(1).strip(), m.group(2).strip(), m.group(3).strip(), m.group(4).strip(), m.group(5).strip(), m.group(6).strip()
                 target1 = f"{base_site}/export/webplayer.iframe.php?t={t}&c={c}&lang=en&eid={eid}&lid={lid}&ci={ci}&si={si}"
@@ -222,19 +225,16 @@ async def resolve_event_streams(client: httpx.AsyncClient, event_url: str, base_
                     if tgt not in player_links:
                         player_links.append(tgt)
 
-            # ২. HTML এর সব webplayer2.php লিঙ্ক
             for href in re.findall(r'["\']([^"\']*webplayer(?:\.iframe|\d)?\.php\?[^"\']+)["\']', raw_html):
                 clean_link = "https:" + href if href.startswith("//") else urljoin(str(resp.url), href)
                 if clean_link not in player_links:
                     player_links.append(clean_link)
 
-            # ৩. emb.tvp আইফ্রেম
             for emb_href in re.findall(r'["\'](//emb\.tvp\d+\.xyz/p2p/\?[^"\']+)["\']', raw_html):
                 clean_emb = "https:" + emb_href
                 if clean_emb not in player_links:
                     player_links.append(clean_emb)
 
-            # প্রতিটি মাল্টি-স্ট্রিম লিঙ্ক এক্সট্রাক্ট করা
             for pl_url in player_links:
                 found = await resolve_webplayer_deep(client, pl_url, base_site)
                 if found:
@@ -249,8 +249,8 @@ async def resolve_event_streams(client: httpx.AsyncClient, event_url: str, base_
 
 async def fetch_only_football_matches(client: httpx.AsyncClient) -> tuple[str, list[ScrapedMatch]]:
     """
-    ২ নম্বর স্ক্রিনশটের মাঝখানের মূল কলাম (td[align='center']) থেকে
-    শুধুমাত্র আসল ফুটবল ম্যাচগুলো স্ক্র্যাপ করা (সাইডবার পুরোপুরি বাদ দিয়ে)।
+    ১ নম্বর স্ক্রিনশটের আসল ফুটবল পেজ (/enx/allupcomingsports/1/) থেকে
+    শুধুমাত্র খাঁটি ফুটবল ম্যাচগুলো নির্ভুলভাবে স্ক্র্যাপ করা।
     """
     matches = []
     clean_base = "https://livetv.sx"
@@ -265,43 +265,53 @@ async def fetch_only_football_matches(client: httpx.AsyncClient) -> tuple[str, l
                 active_base = f"{parts.scheme}://{parts.netloc}"
                 soup = HTMLParser(resp.content)
 
-                # =====================================================================
-                # ২ নম্বর স্ক্রিনশটের সেন্ট্রাল কলাম লক: td[align='center']
-                # =====================================================================
-                center_column = soup.css_first("td[width='100%'][align='center'], td[align='center']")
-                if not center_column:
-                    center_column = soup
-
-                event_links = center_column.css("a[href*='/eventinfo/']")
-                seen_slugs = set()
+                seen_events = set()
+                event_links = soup.css("a[href*='/eventinfo/']")
 
                 for a in event_links:
                     href = a.attributes.get("href", "")
+                    if not href or href in seen_events:
+                        continue
+
                     title = cleanup_text(a.text())
-
-                    if not href or not title or len(title) < 3 or "more" in title.lower():
+                    if not title or len(title) < 3 or "more" in title.lower():
                         continue
 
-                    # স্লাগ দিয়ে শতভাগ ডুপ্লিকেশন প্রতিরোধ
-                    slug = create_slug(title)
-                    if slug in seen_slugs:
+                    # প্যারেন্ট সেল (td) বের করা (শুধু নিজের সেল চেক করা, পুরো পেজ নয়)
+                    td_cell = a.parent
+                    while td_cell and td_cell.tag != "td" and td_cell.tag != "body":
+                        td_cell = td_cell.parent
+
+                    cell_text = td_cell.text() if td_cell and td_cell.tag == "td" else ""
+
+                    # ====================================================
+                    # সাইডবার ফিল্টার: শুধুমাত্র নিজের সেলের স্পোর্টস আইকন চেক
+                    # ====================================================
+                    # সাইডবারের নন-ফুটবল খেলাগুলোর (হকি=২, বাস্কেটবল=৩, স্নুকার=১৩ ইত্যাদি) আইকন চেক
+                    is_non_football = False
+                    if td_cell:
+                        for img in td_cell.css("img[src*='sports/']"):
+                            src = img.attributes.get("src", "")
+                            # sports/1 ছাড়া অন্য কোনো স্পোর্টস আইডি (যেমন sports/2, sports/3) থাকলে বাদ
+                            if not re.search(r'sports/1\.(?:gif|png|jpg)', src):
+                                is_non_football = True
+                                break
+                    if is_non_football:
                         continue
 
-                    # প্যারেন্ট রো বের করা
-                    row = a.parent
-                    while row and row.tag not in ("tr", "table", "div"):
-                        row = row.parent
+                    # স্নুকার বা ডার্টস এর মতো সরাসরি নন-ফুটবল শব্দ নিজস্ব সেলে থাকলে বাদ
+                    if any(bad in cell_text.lower() for bad in ["snooker", "darts", "cba", "vhl", "billiards"]):
+                        continue
 
-                    row_text = row.text() if row else ""
-                    
-                    # লাইভ স্ট্যাটাস যাচাই (লাল LIVE বা class=live)
-                    is_live = bool(a.attributes.get("class") == "live" or "live" in a.attributes.get("class", "").lower() or "LIVE" in row_text)
+                    seen_events.add(href)
+                    full_event_url = urljoin(active_base, href)
+                    is_live = bool(a.attributes.get("class") == "live" or "live" in a.attributes.get("class", "").lower() or "LIVE" in cell_text)
 
                     # ক্লাব লোগো
                     team_a_logo, team_b_logo = None, None
-                    if row:
+                    if td_cell:
                         logos = []
-                        for img in row.css("img[src*='club/'], img[src*='team/']"):
+                        for img in td_cell.css("img[src*='club/'], img[src*='team/']"):
                             src = img.attributes.get("src", "")
                             if src:
                                 full_logo = "https:" + src if src.startswith("//") else urljoin(active_base, src)
@@ -312,11 +322,9 @@ async def fetch_only_football_matches(client: httpx.AsyncClient) -> tuple[str, l
                         elif len(logos) == 1:
                             team_a_logo = logos[0]
 
-                    seen_slugs.add(slug)
-                    start_dt = parse_livetv_football_time(row_text)
+                    start_dt = parse_livetv_football_time(cell_text)
                     team_a, team_b = parse_teams(title)
                     main_logo = team_a_logo or team_b_logo
-                    full_event_url = urljoin(active_base, href)
 
                     matches.append(ScrapedMatch(
                         sport="Football",
@@ -348,7 +356,7 @@ async def main():
             log.warning("No football matches found from LiveTV.sx!")
             return
 
-        # শুধুমাত্র যে ম্যাচগুলো LIVE চলছে সেগুলোর মাল্টি-স্ট্রিম লিঙ্ক সংগ্রহ করা
+        # লাইভ ম্যাচগুলোর জন্য মাল্টি-স্ট্রিম লিঙ্ক সংগ্রহ
         live_matches = [
             m for m in matches 
             if calculate_match_status(m.start_dt, m.is_live_site, early_minutes=15) == "LIVE"
@@ -373,7 +381,7 @@ async def main():
             event_channels_m3u = []
             idx = 1
             for m3u8_url in stream_urls:
-                # JSON ফাইলে প্রতিটি লিঙ্কের শেষে |User-Agent=... থাকবে
+                # JSON ফাইলে প্রতিটি স্ট্রিম লিঙ্কের পেছনে |User-Agent=... থাকবে
                 json_stream_url = f"{m3u8_url}|User-Agent={STREAM_UA}"
 
                 event_channels_json.append({
