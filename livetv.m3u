@@ -1,65 +1,559 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="" group-title="Football", Ultimate Pool | Stream #1
+https://a117.azplay59.me/hls/streama268834/index.m3u8?cst=c76a450480192198b76659bb3ce93a97
+#EXTINF:-1 tvg-logo="" group-title="Football", Ultimate Pool | Stream #2
+https://a119.azplay59.me/hls/streama268834/index.m3u8?cst=a90b87b6348b8799778d510717fdace0
+#EXTINF:-1 tvg-logo="" group-title="Football", German Championship | Stream #1
+https://a116.azplay59.me/hls/streama271031/index.m3u8?cst=c9f79d780ad1a8043da9b83bf559f0a3
+#EXTINF:-1 tvg-logo="" group-title="Football", German Championship | Stream #2
+https://a117.azplay59.me/hls/streama271031/index.m3u8?cst=41062233411f661eeb82ce5976de97d9
+#EXTINF:-1 tvg-logo="" group-title="Football", Beitar Jerusalem – Hapoel Tel Aviv | Stream #1
+https://a94.azplay59.me/hls/streama270504/index.m3u8?cst=ea6ff8cace4bd2e294d8a5bd2e9153b4
+#EXTINF:-1 tvg-logo="" group-title="Football", Beitar Jerusalem – Hapoel Tel Aviv | Stream #2
+https://a52.azplay59.me/hls/streama270504/index.m3u8?cst=24d14095c6bf470612d5954477c6c248
+#EXTINF:-1 tvg-logo="" group-title="Football", Ferencvaros – Puskas | Stream #1
+https://a120.azplay59.me/hls/streama271483/index.m3u8?cst=5a8c96ecd0eb2955bdf3bc8d396cd729
+#EXTINF:-1 tvg-logo="" group-title="Football", Ferencvaros – Puskas | Stream #2
+https://a117.azplay59.me/hls/streama271483/index.m3u8?cst=b968d80b6f078c0417c5ef1ebdc79384
+#EXTINF:-1 tvg-logo="" group-title="Football", Spain – Germany | Stream #1
+https://a51.azplay59.me/hls/streama272570/index.m3u8?cst=c79b5ce03d2d707fcd5f0c80e252c901
+#EXTINF:-1 tvg-logo="" group-title="Football", Spain – Germany | Stream #2
+https://a52.azplay59.me/hls/streama272570/index.m3u8?cst=c00ce969bf7478771f25adbc260dcf94
+#EXTINF:-1 tvg-logo="" group-title="Football", Felgueiras – Torreense | Stream #1
+https://a121.azplay59.me/hls/streama269441/index.m3u8?cst=525907d415f2d29f626b9f2f6aca7401
+#EXTINF:-1 tvg-logo="" group-title="Football", Felgueiras – Torreense | Stream #2
+https://a25.azplay59.me/hls/streama269441/index.m3u8?cst=f9486754c23e81c3f7950e773fdb64c7
+#EXTINF:-1 tvg-logo="" group-title="Football", Ottawa – Buffalo | Stream #1
+https://a90.azplay59.me/hls/streama271858/index.m3u8?cst=78b0551031426c675058200ebdbab20f
+#EXTINF:-1 tvg-logo="" group-title="Football", Ottawa – Buffalo | Stream #2
+https://a116.azplay59.me/hls/streama271858/index.m3u8?cst=73be12ab7f79a642ea3ddcfc748ed6d8
+#EXTINF:-1 tvg-logo="" group-title="Football", Ottawa – Buffalo | Stream #3
+https://a94.azplay59.me/hls/streama271860/index.m3u8?cst=55dc95831b681db2fec4663d695dfcac
+#EXTINF:-1 tvg-logo="" group-title="Football", Ottawa – Buffalo | Stream #4
+https://a119.azplay59.me/hls/streama271860/index.m3u8?cst=b70204c5d6ac366cc11588a93dc581bc
+#EXTINF:-1 tvg-logo="" group-title="Football", Ottawa – Buffalo | Stream #5
+https://a75.azplay59.me/hls/streama272510/index.m3u8?cst=ce658879a165096085f75825e17152fe
+#EXTINF:-1 tvg-logo="" group-title="Football", Ottawa – Buffalo | Stream #6
+https://a120.azplay59.me/hls/streama272510/index.m3u8?cst=fe8863f1418b77627a588f924d3e2578
+#EXTINF:-1 tvg-logo="" group-title="Football", Ottawa – Buffalo | Stream #7
+https://a117.azplay59.me/hls/streama272104/index.m3u8?cst=0ec3dcbee0f1d1ebcb0b232439108f17
+#EXTINF:-1 tvg-logo="" group-title="Football", Ottawa – Buffalo | Stream #8
+https://a114.azplay59.me/hls/streama272104/index.m3u8?cst=ce3e9e1e380b0331e6f9ffd9c37d4dbc
+#EXTINF:-1 tvg-logo="" group-title="Football", Ottawa – Buffalo | Stream #9
+https://a51.azplay59.me/hls/streama267960/index.m3u8?cst=20ff62c3ce68bfe3c3af63b1e5a7f8f1
+#EXTINF:-1 tvg-logo="" group-title="Football", Ottawa – Buffalo | Stream #10
+https://a51.azplay59.me/hls/streama267960/index.m3u8?cst=aa4591262396ca8b91ea73c07029a03b
+#EXTINF:-1 tvg-logo="" group-title="Football", Ottawa – Buffalo | Stream #11
+https://a93.azplay59.me/hls/streama268644/index.m3u8?cst=714351861e9dd68953679151d18d155a
+#EXTINF:-1 tvg-logo="" group-title="Football", Ottawa – Buffalo | Stream #12
+https://a116.azplay59.me/hls/streama268644/index.m3u8?cst=d817950b82833c8bf59115a1697db02f
+#EXTINF:-1 tvg-logo="" group-title="Football", Ottawa – Buffalo | Stream #13
+https://a114.azplay59.me/hls/streama268996/index.m3u8?cst=5c4c0e7b3d5aeabab877fc6f355bfd29
+#EXTINF:-1 tvg-logo="" group-title="Football", Ottawa – Buffalo | Stream #14
+https://a122.azplay59.me/hls/streama268996/index.m3u8?cst=27dedfc950a032db1cd06f9a1485c27c
+#EXTINF:-1 tvg-logo="" group-title="Football", Ottawa – Buffalo | Stream #15
+https://a51.azplay59.me/hls/streama270253/index.m3u8?cst=a0de18a0de6852b6006fee2207327215
+#EXTINF:-1 tvg-logo="" group-title="Football", Ottawa – Buffalo | Stream #16
+https://a115.azplay59.me/hls/streama270253/index.m3u8?cst=233aa6248291f81b2c0aa60488282bbf
+#EXTINF:-1 tvg-logo="" group-title="Football", Ottawa – Buffalo | Stream #17
+https://a122.azplay59.me/hls/streama271114/index.m3u8?cst=87179a6b610a8f05fdd8f1c29e3eed42
+#EXTINF:-1 tvg-logo="" group-title="Football", Ottawa – Buffalo | Stream #18
+https://a93.azplay59.me/hls/streama271114/index.m3u8?cst=13340b62f7de29d1507489650c627f6c
+#EXTINF:-1 tvg-logo="" group-title="Football", Ottawa – Buffalo | Stream #19
+https://a116.azplay59.me/hls/streama271615/index.m3u8?cst=7d003b6143397740ee29991caf2f6b6e
+#EXTINF:-1 tvg-logo="" group-title="Football", Ottawa – Buffalo | Stream #20
+https://a114.azplay59.me/hls/streama271615/index.m3u8?cst=096e97bfc3bec03fc0ec9b0509e6837e
+#EXTINF:-1 tvg-logo="" group-title="Football", Volendam – Eindhoven | Stream #1
+https://a121.azplay59.me/hls/streama272061/index.m3u8?cst=7b50a8b2d3e36283145a8d9f0faa2cd9
+#EXTINF:-1 tvg-logo="" group-title="Football", Volendam – Eindhoven | Stream #2
+https://a75.azplay59.me/hls/streama272061/index.m3u8?cst=3b8c8f7be913dcf3a60d23b8dccc2a6c
+#EXTINF:-1 tvg-logo="" group-title="Football", Emmen – Helmond Sport | Stream #1
+https://a25.azplay59.me/hls/streama268940/index.m3u8?cst=d1858686bc294e7bbe3ff9ae5c2ec91c
+#EXTINF:-1 tvg-logo="" group-title="Football", Emmen – Helmond Sport | Stream #2
+https://a122.azplay59.me/hls/streama268940/index.m3u8?cst=d80c77b1a6940dd0736e344381bb6248
+#EXTINF:-1 tvg-logo="" group-title="Football", Emmen – Helmond Sport | Stream #3
+https://a52.azplay59.me/hls/streama272067/index.m3u8?cst=f6753818df8d69fa3d75b6e939362813
+#EXTINF:-1 tvg-logo="" group-title="Football", Emmen – Helmond Sport | Stream #4
+https://a51.azplay59.me/hls/streama272067/index.m3u8?cst=ffe36e4c066c94162ee3b17f3827dda6
+#EXTINF:-1 tvg-logo="" group-title="Football", Emmen – Helmond Sport | Stream #5
+https://a74.azplay59.me/hls/streama272130/index.m3u8?cst=c9d5d6cdd5aa0a9707156b3f4ecef991
+#EXTINF:-1 tvg-logo="" group-title="Football", Emmen – Helmond Sport | Stream #6
+https://a80.azplay59.me/hls/streama272130/index.m3u8?cst=735a2fb91ba168210befa97971eac487
+#EXTINF:-1 tvg-logo="" group-title="Football", World Championships | Stream #1
+https://a118.azplay59.me/hls/streama266079/index.m3u8?cst=a89b3336da2e81fa13a1d6dccf50a7e4
+#EXTINF:-1 tvg-logo="" group-title="Football", World Championships | Stream #2
+https://a74.azplay59.me/hls/streama266079/index.m3u8?cst=933f2d7cf28c1cdc2f513748bb0062d9
+#EXTINF:-1 tvg-logo="" group-title="Football", World Championships | Stream #3
+https://a75.azplay59.me/hls/streama270518/index.m3u8?cst=0b3575dc26e07780dbf77da8d8d10547
+#EXTINF:-1 tvg-logo="" group-title="Football", World Championships | Stream #4
+https://a90.azplay59.me/hls/streama270518/index.m3u8?cst=a10a5ea402556fc35fee3ed2b4d9b3b8
+#EXTINF:-1 tvg-logo="" group-title="Football", World Championships | Stream #5
+https://a93.azplay59.me/hls/streama272290/index.m3u8?cst=ee35cbb420d36e9084df965484533e01
+#EXTINF:-1 tvg-logo="" group-title="Football", World Championships | Stream #6
+https://a120.azplay59.me/hls/streama272290/index.m3u8?cst=6f20aa754375e92244ecb52e9cc6790b
+#EXTINF:-1 tvg-logo="" group-title="Football", World Championships | Stream #7
+https://a121.azplay59.me/hls/streama272532/index.m3u8?cst=c22463fea8abb3278923d0cf23f67250
+#EXTINF:-1 tvg-logo="" group-title="Football", World Championships | Stream #8
+https://a120.azplay59.me/hls/streama272532/index.m3u8?cst=0107d6cd8e287aaee650688126272d5f
+#EXTINF:-1 tvg-logo="" group-title="Football", World Championships | Stream #9
+https://a27.azplay59.me/hls/streama271163/index.m3u8?cst=c567e932d1c9f6e36eeff68de3eec967
+#EXTINF:-1 tvg-logo="" group-title="Football", World Championships | Stream #10
+https://a90.azplay59.me/hls/streama271163/index.m3u8?cst=99985a1001da7df8a0ac0e92d2466a10
+#EXTINF:-1 tvg-logo="" group-title="Football", World Championships | Stream #11
+https://a85.azplay59.me/hls/streama271221/index.m3u8?cst=f34f5dd8451d4b45f1fe17162c4e38b7
+#EXTINF:-1 tvg-logo="" group-title="Football", World Championships | Stream #12
+https://a93.azplay59.me/hls/streama271221/index.m3u8?cst=192d6478a2d1901fefcb42dd363315b3
+#EXTINF:-1 tvg-logo="" group-title="Football", World Championships | Stream #13
+https://a119.azplay59.me/hls/streama272021/index.m3u8?cst=7b2011042cff2d3075dd297a803016ef
+#EXTINF:-1 tvg-logo="" group-title="Football", World Championships | Stream #14
+https://a52.azplay59.me/hls/streama272021/index.m3u8?cst=208107deade45d61e4b263d602edf77d
+#EXTINF:-1 tvg-logo="" group-title="Football", World Championships | Stream #15
+https://a119.azplay59.me/hls/streama272156/index.m3u8?cst=1b51684fcf53334bb61954740cbc859d
+#EXTINF:-1 tvg-logo="" group-title="Football", World Championships | Stream #16
+https://a74.azplay59.me/hls/streama272156/index.m3u8?cst=c74d635aa6124a628a223795b06ba319
+#EXTINF:-1 tvg-logo="" group-title="Football", Cuprum Gorzow – Katowice | Stream #1
+https://a75.azplay59.me/hls/streama268670/index.m3u8?cst=4889b162658bc703cf3a456e64a89ca6
+#EXTINF:-1 tvg-logo="" group-title="Football", Cuprum Gorzow – Katowice | Stream #2
+https://a93.azplay59.me/hls/streama268670/index.m3u8?cst=996bd5b829f3547d7fa55f76b6fe58e6
+#EXTINF:-1 tvg-logo="" group-title="Football", Cuprum Gorzow – Katowice | Stream #3
+https://a78.azplay59.me/hls/streama269129/index.m3u8?cst=bf7809d16b20a501d3cd5ac8cab6c97c
+#EXTINF:-1 tvg-logo="" group-title="Football", Cuprum Gorzow – Katowice | Stream #4
+https://a50.azplay59.me/hls/streama269129/index.m3u8?cst=d6e28de48dad0870cf848f5a39954fb2
+#EXTINF:-1 tvg-logo="" group-title="Football", Cuprum Gorzow – Katowice | Stream #5
+https://a59.azplay59.me/hls/streama269410/index.m3u8?cst=d7f0699c59dfb1f3224683a485e7f408
+#EXTINF:-1 tvg-logo="" group-title="Football", Cuprum Gorzow – Katowice | Stream #6
+https://a119.azplay59.me/hls/streama269410/index.m3u8?cst=b079a40df18795b98ff24fdbe026f61d
 #EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #1
-https://a120.azplay59.me/hls/streama206110/index.m3u8?cst=975fae1ee6f70d80ea58dd4388bb4b31
+https://a119.azplay59.me/hls/streama267935/index.m3u8?cst=964a713f16d00afe28f78666ef15b8ae
 #EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #2
-https://a114.azplay59.me/hls/streama260259/index.m3u8?cst=b8f5ef15cf83befa6bcabd6b2eb5346d
+https://a52.azplay59.me/hls/streama267935/index.m3u8?cst=324af20fe267db7a779e2ed5af266b7b
 #EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #3
-https://edge1.candyshop.st/live3/1q6qacpsmz/index.m3u8?st=X-OkzbWqENsEsLZ3-eDX7g
+https://a115.azplay59.me/hls/streama270622/index.m3u8?cst=a11461935dd26ec3932b4a1acfe61245
 #EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #4
-https://edge2.candyshop.st/live3/1q6qacpsmz/index.m3u8?st=X-OkzbWqENsEsLZ3-eDX7g
+https://a80.azplay59.me/hls/streama270622/index.m3u8?cst=a4551e58873d2e19fdee585dd24436bc
 #EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #5
-https://edge.candyshop.st/live3/1q6qacpsmz/index.m3u8?st=X-OkzbWqENsEsLZ3-eDX7g
+https://a49.azplay59.me/hls/streama268642/index.m3u8?cst=1155748aaa43474e1450eaa711f8e870
 #EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #6
-https://candyshop.st/live3/1q6qacpsmz/index.m3u8?st=X-OkzbWqENsEsLZ3-eDX7g
+https://a78.azplay59.me/hls/streama268642/index.m3u8?cst=11a0599c9e4569171e5f65c23006c662
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #7
+https://a49.azplay59.me/hls/streama270475/index.m3u8?cst=1e57fc6e6eb470ad1d5338211757073b
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #8
+https://a114.azplay59.me/hls/streama270475/index.m3u8?cst=ad276d703e6ccb942d922470e3416747
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #9
+https://a27.azplay59.me/hls/streama270868/index.m3u8?cst=d0eb601b19a6b324435aea5d191c8c8a
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #10
+https://a93.azplay59.me/hls/streama270868/index.m3u8?cst=00064c4751e38ed2636462aa9e023187
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #11
+https://a116.azplay59.me/hls/streama270969/index.m3u8?cst=e775e10b217405d242af4cc3fda8df65
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #12
+https://a80.azplay59.me/hls/streama270969/index.m3u8?cst=56492deeacfbdb55a4a8e795829918a9
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #13
+https://a25.azplay59.me/hls/streama271170/index.m3u8?cst=7e33fb15ba60970787ad41b0e208a2f8
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #14
+https://a74.azplay59.me/hls/streama271170/index.m3u8?cst=f3b7bab0d0406026c30f456502212ca8
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #15
+https://a90.azplay59.me/hls/streama271199/index.m3u8?cst=134d08a2aa7ae7616346854447204ca8
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #16
+https://a94.azplay59.me/hls/streama271199/index.m3u8?cst=49ad084ac43a053a8cfa2ec47347acea
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #17
+https://a119.azplay59.me/hls/streama271214/index.m3u8?cst=2282bcd516bdbceb9c65d0a01373f060
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #18
+https://a116.azplay59.me/hls/streama271214/index.m3u8?cst=5f544aaf3091c9917c96c04aabf19de1
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #19
+https://a50.azplay59.me/hls/streama271609/index.m3u8?cst=6de3aac8ef2a29ba7f8b30c118c7a69e
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #20
+https://a75.azplay59.me/hls/streama271609/index.m3u8?cst=e2476587e4939007767ef01745ad4ee5
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #21
+https://a117.azplay59.me/hls/streama272066/index.m3u8?cst=423c6523a09894353b550b1c46d0cbe4
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #22
+https://a94.azplay59.me/hls/streama272066/index.m3u8?cst=efe19c77ef95f6eb6146028951bf1b60
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #23
+https://a59.azplay59.me/hls/streama272224/index.m3u8?cst=9b4c48c994d3bb8993f6a1b47cea8203
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #24
+https://a73.azplay59.me/hls/streama272224/index.m3u8?cst=ff202f974254faf296814e255b90c09f
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #25
+https://a120.azplay59.me/hls/streama272305/index.m3u8?cst=41d203de4172557142a1fde787fcd282
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #26
+https://a116.azplay59.me/hls/streama272305/index.m3u8?cst=ef18ccc8b1e03e8785f205f1666da24a
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #27
+https://a121.azplay59.me/hls/streama206110/index.m3u8?cst=ca5c3599ce65b1410aabde6af69ea5b4
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #28
+https://a122.azplay59.me/hls/streama260259/index.m3u8?cst=3b83ea41cbc9af58f17d6a373d27fe8a
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #29
+https://candyshop.st/live3/1q6qacpsmz/index.m3u8?st=cvjrTSsADfZHYY8IFpGQJw
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #30
+https://edge1.candyshop.st/live3/1q6qacpsmz/index.m3u8?st=cvjrTSsADfZHYY8IFpGQJw
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #31
+https://edge2.candyshop.st/live3/1q6qacpsmz/index.m3u8?st=cvjrTSsADfZHYY8IFpGQJw
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #32
+https://edge.candyshop.st/live3/1q6qacpsmz/index.m3u8?st=cvjrTSsADfZHYY8IFpGQJw
+#EXTINF:-1 tvg-logo="" group-title="Football", Sochaux – Montpellier | Stream #1
+https://a27.azplay59.me/hls/streama271774/index.m3u8?cst=b59176ef3cfb66998d70ebeb3aad74ae
+#EXTINF:-1 tvg-logo="" group-title="Football", Sochaux – Montpellier | Stream #2
+https://a75.azplay59.me/hls/streama271774/index.m3u8?cst=2048280e30dabcbbaf1200dbefeabaf3
+#EXTINF:-1 tvg-logo="" group-title="Football", Sochaux – Montpellier | Stream #3
+https://a122.azplay59.me/hls/streama270939/index.m3u8?cst=bd256298f41d52c9471e61fdbc761f69
+#EXTINF:-1 tvg-logo="" group-title="Football", Sochaux – Montpellier | Stream #4
+https://a90.azplay59.me/hls/streama270939/index.m3u8?cst=0bf9fbc9674a3108ddad64123aa1ae5d
+#EXTINF:-1 tvg-logo="" group-title="Football", Sochaux – Montpellier | Stream #5
+https://a117.azplay59.me/hls/streama270940/index.m3u8?cst=2aac83c29a2fc8a4ed77c3e6a680ed1e
+#EXTINF:-1 tvg-logo="" group-title="Football", Sochaux – Montpellier | Stream #6
+https://a85.azplay59.me/hls/streama270940/index.m3u8?cst=88ed8b8f8273b0977ec7a9c17feaae57
+#EXTINF:-1 tvg-logo="" group-title="Football", Sochaux – Montpellier | Stream #7
+https://a59.azplay59.me/hls/streama272421/index.m3u8?cst=463b4f606ff74832a10f6e87a8a46476
+#EXTINF:-1 tvg-logo="" group-title="Football", Sochaux – Montpellier | Stream #8
+https://a93.azplay59.me/hls/streama272421/index.m3u8?cst=b9c2aef1500132812f8e2794ff756a13
+#EXTINF:-1 tvg-logo="" group-title="Football", Russia (W) – Greece (W) | Stream #1
+https://a75.azplay59.me/hls/streama271016/index.m3u8?cst=135c255b266fc647be7f824439133e0e
+#EXTINF:-1 tvg-logo="" group-title="Football", Russia (W) – Greece (W) | Stream #2
+https://a27.azplay59.me/hls/streama271016/index.m3u8?cst=5d7618eb0c5257c8914b3a1781231533
+#EXTINF:-1 tvg-logo="" group-title="Football", Russia (W) – Greece (W) | Stream #3
+https://a80.azplay59.me/hls/streama271878/index.m3u8?cst=1c832c97644eb44d0e665073295eb569
+#EXTINF:-1 tvg-logo="" group-title="Football", Russia (W) – Greece (W) | Stream #4
+https://a90.azplay59.me/hls/streama271878/index.m3u8?cst=718e65d49e61fdc5839bcc5185c188fd
+#EXTINF:-1 tvg-logo="" group-title="Football", Latina – Livorno | Stream #1
+https://a117.azplay59.me/hls/streama272225/index.m3u8?cst=82729199e09b572cf9a3fda15050613f
+#EXTINF:-1 tvg-logo="" group-title="Football", Latina – Livorno | Stream #2
+https://a51.azplay59.me/hls/streama272225/index.m3u8?cst=11266152391ff8832670881badfc34ea
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #1
+https://a49.azplay59.me/hls/streama272537/index.m3u8?cst=245aff9c7c6fcfc37bbecd575bdd5bc8
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #2
+https://a121.azplay59.me/hls/streama272537/index.m3u8?cst=40e4c155876aa59307fea213ea0f912f
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #3
+https://a27.azplay59.me/hls/streama271103/index.m3u8?cst=713662a7c6f13108f60b984806050c48
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #4
+https://a80.azplay59.me/hls/streama271103/index.m3u8?cst=8d5aa3986e9df9e1047aca7c74559194
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #5
+https://a50.azplay59.me/hls/streama271029/index.m3u8?cst=497a2c7ebd9cc723c7670922da200d91
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #6
+https://a75.azplay59.me/hls/streama271029/index.m3u8?cst=c60a5740b8cbab08021c44bb9b20d07c
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #7
+https://a85.azplay59.me/hls/streama268641/index.m3u8?cst=0cd6e2d83c344fd7b7c21b2806d2039d
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #8
+https://a85.azplay59.me/hls/streama268641/index.m3u8?cst=649d12d4d1884b020c65424a297d756c
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #9
+https://a85.azplay59.me/hls/streama269489/index.m3u8?cst=928fa559cf78118e93a2adb25d687983
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #10
+https://a90.azplay59.me/hls/streama269489/index.m3u8?cst=11ddea1e26ac014344d6cf136337458d
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #11
+https://a51.azplay59.me/hls/streama269530/index.m3u8?cst=ddb43e96cd62ad952be8c83484341d1a
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #12
+https://a80.azplay59.me/hls/streama269530/index.m3u8?cst=96229b0f9f9ed913c1d972ef74d7d25d
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #13
+https://a121.azplay59.me/hls/streama271158/index.m3u8?cst=c9accf3b5e39286f13133aeb520c4474
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #14
+https://a75.azplay59.me/hls/streama271158/index.m3u8?cst=e55aab566e6041252eeaceb5f8d39349
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #15
+https://a73.azplay59.me/hls/streama271207/index.m3u8?cst=0a9483ff985462c5b2068442c8e10498
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #16
+https://a90.azplay59.me/hls/streama271207/index.m3u8?cst=6df508ff56cf660a9703d0c80425db4d
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #17
+https://a116.azplay59.me/hls/streama271212/index.m3u8?cst=2fb8251ab098236ebf3ec4fe831e0cd3
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #18
+https://a78.azplay59.me/hls/streama271212/index.m3u8?cst=da331cb93fb6c040917be5f144e59b39
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #19
+https://a78.azplay59.me/hls/streama271876/index.m3u8?cst=11806f2a88ce31f1490044968edb96bf
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #20
+https://a78.azplay59.me/hls/streama271876/index.m3u8?cst=4e5d016ad83d935bff60dc5414deb107
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #21
+https://a51.azplay59.me/hls/streama272369/index.m3u8?cst=4a4058a7a52c3606e1fb86eb1831799c
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #22
+https://a27.azplay59.me/hls/streama272369/index.m3u8?cst=81e3f1977a4cc8525f9a65ad8b564d36
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #23
+https://a119.azplay59.me/hls/streama260252/index.m3u8?cst=4689daa19f1354a11b82034ccbedce0e
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #24
+https://a122.azplay59.me/hls/streama139842/index.m3u8?cst=244c22ac8daedccd9a775baea7cd99e7
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #25
+https://a49.azplay59.me/hls/streama247876/index.m3u8?cst=5594acbe26da71670c7936f32f2ebb6e
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #26
+https://a75.azplay59.me/hls/streama260255/index.m3u8?cst=ad0a0992c9217d6c69f712e1f6b580d9
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #27
+https://a94.azplay59.me/hls/streama260254/index.m3u8?cst=8449768bcdcd8ab2f4513e98804db65f
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #1
+https://a117.azplay59.me/hls/streama268822/index.m3u8?cst=1e0a9a2323b96465c0f2d07893f6b91f
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #2
+https://a114.azplay59.me/hls/streama268822/index.m3u8?cst=6a35d33b11f2802084d8374df7432cce
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #3
+https://a75.azplay59.me/hls/streama270623/index.m3u8?cst=ae9b030fd538dfd22b4015a29ede7861
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #4
+https://a59.azplay59.me/hls/streama270623/index.m3u8?cst=da391ffa1dae2e37b92d996f21f5a3f0
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #5
+https://a74.azplay59.me/hls/streama271467/index.m3u8?cst=c427446d1a589cc284e37b2ac0b841bf
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #6
+https://a121.azplay59.me/hls/streama271467/index.m3u8?cst=250634b1a8c971524a9e7af2996dcb70
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #7
+https://a90.azplay59.me/hls/streama272060/index.m3u8?cst=59673bdd504d791371dfabcc59d05ebf
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #8
+https://a85.azplay59.me/hls/streama272060/index.m3u8?cst=2e376e0babbc0b82ee35e34edfeec588
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #9
+https://a85.azplay59.me/hls/streama268788/index.m3u8?cst=b0c744b5449f1aeaee9338a4aaf64ed8
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #10
+https://a90.azplay59.me/hls/streama268788/index.m3u8?cst=5d25412fb906c04428d80c933cd50bd7
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #11
+https://a114.azplay59.me/hls/streama268668/index.m3u8?cst=4300b83e15fef92e188d73a3abfffd1b
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #12
+https://a51.azplay59.me/hls/streama268668/index.m3u8?cst=a5b5d746f054e14e901469529a555ceb
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #13
+https://a121.azplay59.me/hls/streama269881/index.m3u8?cst=7c0841744542325f242e53ae086d9970
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #14
+https://a94.azplay59.me/hls/streama269881/index.m3u8?cst=23bc11b47ec4d8365f93e9e1b2114e2f
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #15
+https://a90.azplay59.me/hls/streama270973/index.m3u8?cst=81ff22bdbcab2ea691ff96de2340ff47
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #16
+https://a119.azplay59.me/hls/streama270973/index.m3u8?cst=be9cf3148990f0a4dd78fe93547c776d
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #17
+https://a119.azplay59.me/hls/streama271166/index.m3u8?cst=a2d57e1d68a5f95e19436f3da2e1e279
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #18
+https://a114.azplay59.me/hls/streama271166/index.m3u8?cst=0df5d00f67586cc09cb01236a25b791b
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #19
+https://a94.azplay59.me/hls/streama271174/index.m3u8?cst=5c86cd67ad1fe92a108153a5ba736a5c
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #20
+https://a75.azplay59.me/hls/streama271174/index.m3u8?cst=d36b24589eb18fa0eeb50a80c0c5d62e
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #21
+https://a114.azplay59.me/hls/streama271213/index.m3u8?cst=be7d6f7d4778b7a44592cab851db23fe
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #22
+https://a85.azplay59.me/hls/streama271213/index.m3u8?cst=10d840973ec1dba48a398733e24be8fa
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #23
+https://a74.azplay59.me/hls/streama271611/index.m3u8?cst=df0efbaabc40f55c1ab2ec503b5d9da5
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #24
+https://a90.azplay59.me/hls/streama271611/index.m3u8?cst=89895bbc26c70f458eb35513d38282c7
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #25
+https://a119.azplay59.me/hls/streama271861/index.m3u8?cst=4e0a31beeac04cf49cf47b2961c79df2
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #26
+https://a121.azplay59.me/hls/streama271861/index.m3u8?cst=2ab36236e78e57e48c24a49d9677e118
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #27
+https://a85.azplay59.me/hls/streama268379/index.m3u8?cst=6d00ddb79ab41adfb99ffc4f148f9bc6
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #28
+https://a27.azplay59.me/hls/streama268347/index.m3u8?cst=c9165c762db6cedccf8faaef400c5453
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #29
+https://a74.azplay59.me/hls/streama248022/index.m3u8?cst=3ead25b675b4bef00d500cf8ab72bdcc
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #30
+https://a119.azplay59.me/hls/streama190057/index.m3u8?cst=3fc5ab896a63796bcd531f8d816e6d13
+#EXTINF:-1 tvg-logo="" group-title="Football", Benfica – Braga | Stream #1
+https://a90.azplay59.me/hls/streama268142/index.m3u8?cst=8cbdc23ab7f724b75aac04a372d7b1a3
+#EXTINF:-1 tvg-logo="" group-title="Football", Benfica – Braga | Stream #2
+https://a114.azplay59.me/hls/streama268142/index.m3u8?cst=f4abbfa32f91c080c03fc4bf162989c4
+#EXTINF:-1 tvg-logo="" group-title="Football", Benfica – Braga | Stream #3
+https://a59.azplay59.me/hls/streama271231/index.m3u8?cst=bbff71845f7527f338fbf51ea6966ad1
+#EXTINF:-1 tvg-logo="" group-title="Football", Benfica – Braga | Stream #4
+https://a115.azplay59.me/hls/streama271231/index.m3u8?cst=167ee53aef399f08cf402d2526cb3bda
+#EXTINF:-1 tvg-logo="" group-title="Football", Benfica – Braga | Stream #5
+https://a52.azplay59.me/hls/streama271192/index.m3u8?cst=f09172cf6cc35196f529d985232389bf
+#EXTINF:-1 tvg-logo="" group-title="Football", Benfica – Braga | Stream #6
+https://a27.azplay59.me/hls/streama271192/index.m3u8?cst=68424f1d8ad4bfcdd591c03d1235a4ed
+#EXTINF:-1 tvg-logo="" group-title="Football", Benfica – Braga | Stream #7
+https://a93.azplay59.me/hls/streama271566/index.m3u8?cst=c37999e8fc125587c951214b6c783d6e
+#EXTINF:-1 tvg-logo="" group-title="Football", Benfica – Braga | Stream #8
+https://a118.azplay59.me/hls/streama271566/index.m3u8?cst=e934971837d43d8bfb57a49a3a3c3c16
+#EXTINF:-1 tvg-logo="" group-title="Football", Benfica – Braga | Stream #9
+https://a122.azplay59.me/hls/streama271844/index.m3u8?cst=bd70116cc1ced139b78f46ade7f92709
+#EXTINF:-1 tvg-logo="" group-title="Football", Benfica – Braga | Stream #10
+https://a74.azplay59.me/hls/streama271844/index.m3u8?cst=392d907a37b59a2b81c32bb9f24228c3
+#EXTINF:-1 tvg-logo="" group-title="Football", Benfica – Braga | Stream #11
+https://a85.azplay59.me/hls/streama271869/index.m3u8?cst=189ba92adfaad66cd3137759590c9c61
+#EXTINF:-1 tvg-logo="" group-title="Football", Benfica – Braga | Stream #12
+https://a117.azplay59.me/hls/streama271869/index.m3u8?cst=79c73bbbdc78ef1c42278c9a83149b95
+#EXTINF:-1 tvg-logo="" group-title="Football", Benfica – Braga | Stream #13
+https://a27.azplay59.me/hls/streama272096/index.m3u8?cst=74fda727645e2bf93275ca13f9bda80b
+#EXTINF:-1 tvg-logo="" group-title="Football", Benfica – Braga | Stream #14
+https://a120.azplay59.me/hls/streama272096/index.m3u8?cst=203ae442cf79ea8a1989ca8328729812
+#EXTINF:-1 tvg-logo="" group-title="Football", Benfica – Braga | Stream #15
+https://a51.azplay59.me/hls/streama272562/index.m3u8?cst=c1f625a6de58fabddcf8f32c337df5dc
+#EXTINF:-1 tvg-logo="" group-title="Football", Hungary (W) – Denmark (W) | Stream #1
+https://a74.azplay59.me/hls/streama268643/index.m3u8?cst=68229c6e7dfbfcd4b547ff277941fec6
+#EXTINF:-1 tvg-logo="" group-title="Football", Hungary (W) – Denmark (W) | Stream #2
+https://a59.azplay59.me/hls/streama268643/index.m3u8?cst=35cddce69746f1c2b8e0b45462c75792
+#EXTINF:-1 tvg-logo="" group-title="Football", Hungary (W) – Denmark (W) | Stream #3
+https://a120.azplay59.me/hls/streama269740/index.m3u8?cst=7888cf012a7bbbfb6b64a7d6497a35bb
+#EXTINF:-1 tvg-logo="" group-title="Football", Hungary (W) – Denmark (W) | Stream #4
+https://a119.azplay59.me/hls/streama269740/index.m3u8?cst=21fd74d7eaa492626b2fac0c956016a0
+#EXTINF:-1 tvg-logo="" group-title="Football", Hungary (W) – Denmark (W) | Stream #5
+https://a78.azplay59.me/hls/streama270954/index.m3u8?cst=5b12b91dda07cff7a5f2a84f6eb8c074
+#EXTINF:-1 tvg-logo="" group-title="Football", Hungary (W) – Denmark (W) | Stream #6
+https://a49.azplay59.me/hls/streama270954/index.m3u8?cst=b4c2f8392ff21ca4b3ad932400ca817a
+#EXTINF:-1 tvg-logo="" group-title="Football", Hungary (W) – Denmark (W) | Stream #7
+https://a114.azplay59.me/hls/streama271017/index.m3u8?cst=20801b8bc22c7469dd683c6b7a16e554
+#EXTINF:-1 tvg-logo="" group-title="Football", Hungary (W) – Denmark (W) | Stream #8
+https://a118.azplay59.me/hls/streama271017/index.m3u8?cst=f5f26bc6f44d918db48b42110c5f0f67
+#EXTINF:-1 tvg-logo="" group-title="Football", Hungary (W) – Denmark (W) | Stream #9
+https://a74.azplay59.me/hls/streama272399/index.m3u8?cst=bedbafca71c41b58c8169acfa9181e49
+#EXTINF:-1 tvg-logo="" group-title="Football", Hungary (W) – Denmark (W) | Stream #10
+https://a116.azplay59.me/hls/streama272399/index.m3u8?cst=062879d53cb9bf3ef7ce168cc4a5ca7b
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City | Stream #1
+https://a50.azplay59.me/hls/streama272537/index.m3u8?cst=d8ae08549adb6be343c3e44a7e20fd88
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City | Stream #2
+https://a118.azplay59.me/hls/streama272537/index.m3u8?cst=b7487876c61beea011aefec9e4ac52ef
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City | Stream #3
+https://a119.azplay59.me/hls/streama271103/index.m3u8?cst=0350f39943e426e5effaa36eb081660d
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City | Stream #4
+https://a51.azplay59.me/hls/streama271103/index.m3u8?cst=1914e1ab262dca4f4bc9487e6cb45b6e
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City | Stream #5
+https://a120.azplay59.me/hls/streama271029/index.m3u8?cst=e60662e00ebdcefaf44b8633f4e82e35
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City | Stream #6
+https://a119.azplay59.me/hls/streama271029/index.m3u8?cst=6a79f5265269a831a5c16e5a4dd02cda
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City | Stream #7
+https://a80.azplay59.me/hls/streama268641/index.m3u8?cst=05496a2bd0bf6bfd5e53a8b85a510986
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City | Stream #8
+https://a121.azplay59.me/hls/streama268641/index.m3u8?cst=e47374f5f8e0b7cbe06c0548b553bcc7
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City | Stream #9
+https://a73.azplay59.me/hls/streama269489/index.m3u8?cst=20e9586edba785570482c1661b0bf29e
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City | Stream #10
+https://a117.azplay59.me/hls/streama269489/index.m3u8?cst=83bd3fbf880ff72c08ecc170725969b2
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City | Stream #11
+https://a94.azplay59.me/hls/streama269530/index.m3u8?cst=e2b16b5592b36918c9d772d35fd64f26
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City | Stream #12
+https://a90.azplay59.me/hls/streama269530/index.m3u8?cst=217f09f8695cc7195f48a1bd31b194fa
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City | Stream #13
+https://a80.azplay59.me/hls/streama271158/index.m3u8?cst=797417eb7d08865abe27e5ff981720b3
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City | Stream #14
+https://a116.azplay59.me/hls/streama271158/index.m3u8?cst=13bf29a3bb7d23e0754eee120d36dbef
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City | Stream #15
+https://a85.azplay59.me/hls/streama271207/index.m3u8?cst=196e3929f5f4446dd815403d5025a669
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City | Stream #16
+https://a116.azplay59.me/hls/streama271207/index.m3u8?cst=6a9492c0777299d8600cfa50f5bb014a
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City | Stream #17
+https://a59.azplay59.me/hls/streama271212/index.m3u8?cst=6d1db0928cd5c11ce25b6a4c52460485
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City | Stream #18
+https://a25.azplay59.me/hls/streama271212/index.m3u8?cst=938e7cae569482a6fc22b7ac96905d51
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City | Stream #19
+https://a120.azplay59.me/hls/streama271876/index.m3u8?cst=5c6bd25a30335785bce59fe7576a2aba
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City | Stream #20
+https://a94.azplay59.me/hls/streama271876/index.m3u8?cst=ebcf3eaf2205905f29c42937af2b7528
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City | Stream #21
+https://a122.azplay59.me/hls/streama272369/index.m3u8?cst=99bae2e5c2eabba90dbeee6ad3411396
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City | Stream #22
+https://a120.azplay59.me/hls/streama272369/index.m3u8?cst=190cfeafe52f2c2f9b047d71b8fd1f66
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City | Stream #23
+https://a59.azplay59.me/hls/streama260252/index.m3u8?cst=34253d7e402dbd176979a4409ddba624
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City | Stream #24
+https://a74.azplay59.me/hls/streama139842/index.m3u8?cst=e5d2e13ced1d9b4b2c9afea9d29b1f09
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City | Stream #25
+https://a25.azplay59.me/hls/streama247876/index.m3u8?cst=7e4b5d7c37b69205fe6b365c9f89dc4d
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City | Stream #26
+https://a122.azplay59.me/hls/streama260255/index.m3u8?cst=df580f00a537063ec6dbc131042b10ed
+#EXTINF:-1 tvg-logo="" group-title="Football", Hull City | Stream #27
+https://a59.azplay59.me/hls/streama260254/index.m3u8?cst=1f9cc86c154e9b0e21bd61f242fb7e57
 #EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #1
-https://a90.azplay59.me/hls/streama206110/index.m3u8?cst=71cfebd612aeef0002ee83b1c9abee23
+https://a25.azplay59.me/hls/streama267935/index.m3u8?cst=2572b01b6eaf0140206e320e1515985f
 #EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #2
-https://a115.azplay59.me/hls/streama260259/index.m3u8?cst=a9d8a1e5fffbae27ec96d57ac26feffe
+https://a117.azplay59.me/hls/streama267935/index.m3u8?cst=aced1e14135c63f791bf9568a002a711
 #EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #3
-https://candyshop.st/live3/1q6qacpsmz/index.m3u8?st=kQlGe9m4ciAws6SSCHlZTQ
+https://a120.azplay59.me/hls/streama270622/index.m3u8?cst=e1543ec51ca1cc81fe22093af2c63e9b
 #EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #4
-https://edge.candyshop.st/live3/1q6qacpsmz/index.m3u8?st=kQlGe9m4ciAws6SSCHlZTQ
+https://a52.azplay59.me/hls/streama270622/index.m3u8?cst=8d627a02f8a11d5565c1f36ed44a3326
 #EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #5
-https://edge2.candyshop.st/live3/1q6qacpsmz/index.m3u8?st=kQlGe9m4ciAws6SSCHlZTQ
+https://a122.azplay59.me/hls/streama268642/index.m3u8?cst=512b2496abbac89d1315a7b2740c17d5
 #EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #6
-https://edge1.candyshop.st/live3/1q6qacpsmz/index.m3u8?st=kQlGe9m4ciAws6SSCHlZTQ
-#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #1
-https://a80.azplay59.me/hls/streama260252/index.m3u8?cst=7de88c9e2258c89de4f3a10716a59948
-#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #2
-https://a25.azplay59.me/hls/streama139842/index.m3u8?cst=5eca1c15158be07ecb5ea780595f9369
-#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #3
-https://a93.azplay59.me/hls/streama247876/index.m3u8?cst=983060bee5e2b331f32c1a17f8bd4b5e
-#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #4
-https://a115.azplay59.me/hls/streama260255/index.m3u8?cst=f360e7eb5bb44bb0bb128afa02cda3de
-#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #5
-https://a122.azplay59.me/hls/streama260254/index.m3u8?cst=95a161e0c3e8f8cdf2366f01b3736e8b
+https://a80.azplay59.me/hls/streama268642/index.m3u8?cst=2547e709c6c11c1186cba0451756d5f1
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #7
+https://a119.azplay59.me/hls/streama270475/index.m3u8?cst=110d5baf5e15a34c07e9b1b0012cfae0
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #8
+https://a119.azplay59.me/hls/streama270475/index.m3u8?cst=4ab4b661f48a3ca77970b941cd789325
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #9
+https://a116.azplay59.me/hls/streama270868/index.m3u8?cst=82f74ef38b8b2100956577793fad1ed0
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #10
+https://a85.azplay59.me/hls/streama270868/index.m3u8?cst=52333aa7fcf81cb7042834e7fc4c4f37
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #11
+https://a119.azplay59.me/hls/streama270969/index.m3u8?cst=6e1bc99788fa9bbbf7aabafd8004e44b
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #12
+https://a120.azplay59.me/hls/streama270969/index.m3u8?cst=356263aba23558a5aded37c13eaec32b
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #13
+https://a114.azplay59.me/hls/streama271170/index.m3u8?cst=1db655b39fb61fa5c4295a205748d59a
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #14
+https://a121.azplay59.me/hls/streama271170/index.m3u8?cst=9b37a63d48e21bf7182ab977c2f7f6dd
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #15
+https://a116.azplay59.me/hls/streama271199/index.m3u8?cst=653c5f9754c72243f22d00f2d284aa66
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #16
+https://a119.azplay59.me/hls/streama271199/index.m3u8?cst=462f35f552e227d295ec5868d48d845e
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #17
+https://a118.azplay59.me/hls/streama271214/index.m3u8?cst=68802b015e41e30b95065508637d3414
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #18
+https://a78.azplay59.me/hls/streama271214/index.m3u8?cst=fc125e2dad1f7ee5a5794f51cb54546b
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #19
+https://a94.azplay59.me/hls/streama271609/index.m3u8?cst=b1b02013d7e16752832059eb6715f59b
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #20
+https://a93.azplay59.me/hls/streama271609/index.m3u8?cst=780fa9d1adef491109fc98614daa17d4
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #21
+https://a115.azplay59.me/hls/streama272066/index.m3u8?cst=e5c73ee31c49015a738f57aa8a6d7bfb
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #22
+https://a120.azplay59.me/hls/streama272066/index.m3u8?cst=d5cabfaad053bd9188c5f7c8cfdddebd
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #23
+https://a74.azplay59.me/hls/streama272224/index.m3u8?cst=cb8b473e3bf70c797509e2f7bf62eb21
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #24
+https://a49.azplay59.me/hls/streama272224/index.m3u8?cst=02913f28f3796f6a74db999f99b92cbd
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #25
+https://a117.azplay59.me/hls/streama272305/index.m3u8?cst=4d33314707fd697e78f571ce8168b137
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #26
+https://a122.azplay59.me/hls/streama272305/index.m3u8?cst=133d33baa816f20ad30f986e15e9f3f1
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #27
+https://a115.azplay59.me/hls/streama206110/index.m3u8?cst=744e18021d867afc007b97c5766dae14
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #28
+https://a120.azplay59.me/hls/streama260259/index.m3u8?cst=e3bcc411a4b5e851c3f0062e0594c88c
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #29
+https://edge2.candyshop.st/live3/1q6qacpsmz/index.m3u8?st=7CjZRMaikq4mp2tPsI1HvQ
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #30
+https://edge1.candyshop.st/live3/1q6qacpsmz/index.m3u8?st=7CjZRMaikq4mp2tPsI1HvQ
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #31
+https://edge.candyshop.st/live3/1q6qacpsmz/index.m3u8?st=7CjZRMaikq4mp2tPsI1HvQ
+#EXTINF:-1 tvg-logo="" group-title="Football", Juventus – Monza | Stream #32
+https://candyshop.st/live3/1q6qacpsmz/index.m3u8?st=7CjZRMaikq4mp2tPsI1HvQ
 #EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #1
-https://a119.azplay59.me/hls/streama268379/index.m3u8?cst=a968abf7740310781767eb9d26965213
+https://a59.azplay59.me/hls/streama268822/index.m3u8?cst=7d08222743d8a80c6b547daa15bd9422
 #EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #2
-https://a93.azplay59.me/hls/streama268347/index.m3u8?cst=c574fcf39dd20294775aa684e811632a
+https://a73.azplay59.me/hls/streama268822/index.m3u8?cst=a94a2977fc26994cc096016d051c0c5d
 #EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #3
-https://a122.azplay59.me/hls/streama248022/index.m3u8?cst=b34bc80f9238fb1d400d1cb1b0c7e103
+https://a117.azplay59.me/hls/streama270623/index.m3u8?cst=ada6dc0bc3147c53bc0fb0fad6a16112
 #EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #4
-https://a78.azplay59.me/hls/streama190057/index.m3u8?cst=865f89ce752cc02a2fc5a15ef3a2a98c
-#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #1
-https://a80.azplay59.me/hls/streama260252/index.m3u8?cst=febbd28c84b51c88de027386aa7c3aa9
-#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #2
-https://a122.azplay59.me/hls/streama139842/index.m3u8?cst=70e557f601f8e79ea935ab3be247a565
-#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #3
-https://a80.azplay59.me/hls/streama247876/index.m3u8?cst=2e964c895bddce03f67d6e3042839a42
-#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #4
-https://a116.azplay59.me/hls/streama260255/index.m3u8?cst=ff5de4a99f3cbcd757726e5a1ed4dafc
-#EXTINF:-1 tvg-logo="" group-title="Football", Hull City – Tottenham | Stream #5
-https://a121.azplay59.me/hls/streama260254/index.m3u8?cst=14efda0d0e8c8806c22e6d96affbf83d
-#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #1
-https://a119.azplay59.me/hls/streama268379/index.m3u8?cst=192b70cd25a9301956a8518c3b563f91
-#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #2
-https://a74.azplay59.me/hls/streama268347/index.m3u8?cst=a43d56c4f132107ae6bb3f6d973e8f82
-#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #3
-https://a52.azplay59.me/hls/streama248022/index.m3u8?cst=1d12199e30250123ec0a4f2808c3b5d9
-#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #4
-https://a78.azplay59.me/hls/streama190057/index.m3u8?cst=2645fdbebde33d590a6895cd31689a06
-#EXTINF:-1 tvg-logo="" group-title="Football", Benfica – Braga | Stream #1
-https://a59.azplay59.me/hls/streama272562/index.m3u8?cst=4fc4996b10f7c83e9909289a382d8685
-#EXTINF:-1 tvg-logo="" group-title="Football", Benfica – Braga | Stream #1
-https://a50.azplay59.me/hls/streama272562/index.m3u8?cst=d9c961838065e879ee8e1f2c152dc467
+https://a49.azplay59.me/hls/streama270623/index.m3u8?cst=83790a0e7b7878bafd0d39091a5c6a30
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #5
+https://a52.azplay59.me/hls/streama271467/index.m3u8?cst=faf7a51247ee31795ee7467edb7fac56
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #6
+https://a115.azplay59.me/hls/streama271467/index.m3u8?cst=e73f997a29a6284474f6928ffe0c1dc8
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #7
+https://a80.azplay59.me/hls/streama272060/index.m3u8?cst=3912b117e819c7418c8bd093cdacd93e
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #8
+https://a78.azplay59.me/hls/streama272060/index.m3u8?cst=53ef1a5f14fc315fa958ec9c1bb90a50
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #9
+https://a116.azplay59.me/hls/streama268788/index.m3u8?cst=21f08c7e19d9ac92638b2ac931ff2966
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #10
+https://a75.azplay59.me/hls/streama268788/index.m3u8?cst=74f03959816d91ba82421436f08850d4
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #11
+https://a93.azplay59.me/hls/streama268668/index.m3u8?cst=03d35e2da1d0e3865cbd20521548679c
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #12
+https://a118.azplay59.me/hls/streama268668/index.m3u8?cst=53d646c8b4d3e1a0cbfc2a39b1d2c3b6
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #13
+https://a49.azplay59.me/hls/streama269881/index.m3u8?cst=efe73b6900ac4ae52b43f87ae317e67b
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #14
+https://a25.azplay59.me/hls/streama269881/index.m3u8?cst=69ee5f2ce4c19511cb6448a5ec0fa854
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #15
+https://a59.azplay59.me/hls/streama270973/index.m3u8?cst=b23ad5dea6a388f936596ad0f7c62d0a
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #16
+https://a114.azplay59.me/hls/streama270973/index.m3u8?cst=f0d2c010e914d6a1ddac72f6576732ca
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #17
+https://a59.azplay59.me/hls/streama271166/index.m3u8?cst=ad12cdeb00570203a645abe47c0d7c1d
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #18
+https://a121.azplay59.me/hls/streama271166/index.m3u8?cst=71aacd59413ff9cbcd9af628e836dba0
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #19
+https://a115.azplay59.me/hls/streama271174/index.m3u8?cst=beec6c91325898c961f60ac7d4c70345
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #20
+https://a51.azplay59.me/hls/streama271174/index.m3u8?cst=ee344fa1cfd7ed28989b4f2bfe2c5eed
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #21
+https://a51.azplay59.me/hls/streama271213/index.m3u8?cst=92784f9ac4d65fb5cbc95e6973cb1f82
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #22
+https://a118.azplay59.me/hls/streama271213/index.m3u8?cst=8db5d54443f43e6159dac67bc07fe43a
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #23
+https://a85.azplay59.me/hls/streama271611/index.m3u8?cst=307b599327b94e3b393cfa160dcd1f49
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #24
+https://a114.azplay59.me/hls/streama271611/index.m3u8?cst=c794b79dbc8e437a8213e89e6b0cb94e
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #25
+https://a74.azplay59.me/hls/streama271861/index.m3u8?cst=a7d26e295b92bb276b86ea58093417da
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #26
+https://a118.azplay59.me/hls/streama271861/index.m3u8?cst=ebb09c421e128bd3b67a25733a2a14cc
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #27
+https://a120.azplay59.me/hls/streama268379/index.m3u8?cst=016593d59ac329070afb403966b3e288
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #28
+https://a80.azplay59.me/hls/streama268347/index.m3u8?cst=6bdbf50a76bbca3ee23388b6f75428db
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #29
+https://a27.azplay59.me/hls/streama248022/index.m3u8?cst=e001a94a8ba0a9bddf9ea648660a25f0
+#EXTINF:-1 tvg-logo="" group-title="Football", Espanyol – Celta | Stream #30
+https://a75.azplay59.me/hls/streama190057/index.m3u8?cst=226962fe89584fe10207d6c8d03a9169
