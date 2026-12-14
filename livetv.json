@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 14, 2026, 06:33 PM",
+  "last_updated": "Dec 14, 2026, 06:46 PM",
   "event_count": 87,
   "events": {
     "events": [
@@ -130,7 +130,7 @@
           {
             "channel_name": "Stream #1",
             "stream_type": "HLS",
-            "url": "https://a90.azplay59.me/hls/streama270935/index.m3u8?cst=1e2e41ed539f026670b36482b0f336c2",
+            "url": "https://a94.azplay59.me/hls/streama270935/index.m3u8?cst=3aca71a1328e67089d59dad9f7e92e0b",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -139,7 +139,7 @@
           {
             "channel_name": "Stream #2",
             "stream_type": "HLS",
-            "url": "https://a74.azplay59.me/hls/streama270935/index.m3u8?cst=b61cba9585aca663c0d577dfcba68516",
+            "url": "https://a119.azplay59.me/hls/streama270935/index.m3u8?cst=d93d00e0eb79514adbbd6da616e46c3d",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -148,7 +148,7 @@
           {
             "channel_name": "Stream #3",
             "stream_type": "HLS",
-            "url": "https://a90.azplay59.me/hls/streama270955/index.m3u8?cst=719875679270eddb8a74ec5b4d2155f7",
+            "url": "https://a80.azplay59.me/hls/streama270955/index.m3u8?cst=9d8d2aa47424e82170d38c37a63ac996",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -157,7 +157,7 @@
           {
             "channel_name": "Stream #4",
             "stream_type": "HLS",
-            "url": "https://a80.azplay59.me/hls/streama270955/index.m3u8?cst=b710c3c2aaab9d1dac19c4068851a198",
+            "url": "https://a73.azplay59.me/hls/streama270955/index.m3u8?cst=9178801aabf55e092213e1d379bd1fb5",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -317,7 +317,7 @@
           {
             "channel_name": "Stream #1",
             "stream_type": "HLS",
-            "url": "https://embedded.slevel.ru/translations/OTk5NGY4YzJkNjA1ZGY2ZjQwYTIyZTQ0ZGJiMjcyZGY6NDU0Mzk4NzoyNzo6/playlist3.m3u8?sign=MTc5NzI1ODgyMzpmOTAwZmMxNDZiZjgyYTVkMTE4ZmEwNGIxOTFlM2I1N2U5ZjE4M2Ux",
+            "url": "https://embedded.slevel.ru/translations/OTk5NGY4YzJkNjA1ZGY2ZjQwYTIyZTQ0ZGJiMjcyZGY6NDU0Mzk4NzoyNzo6/playlist3.m3u8?sign=MTc5NzI1OTU3MDpjMzE5NTA1ZTQ2MWM3YzU3YjNlMGExNDRhOGJjYmJkMDFkN2UzNjNk",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -348,17 +348,7 @@
           }
         },
         "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://edge.wedd48c.top/premium1/index.m3u8",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          }
-        ]
+        "channels": []
       },
       {
         "title": "Sokol Krasnoyarsk – Norilsk",
@@ -387,7 +377,7 @@
           {
             "channel_name": "Stream #1",
             "stream_type": "HLS",
-            "url": "https://embedded.slevel.ru/translations/OTk5NGY4YzJkNjA1ZGY2ZjQwYTIyZTQ0ZGJiMjcyZGY6NDU0Mzk4NzoyNzo6/playlist3.m3u8?sign=MTc5NzI1ODgzNDoyM2E5NTg2Mjg0Y2ZjZjRlNGQxNGQyN2ZhYTEzMTViNzA1ZWM0OGU3",
+            "url": "https://embedded.slevel.ru/translations/OTk5NGY4YzJkNjA1ZGY2ZjQwYTIyZTQ0ZGJiMjcyZGY6NDU0Mzk4NzoyNzo6/playlist3.m3u8?sign=MTc5NzI1OTU3NTo0ODMxNDY5ZmZjNjUzMzhlOWM3NmM2MTEzOWIwNTM2OTNiNWUxNzkw",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -404,8 +394,8 @@
         "slug": "liaoning-flying-leopards-tianjin-pioneers",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 06:33 PM",
-          "end_time_bst": "Dec 14, 2026, 09:33 PM"
+          "start_time_bst": "Dec 14, 2026, 06:45 PM",
+          "end_time_bst": "Dec 14, 2026, 09:45 PM"
         },
         "teams": {
           "team_a": {
@@ -429,8 +419,8 @@
         "slug": "jilin-northeast-tigers-zhejiang-lions",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 06:33 PM",
-          "end_time_bst": "Dec 14, 2026, 09:33 PM"
+          "start_time_bst": "Dec 14, 2026, 06:45 PM",
+          "end_time_bst": "Dec 14, 2026, 09:45 PM"
         },
         "teams": {
           "team_a": {
@@ -454,8 +444,8 @@
         "slug": "jiangsu-dragons-zhejiang-golden-bulls",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 06:33 PM",
-          "end_time_bst": "Dec 14, 2026, 09:33 PM"
+          "start_time_bst": "Dec 14, 2026, 06:45 PM",
+          "end_time_bst": "Dec 14, 2026, 09:45 PM"
         },
         "teams": {
           "team_a": {
@@ -479,8 +469,8 @@
         "slug": "guangzhou-beijing-royal-fighters",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 06:33 PM",
-          "end_time_bst": "Dec 14, 2026, 09:33 PM"
+          "start_time_bst": "Dec 14, 2026, 06:45 PM",
+          "end_time_bst": "Dec 14, 2026, 09:45 PM"
         },
         "teams": {
           "team_a": {
@@ -504,8 +494,8 @@
         "slug": "guangdong-southern-tigers-sichuan-blue-whales",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 06:33 PM",
-          "end_time_bst": "Dec 14, 2026, 09:33 PM"
+          "start_time_bst": "Dec 14, 2026, 06:45 PM",
+          "end_time_bst": "Dec 14, 2026, 09:45 PM"
         },
         "teams": {
           "team_a": {
@@ -529,8 +519,8 @@
         "slug": "beijing-ducks-fujian-xunxing",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 06:33 PM",
-          "end_time_bst": "Dec 14, 2026, 09:33 PM"
+          "start_time_bst": "Dec 14, 2026, 06:45 PM",
+          "end_time_bst": "Dec 14, 2026, 09:45 PM"
         },
         "teams": {
           "team_a": {
@@ -572,7 +562,7 @@
           {
             "channel_name": "Stream #1",
             "stream_type": "HLS",
-            "url": "https://a90.azplay59.me/hls/streama272439/index.m3u8?cst=ab1343e4044fe40309cf6d3f58a1f06c",
+            "url": "https://a121.azplay59.me/hls/streama272439/index.m3u8?cst=361ab8db61b0ab8abc91a62110c8cf24",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -581,7 +571,7 @@
           {
             "channel_name": "Stream #2",
             "stream_type": "HLS",
-            "url": "https://a119.azplay59.me/hls/streama272439/index.m3u8?cst=bc765bec725710cfbe7bc66bf214b84e",
+            "url": "https://a90.azplay59.me/hls/streama272439/index.m3u8?cst=b00881a5852ab86a2764436983c3cd16",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -616,7 +606,7 @@
           {
             "channel_name": "Stream #1",
             "stream_type": "HLS",
-            "url": "https://a85.azplay59.me/hls/streama268837/index.m3u8?cst=78e08054fc9f13301dae372d5e149793",
+            "url": "https://a85.azplay59.me/hls/streama268837/index.m3u8?cst=953b8a401cf43e9cad06069140f7b74f",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -625,7 +615,7 @@
           {
             "channel_name": "Stream #2",
             "stream_type": "HLS",
-            "url": "https://a73.azplay59.me/hls/streama268837/index.m3u8?cst=d0be11e7f7722ee1774eb42f578caeb5",
+            "url": "https://a121.azplay59.me/hls/streama268837/index.m3u8?cst=d53a93d727e7b605c008a8e827327dba",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -634,7 +624,7 @@
           {
             "channel_name": "Stream #3",
             "stream_type": "HLS",
-            "url": "https://a51.azplay59.me/hls/streama269484/index.m3u8?cst=bb7605d279d630ed1b6009436afc4756",
+            "url": "https://a117.azplay59.me/hls/streama269484/index.m3u8?cst=27e8939f9cdd4213dfed64495c724985",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -643,7 +633,7 @@
           {
             "channel_name": "Stream #4",
             "stream_type": "HLS",
-            "url": "https://a51.azplay59.me/hls/streama269484/index.m3u8?cst=2fa05b47bae27142676de817f0b075b6",
+            "url": "https://a115.azplay59.me/hls/streama269484/index.m3u8?cst=2286bd85197768df5568cdb9c2da0a10",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -652,7 +642,7 @@
           {
             "channel_name": "Stream #5",
             "stream_type": "HLS",
-            "url": "https://a27.azplay59.me/hls/streama270465/index.m3u8?cst=afc6c892e643d9757900866472a2bd0e",
+            "url": "https://a51.azplay59.me/hls/streama270465/index.m3u8?cst=e4230f4162d0e6ef61c3572d4dc5ef7a",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -661,7 +651,7 @@
           {
             "channel_name": "Stream #6",
             "stream_type": "HLS",
-            "url": "https://a52.azplay59.me/hls/streama270465/index.m3u8?cst=eb6d6f268f26e43ea07756cdaaaa3500",
+            "url": "https://a80.azplay59.me/hls/streama270465/index.m3u8?cst=94cf649ad5c5111dd7a95645ad090841",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -2245,31 +2235,6 @@
         "channels": []
       },
       {
-        "title": "Beitar Jerusalem – Hapoel Tel Aviv",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "beitar-jerusalem-hapoel-tel-aviv",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 12:30 AM",
-          "end_time_bst": "Dec 15, 2026, 03:30 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Beitar Jerusalem",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Hapoel Tel Aviv",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Spain – Germany",
         "sport": "Football",
         "sub_category": "Football",
@@ -2313,6 +2278,31 @@
           },
           "team_b": {
             "name": "Lorenzo Joaquin Rodriguez",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Felgueiras – Torreense",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "felgueiras-torreense",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 15, 2026, 12:45 AM",
+          "end_time_bst": "Dec 15, 2026, 03:45 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Felgueiras",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Torreense",
             "logo": null
           }
         },
