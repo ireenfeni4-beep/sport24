@@ -1,6 +1,6 @@
 {
-  "last_updated": "Dec 14, 2026, 05:54 PM",
-  "event_count": 76,
+  "last_updated": "Dec 14, 2026, 06:23 PM",
+  "event_count": 87,
   "events": {
     "events": [
       {
@@ -72,31 +72,6 @@
           },
           "team_b": {
             "name": "Agstafa Junior",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Kickstart (W) – Nita FA (W)",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "kickstart-w-nita-fa-w",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 03:30 PM",
-          "end_time_bst": "Dec 14, 2026, 06:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Kickstart (W)",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Nita FA (W)",
             "logo": null
           }
         },
@@ -226,7 +201,44 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a122.azplay59.me/hls/streama270935/index.m3u8?cst=edfa4a29a8e27c9b5210e1839f781d3f",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a74.azplay59.me/hls/streama270935/index.m3u8?cst=96fe98c7ec252c424458b7e82a5b4a27",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #3",
+            "stream_type": "HLS",
+            "url": "https://a78.azplay59.me/hls/streama270955/index.m3u8?cst=f42073f1e02f0dd720566e6dd88ae0bc",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #4",
+            "stream_type": "HLS",
+            "url": "https://a73.azplay59.me/hls/streama270955/index.m3u8?cst=6892c066ed224aa20666ae6f3aa97b9b",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          }
+        ]
       },
       {
         "title": "Obolon – Epitsentr",
@@ -251,32 +263,44 @@
           }
         },
         "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Guangdong Southern Tigers – Sichuan Blue Whales",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "guangdong-southern-tigers-sichuan-blue-whales",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 05:35 PM",
-          "end_time_bst": "Dec 14, 2026, 08:35 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Guangdong Southern Tigers",
-            "logo": null
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a51.azplay59.me/hls/streama270935/index.m3u8?cst=6d77d03d52ff7e59661bec6782fc8e98",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
           },
-          "team_b": {
-            "name": "Sichuan Blue Whales",
-            "logo": null
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a120.azplay59.me/hls/streama270935/index.m3u8?cst=fff4f9faf42da55bcbdc205dcd91c1c0",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #3",
+            "stream_type": "HLS",
+            "url": "https://a74.azplay59.me/hls/streama270955/index.m3u8?cst=4f093b5e7d908c26d81fabc2b8d5a4e1",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #4",
+            "stream_type": "HLS",
+            "url": "https://a115.azplay59.me/hls/streama270955/index.m3u8?cst=878949736641b5f9d630795375ad1b6d",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
           }
-        },
-        "logo": null,
-        "channels": []
+        ]
       },
       {
         "title": "Liaoning Flying Leopards – Tianjin Pioneers",
@@ -354,31 +378,6 @@
         "channels": []
       },
       {
-        "title": "Guangzhou – Beijing Royal Fighters",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "guangzhou-beijing-royal-fighters",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 05:35 PM",
-          "end_time_bst": "Dec 14, 2026, 08:35 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Guangzhou",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Beijing Royal Fighters",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Guangdong Southern Tigers – Sichuan Blue Whales",
         "sport": "Football",
         "sub_category": "Football",
@@ -429,31 +428,6 @@
         "channels": []
       },
       {
-        "title": "Liaoning Flying Leopards – Tianjin Pioneers",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "liaoning-flying-leopards-tianjin-pioneers",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 05:53 PM",
-          "end_time_bst": "Dec 14, 2026, 08:53 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Liaoning Flying Leopards",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Tianjin Pioneers",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Sokol Krasnoyarsk – Norilsk",
         "sport": "Football",
         "sub_category": "Football",
@@ -480,42 +454,7 @@
           {
             "channel_name": "Stream #1",
             "stream_type": "HLS",
-            "url": "https://embedded.slevel.ru/translations/OTk5NGY4YzJkNjA1ZGY2ZjQwYTIyZTQ0ZGJiMjcyZGY6NDU0Mzk4NzoyNzo6/playlist3.m3u8?sign=MTc5NzI1NjQzNDphOWFmZDcxYmM5MzFlNDkwMDAxMDU4NDQyNjg0NTk2NWI1NmMyNzcx",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Persib Bandung – PSS Sleman",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "persib-bandung-pss-sleman",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 06:00 PM",
-          "end_time_bst": "Dec 14, 2026, 09:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Persib Bandung",
-            "logo": null
-          },
-          "team_b": {
-            "name": "PSS Sleman",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://edge.wedd48c.top/premium1/index.m3u8",
+            "url": "https://embedded.slevel.ru/translations/OTk5NGY4YzJkNjA1ZGY2ZjQwYTIyZTQ0ZGJiMjcyZGY6NDU0Mzk4NzoyNzo6/playlist3.m3u8?sign=MTc5NzI1ODE4MTo1MGEyMzgzODNhYTc2MDAwMmE3N2Q0Mzc3MjI3NzhmNGU4YjE3NTRm",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -610,13 +549,163 @@
           {
             "channel_name": "Stream #1",
             "stream_type": "HLS",
-            "url": "https://embedded.slevel.ru/translations/OTk5NGY4YzJkNjA1ZGY2ZjQwYTIyZTQ0ZGJiMjcyZGY6NDU0Mzk4NzoyNzo6/playlist3.m3u8?sign=MTc5NzI1NjQ0MTplMDZiNzY5MzBiZjYzZjk3ZGExOTYyZTJmNjQ3ZDBlZWZiMDUwYjcy",
+            "url": "https://embedded.slevel.ru/translations/OTk5NGY4YzJkNjA1ZGY2ZjQwYTIyZTQ0ZGJiMjcyZGY6NDU0Mzk4NzoyNzo6/playlist3.m3u8?sign=MTc5NzI1ODE4ODphZjBhODg4YTJhNzk2NmQ2ZjhiN2M3YWMzZTUyOTdkZDRmMGY1Nzhh",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
             }
           }
         ]
+      },
+      {
+        "title": "Liaoning Flying Leopards – Tianjin Pioneers",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "liaoning-flying-leopards-tianjin-pioneers",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 14, 2026, 06:22 PM",
+          "end_time_bst": "Dec 14, 2026, 09:22 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Liaoning Flying Leopards",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Tianjin Pioneers",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Jilin Northeast Tigers – Zhejiang Lions",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "jilin-northeast-tigers-zhejiang-lions",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 14, 2026, 06:22 PM",
+          "end_time_bst": "Dec 14, 2026, 09:22 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Jilin Northeast Tigers",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Zhejiang Lions",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Jiangsu Dragons – Zhejiang Golden Bulls",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "jiangsu-dragons-zhejiang-golden-bulls",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 14, 2026, 06:22 PM",
+          "end_time_bst": "Dec 14, 2026, 09:22 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Jiangsu Dragons",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Zhejiang Golden Bulls",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Guangzhou – Beijing Royal Fighters",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "guangzhou-beijing-royal-fighters",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 14, 2026, 06:22 PM",
+          "end_time_bst": "Dec 14, 2026, 09:22 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Guangzhou",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Beijing Royal Fighters",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Guangdong Southern Tigers – Sichuan Blue Whales",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "guangdong-southern-tigers-sichuan-blue-whales",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 14, 2026, 06:22 PM",
+          "end_time_bst": "Dec 14, 2026, 09:22 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Guangdong Southern Tigers",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Sichuan Blue Whales",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Beijing Ducks – Fujian Xunxing",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "beijing-ducks-fujian-xunxing",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 14, 2026, 06:22 PM",
+          "end_time_bst": "Dec 14, 2026, 09:22 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Beijing Ducks",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Fujian Xunxing",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
       },
       {
         "title": "Scottish Open",
@@ -641,7 +730,62 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a49.azplay59.me/hls/streama268837/index.m3u8?cst=b9ea342b02544e5749ebd4953e665c6a",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a27.azplay59.me/hls/streama268837/index.m3u8?cst=da6b6ed7b5e49e2217c2974cc601e6ef",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #3",
+            "stream_type": "HLS",
+            "url": "https://a119.azplay59.me/hls/streama269484/index.m3u8?cst=db95dcddbe66fc915b76b6509a3d3b95",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #4",
+            "stream_type": "HLS",
+            "url": "https://a74.azplay59.me/hls/streama269484/index.m3u8?cst=a4b3b142235c6710b180bc8e40012655",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #5",
+            "stream_type": "HLS",
+            "url": "https://a120.azplay59.me/hls/streama270465/index.m3u8?cst=58f1decc4bbabbcbc52278ec7ffbdc2f",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #6",
+            "stream_type": "HLS",
+            "url": "https://a75.azplay59.me/hls/streama270465/index.m3u8?cst=a2c7521c5cd569eceb2a713c4271b3b3",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          }
+        ]
       },
       {
         "title": "Netherlands – Belgium",
@@ -669,12 +813,12 @@
         "channels": []
       },
       {
-        "title": "Kerala Blasters – Punjab",
+        "title": "Kyrgyzstan – Afghanistan",
         "sport": "Football",
         "sub_category": "Football",
         "status": "LIVE",
         "is_hot": true,
-        "slug": "kerala-blasters-punjab",
+        "slug": "kyrgyzstan-afghanistan",
         "schedule": {
           "timezone": "BST (UTC+6)",
           "start_time_bst": "Dec 14, 2026, 08:00 PM",
@@ -682,11 +826,11 @@
         },
         "teams": {
           "team_a": {
-            "name": "Kerala Blasters",
+            "name": "Kyrgyzstan",
             "logo": null
           },
           "team_b": {
-            "name": "Punjab",
+            "name": "Afghanistan",
             "logo": null
           }
         },
@@ -712,31 +856,6 @@
           },
           "team_b": {
             "name": "Romania (W)",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Kyrgyzstan – Afghanistan",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "kyrgyzstan-afghanistan",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 08:00 PM",
-          "end_time_bst": "Dec 14, 2026, 11:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Kyrgyzstan",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Afghanistan",
             "logo": null
           }
         },
@@ -794,31 +913,6 @@
         "channels": []
       },
       {
-        "title": "ZED – Petrojet",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "zed-petrojet",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 09:00 PM",
-          "end_time_bst": "Dec 15, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "ZED",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Petrojet",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "CSK VVS – Buran Voronezh",
         "sport": "Football",
         "sub_category": "Football",
@@ -869,24 +963,24 @@
         "channels": []
       },
       {
-        "title": "Mariam Bolkvadze (W) – Liv Boulard (W)",
+        "title": "AEK – Olympiacos",
         "sport": "Football",
         "sub_category": "Football",
         "status": "LIVE",
         "is_hot": true,
-        "slug": "mariam-bolkvadze-w-liv-boulard-w",
+        "slug": "aek-olympiacos",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 09:15 PM",
-          "end_time_bst": "Dec 15, 2026, 12:15 AM"
+          "start_time_bst": "Dec 14, 2026, 09:00 PM",
+          "end_time_bst": "Dec 15, 2026, 12:00 AM"
         },
         "teams": {
           "team_a": {
-            "name": "Mariam Bolkvadze (W)",
+            "name": "AEK",
             "logo": null
           },
           "team_b": {
-            "name": "Liv Boulard (W)",
+            "name": "Olympiacos",
             "logo": null
           }
         },
@@ -1044,6 +1138,31 @@
         "channels": []
       },
       {
+        "title": "Mariam Bolkvadze (W) – Liv Boulard (W)",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "mariam-bolkvadze-w-liv-boulard-w",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 14, 2026, 09:30 PM",
+          "end_time_bst": "Dec 15, 2026, 12:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Mariam Bolkvadze (W)",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Liv Boulard (W)",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Fenerbahce 2 (W) – Konya (W)",
         "sport": "Football",
         "sub_category": "Football",
@@ -1062,56 +1181,6 @@
           },
           "team_b": {
             "name": "Konya (W)",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Slavia Sofia – CSKA Sofia",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "slavia-sofia-cska-sofia",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 10:00 PM",
-          "end_time_bst": "Dec 15, 2026, 01:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Slavia Sofia",
-            "logo": null
-          },
-          "team_b": {
-            "name": "CSKA Sofia",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Karpaty – Kryvbas",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "karpaty-kryvbas",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 10:00 PM",
-          "end_time_bst": "Dec 15, 2026, 01:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Karpaty",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Kryvbas",
             "logo": null
           }
         },
@@ -1294,31 +1363,6 @@
         "channels": []
       },
       {
-        "title": "Jiangsu Dragons – Zhejiang Golden Bulls",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "jiangsu-dragons-zhejiang-golden-bulls",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 10:13 PM",
-          "end_time_bst": "Dec 15, 2026, 01:13 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Jiangsu Dragons",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Zhejiang Golden Bulls",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Hungary (W) – USA (W)",
         "sport": "Football",
         "sub_category": "Football",
@@ -1337,81 +1381,6 @@
           },
           "team_b": {
             "name": "USA (W)",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Beijing Ducks – Fujian Xunxing",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "beijing-ducks-fujian-xunxing",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 10:29 PM",
-          "end_time_bst": "Dec 15, 2026, 01:29 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Beijing Ducks",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Fujian Xunxing",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Norway (W) – Spain (W)",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "norway-w-spain-w",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 10:30 PM",
-          "end_time_bst": "Dec 15, 2026, 01:30 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Norway (W)",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Spain (W)",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Kiekko-Espoo – Jukurit",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "kiekko-espoo-jukurit",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 10:30 PM",
-          "end_time_bst": "Dec 15, 2026, 01:30 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Kiekko-Espoo",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Jukurit",
             "logo": null
           }
         },
@@ -1444,24 +1413,49 @@
         "channels": []
       },
       {
-        "title": "Lisa Pigato (W) – Aneta Laboutkova (W)",
+        "title": "Kiekko-Espoo – Jukurit",
         "sport": "Football",
         "sub_category": "Football",
         "status": "LIVE",
         "is_hot": true,
-        "slug": "lisa-pigato-w-aneta-laboutkova-w",
+        "slug": "kiekko-espoo-jukurit",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 10:45 PM",
-          "end_time_bst": "Dec 15, 2026, 01:45 AM"
+          "start_time_bst": "Dec 14, 2026, 10:30 PM",
+          "end_time_bst": "Dec 15, 2026, 01:30 AM"
         },
         "teams": {
           "team_a": {
-            "name": "Lisa Pigato (W)",
+            "name": "Kiekko-Espoo",
             "logo": null
           },
           "team_b": {
-            "name": "Aneta Laboutkova (W)",
+            "name": "Jukurit",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Norway (W) – Spain (W)",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "norway-w-spain-w",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 14, 2026, 10:30 PM",
+          "end_time_bst": "Dec 15, 2026, 01:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Norway (W)",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Spain (W)",
             "logo": null
           }
         },
@@ -1644,6 +1638,56 @@
         "channels": []
       },
       {
+        "title": "Vladyslav Orlov – Fermin Tenti",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "vladyslav-orlov-fermin-tenti",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 14, 2026, 11:00 PM",
+          "end_time_bst": "Dec 15, 2026, 02:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Vladyslav Orlov",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Fermin Tenti",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Lisa Pigato (W) – Aneta Laboutkova (W)",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "lisa-pigato-w-aneta-laboutkova-w",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 14, 2026, 11:00 PM",
+          "end_time_bst": "Dec 15, 2026, 02:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Lisa Pigato (W)",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Aneta Laboutkova (W)",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Mersin (W) – Gallardo (W)",
         "sport": "Football",
         "sub_category": "Football",
@@ -1744,31 +1788,6 @@
         "channels": []
       },
       {
-        "title": "Vladyslav Orlov – Fermin Tenti",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "vladyslav-orlov-fermin-tenti",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 11:00 PM",
-          "end_time_bst": "Dec 15, 2026, 02:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Vladyslav Orlov",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Fermin Tenti",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Novo Vrieme – Rijeka",
         "sport": "Football",
         "sub_category": "Football",
@@ -1844,24 +1863,24 @@
         "channels": []
       },
       {
-        "title": "Guangzhou – Beijing Royal Fighters",
+        "title": "Hapoel Galil Elion – Hapoel Be`er Sheva",
         "sport": "Football",
         "sub_category": "Football",
         "status": "LIVE",
         "is_hot": true,
-        "slug": "guangzhou-beijing-royal-fighters",
+        "slug": "hapoel-galil-elion-hapoel-be-er-sheva",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 03:25 AM",
-          "end_time_bst": "Dec 15, 2026, 06:25 AM"
+          "start_time_bst": "Dec 14, 2026, 11:55 PM",
+          "end_time_bst": "Dec 15, 2026, 02:55 AM"
         },
         "teams": {
           "team_a": {
-            "name": "Guangzhou",
+            "name": "Hapoel Galil Elion",
             "logo": null
           },
           "team_b": {
-            "name": "Beijing Royal Fighters",
+            "name": "Hapoel Be`er Sheva",
             "logo": null
           }
         },
@@ -1869,24 +1888,399 @@
         "channels": []
       },
       {
-        "title": "Jilin Northeast Tigers – Zhejiang Lions",
+        "title": "Hapoel Haifa – Hapoel Beer Sheva",
         "sport": "Football",
         "sub_category": "Football",
         "status": "LIVE",
         "is_hot": true,
-        "slug": "jilin-northeast-tigers-zhejiang-lions",
+        "slug": "hapoel-haifa-hapoel-beer-sheva",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 04:21 AM",
-          "end_time_bst": "Dec 15, 2026, 07:21 AM"
+          "start_time_bst": "Dec 15, 2026, 12:00 AM",
+          "end_time_bst": "Dec 15, 2026, 03:00 AM"
         },
         "teams": {
           "team_a": {
-            "name": "Jilin Northeast Tigers",
+            "name": "Hapoel Haifa",
             "logo": null
           },
           "team_b": {
-            "name": "Zhejiang Lions",
+            "name": "Hapoel Beer Sheva",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Arges Pitesti – U Craiova",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "arges-pitesti-u-craiova",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 15, 2026, 12:00 AM",
+          "end_time_bst": "Dec 15, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Arges Pitesti",
+            "logo": null
+          },
+          "team_b": {
+            "name": "U Craiova",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Nordsjaelland – Lyngby",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "nordsjaelland-lyngby",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 15, 2026, 12:00 AM",
+          "end_time_bst": "Dec 15, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Nordsjaelland",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Lyngby",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Piast Gliwice – Zaglebie Lubin",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "piast-gliwice-zaglebie-lubin",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 15, 2026, 12:00 AM",
+          "end_time_bst": "Dec 15, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Piast Gliwice",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Zaglebie Lubin",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Benfica B – Vizela",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "benfica-b-vizela",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 15, 2026, 12:00 AM",
+          "end_time_bst": "Dec 15, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Benfica B",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Vizela",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Teplice – Sparta Prague",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "teplice-sparta-prague",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 15, 2026, 12:00 AM",
+          "end_time_bst": "Dec 15, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Teplice",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Sparta Prague",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Chemik Police (W) – Bydgoszcz (W)",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "chemik-police-w-bydgoszcz-w",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 15, 2026, 12:00 AM",
+          "end_time_bst": "Dec 15, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Chemik Police (W)",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Bydgoszcz (W)",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Nis – Karadjordje",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "nis-karadjordje",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 15, 2026, 12:00 AM",
+          "end_time_bst": "Dec 15, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Nis",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Karadjordje",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Berfu Cengiz (W) – Aneta Kucmova (W)",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "berfu-cengiz-w-aneta-kucmova-w",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 15, 2026, 12:00 AM",
+          "end_time_bst": "Dec 15, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Berfu Cengiz (W)",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Aneta Kucmova (W)",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Spain (W) – Italy (W)",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "spain-w-italy-w",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 15, 2026, 12:00 AM",
+          "end_time_bst": "Dec 15, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Spain (W)",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Italy (W)",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Ultimate Pool",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "ultimate-pool",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 15, 2026, 12:00 AM",
+          "end_time_bst": "Dec 15, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Ultimate Pool",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Ultimate Pool",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Ultimate Pool",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "ultimate-pool",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 15, 2026, 12:00 AM",
+          "end_time_bst": "Dec 15, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Ultimate Pool",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Ultimate Pool",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Warsaw (W) – SMS ZPRP Plock (W)",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "warsaw-w-sms-zprp-plock-w",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 15, 2026, 12:00 AM",
+          "end_time_bst": "Dec 15, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Warsaw (W)",
+            "logo": null
+          },
+          "team_b": {
+            "name": "SMS ZPRP Plock (W)",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "German Championship",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "german-championship",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 15, 2026, 12:00 AM",
+          "end_time_bst": "Dec 15, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "German Championship",
+            "logo": null
+          },
+          "team_b": {
+            "name": "German Championship",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Maccabi Ashdod – Hapoel Eilat",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "maccabi-ashdod-hapoel-eilat",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 15, 2026, 12:05 AM",
+          "end_time_bst": "Dec 15, 2026, 03:05 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Maccabi Ashdod",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Hapoel Eilat",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Ironi Kiryat Ata – Hapoel Holon",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "ironi-kiryat-ata-hapoel-holon",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 15, 2026, 12:15 AM",
+          "end_time_bst": "Dec 15, 2026, 03:15 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Ironi Kiryat Ata",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Hapoel Holon",
             "logo": null
           }
         },
