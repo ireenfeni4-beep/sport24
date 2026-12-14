@@ -1,6 +1,6 @@
 {
-  "last_updated": "Dec 14, 2026, 05:03 AM",
-  "event_count": 65,
+  "last_updated": "Dec 14, 2026, 07:33 AM",
+  "event_count": 38,
   "events": {
     "events": [
       {
@@ -29,411 +29,6 @@
         "channels": []
       },
       {
-        "title": "Oklahoma – Toronto",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "oklahoma-toronto",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 02:30 AM",
-          "end_time_bst": "Dec 14, 2026, 05:30 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Oklahoma",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Toronto",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Colo Colo – Universidad de Chile",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "colo-colo-universidad-de-chile",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 03:00 AM",
-          "end_time_bst": "Dec 14, 2026, 06:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Colo Colo",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Universidad de Chile",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Calgary Wranglers – Coachella Valley",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "calgary-wranglers-coachella-valley",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 03:00 AM",
-          "end_time_bst": "Dec 14, 2026, 06:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Calgary Wranglers",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Coachella Valley",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Toronto Marlies – Syracuse Crunch",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "toronto-marlies-syracuse-crunch",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 03:00 AM",
-          "end_time_bst": "Dec 14, 2026, 06:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Toronto Marlies",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Syracuse Crunch",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Chicago Wolves – Milwaukee",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "chicago-wolves-milwaukee",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 03:00 AM",
-          "end_time_bst": "Dec 14, 2026, 06:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Chicago Wolves",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Milwaukee",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Las Vegas Raiders – Los Angeles Chargers",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "las-vegas-raiders-los-angeles-chargers",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 03:05 AM",
-          "end_time_bst": "Dec 14, 2026, 06:05 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Las Vegas Raiders",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Los Angeles Chargers",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "San Francisco 49ers – Los Angeles Rams",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "san-francisco-49ers-los-angeles-rams",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 03:25 AM",
-          "end_time_bst": "Dec 14, 2026, 06:25 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "San Francisco 49ers",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Los Angeles Rams",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Seattle Seahawks – New York Giants",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "seattle-seahawks-new-york-giants",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 03:25 AM",
-          "end_time_bst": "Dec 14, 2026, 06:25 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Seattle Seahawks",
-            "logo": null
-          },
-          "team_b": {
-            "name": "New York Giants",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Univ Catolica Quito – LDU Quito",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "univ-catolica-quito-ldu-quito",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 03:30 AM",
-          "end_time_bst": "Dec 14, 2026, 06:30 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Univ Catolica Quito",
-            "logo": null
-          },
-          "team_b": {
-            "name": "LDU Quito",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://edge.wedd48c.top/premium1215/index.m3u8",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Macara – Aucas",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "macara-aucas",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 03:30 AM",
-          "end_time_bst": "Dec 14, 2026, 06:30 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Macara",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Aucas",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://edge.wedd48c.top/premium1216/index.m3u8",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Alianza Lima – Universitario",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "alianza-lima-universitario",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 04:00 AM",
-          "end_time_bst": "Dec 14, 2026, 07:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Alianza Lima",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Universitario",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Hershey Bears – Charlotte Checkers",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "hershey-bears-charlotte-checkers",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 04:00 AM",
-          "end_time_bst": "Dec 14, 2026, 07:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Hershey Bears",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Charlotte Checkers",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Indiana – Detroit",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "indiana-detroit",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 04:00 AM",
-          "end_time_bst": "Dec 14, 2026, 07:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Indiana",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Detroit",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://edge.wedd48c.top/premium23/index.m3u8",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Wilkes-Barre/Scranton – Lehigh Valley Phantoms",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "wilkes-barre-scranton-lehigh-valley-phantoms",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 04:05 AM",
-          "end_time_bst": "Dec 14, 2026, 07:05 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Wilkes-Barre/Scranton",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Lehigh Valley Phantoms",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Eczacibasi (W) – Vakifbank (W)",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "eczacibasi-w-vakifbank-w",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 04:55 AM",
-          "end_time_bst": "Dec 14, 2026, 07:55 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Eczacibasi (W)",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Vakifbank (W)",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Rangers – Columbus",
         "sport": "Football",
         "sub_category": "Football",
@@ -452,31 +47,6 @@
           },
           "team_b": {
             "name": "Columbus",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Chicago – Houston",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "chicago-houston",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 05:00 AM",
-          "end_time_bst": "Dec 14, 2026, 08:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Chicago",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Houston",
             "logo": null
           }
         },
@@ -509,12 +79,12 @@
         "channels": []
       },
       {
-        "title": "Costa Rica U16 (W) – Nicaragua U16 (W)",
+        "title": "Vancouver Giants – Wenatchee Wild",
         "sport": "Football",
         "sub_category": "Football",
         "status": "LIVE",
         "is_hot": true,
-        "slug": "costa-rica-u16-w-nicaragua-u16-w",
+        "slug": "vancouver-giants-wenatchee-wild",
         "schedule": {
           "timezone": "BST (UTC+6)",
           "start_time_bst": "Dec 14, 2026, 05:00 AM",
@@ -522,11 +92,11 @@
         },
         "teams": {
           "team_a": {
-            "name": "Costa Rica U16 (W)",
+            "name": "Vancouver Giants",
             "logo": null
           },
           "team_b": {
-            "name": "Nicaragua U16 (W)",
+            "name": "Wenatchee Wild",
             "logo": null
           }
         },
@@ -559,66 +129,6 @@
         "channels": []
       },
       {
-        "title": "Chicago – Houston",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "chicago-houston",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 05:00 AM",
-          "end_time_bst": "Dec 14, 2026, 08:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Chicago",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Houston",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Indiana – Detroit",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "indiana-detroit",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 05:02 AM",
-          "end_time_bst": "Dec 14, 2026, 08:02 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Indiana",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Detroit",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://edge.wedd48c.top/premium23/index.m3u8",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          }
-        ]
-      },
-      {
         "title": "Santa Fe – Atl Bucaramanga",
         "sport": "Football",
         "sub_category": "Football",
@@ -637,6 +147,56 @@
           },
           "team_b": {
             "name": "Atl Bucaramanga",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "San Luis – Antofagasta",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "san-luis-antofagasta",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 14, 2026, 05:30 AM",
+          "end_time_bst": "Dec 14, 2026, 08:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "San Luis",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Antofagasta",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Toronto – Anaheim",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "toronto-anaheim",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 14, 2026, 06:00 AM",
+          "end_time_bst": "Dec 14, 2026, 09:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Toronto",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Anaheim",
             "logo": null
           }
         },
@@ -669,6 +229,66 @@
         "channels": []
       },
       {
+        "title": "River Plate – Boca Juniors",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "river-plate-boca-juniors",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 14, 2026, 06:00 AM",
+          "end_time_bst": "Dec 14, 2026, 09:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "River Plate",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Boca Juniors",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://edge.wedd48c.top/premium787/index.m3u8",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Portland Winterhawks – Seattle Thunderbirds",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "portland-winterhawks-seattle-thunderbirds",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 14, 2026, 06:00 AM",
+          "end_time_bst": "Dec 14, 2026, 09:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Portland Winterhawks",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Seattle Thunderbirds",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "South Australian Scorpions (W) – Western Australia (W)",
         "sport": "Football",
         "sub_category": "Football",
@@ -687,6 +307,56 @@
           },
           "team_b": {
             "name": "Western Australia (W)",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Antigua GFC – Xelaju MC",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "antigua-gfc-xelaju-mc",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 14, 2026, 06:00 AM",
+          "end_time_bst": "Dec 14, 2026, 09:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Antigua GFC",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Xelaju MC",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Portland Winterhawks – Seattle Thunderbirds",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "portland-winterhawks-seattle-thunderbirds",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 14, 2026, 06:00 AM",
+          "end_time_bst": "Dec 14, 2026, 09:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Portland Winterhawks",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Seattle Thunderbirds",
             "logo": null
           }
         },
@@ -744,39 +414,104 @@
         "channels": []
       },
       {
-        "title": "River Plate – Boca Juniors",
+        "title": "Everett Silvertips – Penticton Vees",
         "sport": "Football",
         "sub_category": "Football",
         "status": "LIVE",
         "is_hot": true,
-        "slug": "river-plate-boca-juniors",
+        "slug": "everett-silvertips-penticton-vees",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 06:00 AM",
-          "end_time_bst": "Dec 14, 2026, 09:00 AM"
+          "start_time_bst": "Dec 14, 2026, 06:05 AM",
+          "end_time_bst": "Dec 14, 2026, 09:05 AM"
         },
         "teams": {
           "team_a": {
-            "name": "River Plate",
+            "name": "Everett Silvertips",
             "logo": null
           },
           "team_b": {
-            "name": "Boca Juniors",
+            "name": "Penticton Vees",
             "logo": null
           }
         },
         "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://edge.wedd48c.top/premium787/index.m3u8",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
+        "channels": []
+      },
+      {
+        "title": "Everett Silvertips – Penticton Vees",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "everett-silvertips-penticton-vees",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 14, 2026, 06:05 AM",
+          "end_time_bst": "Dec 14, 2026, 09:05 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Everett Silvertips",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Penticton Vees",
+            "logo": null
           }
-        ]
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Pinheiros – Gimnasia y Esgrima LP",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "pinheiros-gimnasia-y-esgrima-lp",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 14, 2026, 06:10 AM",
+          "end_time_bst": "Dec 14, 2026, 09:10 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Pinheiros",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Gimnasia y Esgrima LP",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Pinheiros – Gimnasia CR",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "pinheiros-gimnasia-cr",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 14, 2026, 06:10 AM",
+          "end_time_bst": "Dec 14, 2026, 09:10 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Pinheiros",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Gimnasia CR",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
       },
       {
         "title": "Argentina (W) – China (W)",
@@ -797,6 +532,31 @@
           },
           "team_b": {
             "name": "China (W)",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Saint-Louis – Tampa Bay",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "saint-louis-tampa-bay",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 14, 2026, 07:00 AM",
+          "end_time_bst": "Dec 14, 2026, 10:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Saint-Louis",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Tampa Bay",
             "logo": null
           }
         },
@@ -826,7 +586,17 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://edge.wedd48c.top/premium69/index.m3u8",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          }
+        ]
       },
       {
         "title": "Saint-Louis – Tampa Bay",
@@ -879,6 +649,106 @@
         "channels": []
       },
       {
+        "title": "Green Bay Packers – Buffalo Bills",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "green-bay-packers-buffalo-bills",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 14, 2026, 07:20 AM",
+          "end_time_bst": "Dec 14, 2026, 10:20 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Green Bay Packers",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Buffalo Bills",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Dominican Republic U16 (W) – Panama U16 (W)",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "dominican-republic-u16-w-panama-u16-w",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 14, 2026, 07:30 AM",
+          "end_time_bst": "Dec 14, 2026, 10:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Dominican Republic U16 (W)",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Panama U16 (W)",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "San Antonio – LA Clippers",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "san-antonio-la-clippers",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 14, 2026, 07:32 AM",
+          "end_time_bst": "Dec 14, 2026, 10:32 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "San Antonio",
+            "logo": null
+          },
+          "team_b": {
+            "name": "LA Clippers",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Pinheiros – Gimnasia CR",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "pinheiros-gimnasia-cr",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 14, 2026, 07:32 AM",
+          "end_time_bst": "Dec 14, 2026, 10:32 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Pinheiros",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Gimnasia CR",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Sacramento – New Orleans",
         "sport": "Football",
         "sub_category": "Football",
@@ -901,7 +771,17 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://edge.wedd48c.top/premium4/index.m3u8",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          }
+        ]
       },
       {
         "title": "Guadalajara – Cruz Azul",
@@ -929,24 +809,24 @@
         "channels": []
       },
       {
-        "title": "Las Vegas Raiders – Los Angeles Chargers",
+        "title": "James Kent Trotter – Amit Vales",
         "sport": "Football",
         "sub_category": "Football",
         "status": "LIVE",
         "is_hot": true,
-        "slug": "las-vegas-raiders-los-angeles-chargers",
+        "slug": "james-kent-trotter-amit-vales",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 02:21 PM",
-          "end_time_bst": "Dec 14, 2026, 05:21 PM"
+          "start_time_bst": "Dec 14, 2026, 12:00 PM",
+          "end_time_bst": "Dec 14, 2026, 03:00 PM"
         },
         "teams": {
           "team_a": {
-            "name": "Las Vegas Raiders",
+            "name": "James Kent Trotter",
             "logo": null
           },
           "team_b": {
-            "name": "Los Angeles Chargers",
+            "name": "Amit Vales",
             "logo": null
           }
         },
@@ -954,24 +834,74 @@
         "channels": []
       },
       {
-        "title": "Oklahoma – Toronto",
+        "title": "Florent Bax – Thijs Boogaard",
         "sport": "Football",
         "sub_category": "Football",
         "status": "LIVE",
         "is_hot": true,
-        "slug": "oklahoma-toronto",
+        "slug": "florent-bax-thijs-boogaard",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 06:10 PM",
-          "end_time_bst": "Dec 14, 2026, 09:10 PM"
+          "start_time_bst": "Dec 14, 2026, 12:00 PM",
+          "end_time_bst": "Dec 14, 2026, 03:00 PM"
         },
         "teams": {
           "team_a": {
-            "name": "Oklahoma",
+            "name": "Florent Bax",
             "logo": null
           },
           "team_b": {
-            "name": "Toronto",
+            "name": "Thijs Boogaard",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Karan Singh – Robert Strombachs",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "karan-singh-robert-strombachs",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 14, 2026, 01:30 PM",
+          "end_time_bst": "Dec 14, 2026, 04:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Karan Singh",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Robert Strombachs",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Markus Malaszszak – Marat Sharipov",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "markus-malaszszak-marat-sharipov",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 14, 2026, 01:30 PM",
+          "end_time_bst": "Dec 14, 2026, 04:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Markus Malaszszak",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Marat Sharipov",
             "logo": null
           }
         },
@@ -997,106 +927,6 @@
           },
           "team_b": {
             "name": "Bangladesh",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Seattle Seahawks – New York Giants",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "seattle-seahawks-new-york-giants",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 10:10 PM",
-          "end_time_bst": "Dec 15, 2026, 01:10 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Seattle Seahawks",
-            "logo": null
-          },
-          "team_b": {
-            "name": "New York Giants",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "The NFL Redzone",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "the-nfl-redzone",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 12:00 AM",
-          "end_time_bst": "Dec 15, 2026, 03:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "The NFL Redzone",
-            "logo": null
-          },
-          "team_b": {
-            "name": "The NFL Redzone",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "World Tour, Rio de Janeiro",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "world-tour-rio-de-janeiro",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 12:30 AM",
-          "end_time_bst": "Dec 15, 2026, 03:30 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "World Tour, Rio de Janeiro",
-            "logo": null
-          },
-          "team_b": {
-            "name": "World Tour, Rio de Janeiro",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "World Championships",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "world-championships",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 01:15 AM",
-          "end_time_bst": "Dec 15, 2026, 04:15 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "World Championships",
-            "logo": null
-          },
-          "team_b": {
-            "name": "World Championships",
             "logo": null
           }
         },
@@ -1139,351 +969,6 @@
         ]
       },
       {
-        "title": "Calgary Wranglers – Coachella Valley",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "calgary-wranglers-coachella-valley",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 03:00 AM",
-          "end_time_bst": "Dec 15, 2026, 06:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Calgary Wranglers",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Coachella Valley",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Toronto Marlies – Syracuse Crunch",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "toronto-marlies-syracuse-crunch",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 03:00 AM",
-          "end_time_bst": "Dec 15, 2026, 06:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Toronto Marlies",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Syracuse Crunch",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Chicago Wolves – Milwaukee",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "chicago-wolves-milwaukee",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 03:00 AM",
-          "end_time_bst": "Dec 15, 2026, 06:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Chicago Wolves",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Milwaukee",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Colo Colo – Universidad de Chile",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "colo-colo-universidad-de-chile",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 03:00 AM",
-          "end_time_bst": "Dec 15, 2026, 06:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Colo Colo",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Universidad de Chile",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Iowa Wolves – Grand Rapids Gold",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "iowa-wolves-grand-rapids-gold",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 03:00 AM",
-          "end_time_bst": "Dec 15, 2026, 06:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Iowa Wolves",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Grand Rapids Gold",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Valley Suns – Stockton Kings",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "valley-suns-stockton-kings",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 03:00 AM",
-          "end_time_bst": "Dec 15, 2026, 06:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Valley Suns",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Stockton Kings",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Monteros – Ciudad",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "monteros-ciudad",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 03:00 AM",
-          "end_time_bst": "Dec 15, 2026, 06:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Monteros",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Ciudad",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Victoriaville Tigres – Drummondville",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "victoriaville-tigres-drummondville",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 03:00 AM",
-          "end_time_bst": "Dec 15, 2026, 06:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Victoriaville Tigres",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Drummondville",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Rouyn-Noranda Huskies – Moncton Wildcats",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "rouyn-noranda-huskies-moncton-wildcats",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 03:00 AM",
-          "end_time_bst": "Dec 15, 2026, 06:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Rouyn-Noranda Huskies",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Moncton Wildcats",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Shawinigan Cataractes – Drummondville",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "shawinigan-cataractes-drummondville",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 03:00 AM",
-          "end_time_bst": "Dec 15, 2026, 06:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Shawinigan Cataractes",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Drummondville",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "San Francisco 49ers – Los Angeles Rams",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "san-francisco-49ers-los-angeles-rams",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 03:25 AM",
-          "end_time_bst": "Dec 15, 2026, 06:25 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "San Francisco 49ers",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Los Angeles Rams",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Univ Catolica Quito – LDU Quito",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "univ-catolica-quito-ldu-quito",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 03:30 AM",
-          "end_time_bst": "Dec 15, 2026, 06:30 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Univ Catolica Quito",
-            "logo": null
-          },
-          "team_b": {
-            "name": "LDU Quito",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://edge.wedd48c.top/premium1215/index.m3u8",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Macara – Aucas",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "macara-aucas",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 03:30 AM",
-          "end_time_bst": "Dec 15, 2026, 06:30 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Macara",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Aucas",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://edge.wedd48c.top/premium1216/index.m3u8",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          }
-        ]
-      },
-      {
         "title": "World Tour, Rio de Janeiro",
         "sport": "Football",
         "sub_category": "Football",
@@ -1502,206 +987,6 @@
           },
           "team_b": {
             "name": "World Tour, Rio de Janeiro",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Alianza Lima – Universitario",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "alianza-lima-universitario",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 04:00 AM",
-          "end_time_bst": "Dec 15, 2026, 07:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Alianza Lima",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Universitario",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Hershey Bears – Charlotte Checkers",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "hershey-bears-charlotte-checkers",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 04:00 AM",
-          "end_time_bst": "Dec 15, 2026, 07:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Hershey Bears",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Charlotte Checkers",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Argentina – France",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "argentina-france",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 04:00 AM",
-          "end_time_bst": "Dec 15, 2026, 07:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Argentina",
-            "logo": null
-          },
-          "team_b": {
-            "name": "France",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Bonn – Toronto",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "bonn-toronto",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 04:00 AM",
-          "end_time_bst": "Dec 15, 2026, 07:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Bonn",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Toronto",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Wilkes-Barre/Scranton – Lehigh Valley Phantoms",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "wilkes-barre-scranton-lehigh-valley-phantoms",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 04:05 AM",
-          "end_time_bst": "Dec 15, 2026, 07:05 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Wilkes-Barre/Scranton",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Lehigh Valley Phantoms",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "UB – Amsterdam",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "ub-amsterdam",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 04:30 AM",
-          "end_time_bst": "Dec 15, 2026, 07:30 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "UB",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Amsterdam",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Eczacibasi (W) – Vakifbank (W)",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "eczacibasi-w-vakifbank-w",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 04:55 AM",
-          "end_time_bst": "Dec 15, 2026, 07:55 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Eczacibasi (W)",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Vakifbank (W)",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Desert Vipers – Gulf Giants",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "desert-vipers-gulf-giants",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 20, 2026, 08:30 PM",
-          "end_time_bst": "Dec 20, 2026, 11:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Desert Vipers",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Gulf Giants",
             "logo": null
           }
         },
