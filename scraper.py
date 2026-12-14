@@ -1,8 +1,10 @@
 import asyncio
+import base64
 import html
 import json
 import logging
 import re
+import time
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -108,50 +110,85 @@ def calculate_match_status(start_dt: datetime, is_live_site: bool, early_minutes
         return "UPCOMING"
     return "LIVE"
 
+async def fetch_wedd_tokenized_stream(client: httpx.AsyncClient, raw_stream_url: str, page_html: str, referer_url: str) -> str:
+    """
+    edge.wedd48c.top এর জন্য api/playlist-token কল করে ?t=...&_=... সহ পূর্ণাঙ্গ লিংক তৈরি করা
+    """
+    try:
+        # লিঙ্ক থেকে slug বের করা (যেমন: /premium1/index.m3u8 -> premium1)
+        slug_match = re.search(r'/([^/?#]+)/index\.m3u8', raw_stream_url)
+        if not slug_match:
+            return raw_stream_url
+
+        slug = slug_match.group(1)
+        base_host = f"{urlsplit(raw_stream_url).scheme}://{urlsplit(raw_stream_url).netloc}"
+
+        # পেজ থেকে tk বা টোকেন প্যারামিটার খোঁজা
+        tk_match = re.search(r'["\']?tk["\']?\s*[:=]\s*["\']([^"\']+)["\']', page_html)
+        if not tk_match:
+            tk_match = re.search(r'playlist-token\?[^"\']*tk=([^"\'&\s]+)', page_html)
+
+        if tk_match:
+            tk = tk_match.group(1)
+            token_api_url = f"{base_host}/api/playlist-token?slug={slug}&tk={tk}"
+            
+            headers = {
+                "User-Agent": STREAM_UA,
+                "Referer": referer_url,
+                "Origin": "https://dembed.st",
+                "Accept": "application/json, text/plain, */*"
+            }
+            resp = await client.get(token_api_url, headers=headers, timeout=6.0)
+            if resp.status_code == 200:
+                data = resp.json()
+                # এপিআই রেসপন্স থেকে টোকেন নেওয়া
+                token_val = data.get("token") or data.get("t") or data.get("raw")
+                if token_val:
+                    ts = int(time.time() * 1000)
+                    return f"{raw_stream_url}?t={token_val}&_={ts}"
+    except Exception as e:
+        log.debug(f"Wedd token fetch error: {e}")
+
+    return raw_stream_url
+
 def extract_all_m3u8(text: str, base_url: str = "") -> list[str]:
-    """
-    _p2pPlayer কনফিগারেশন এবং //aXX.azplay59.me লিঙ্কগুলো প্রোটোকল সহ এক্সট্রাক্ট করে
-    """
+    """সব ধরনের টোকেনসহ m3u8 লিংক এক্সট্রাক্ট করে"""
     found = []
     if not text:
         return found
     clean_text = html.unescape(text).replace(r"\/", "/")
 
-    # ১. _p2pPlayer = { stream: "//a27.azplay59.me/hls/streama.../index.m3u8?cst=..." }
+    # ১. azplay / টোকেনযুক্ত সরাসরি m3u8 লিংক
     for m in re.finditer(r'stream\s*:\s*["\']((?:https?:)?//[^\s"\'<>]+\.m3u8(?:\?[^\s"\'<>]*)?)["\']', clean_text, re.IGNORECASE):
         raw_url = m.group(1).strip()
         full_url = "https:" + raw_url if raw_url.startswith("//") else raw_url
         if full_url not in found:
             found.append(full_url)
 
-    # ২. azplay সরাসরি প্যাটার্ন (// অথবা https:// উভয় ফরম্যাটেই)
-    for m in re.findall(r'((?:https?:)?//[a-zA-Z0-9_\-\.]*azplay[^\s"\'<>\\]*?\.m3u8(?:\?[^\s"\'<>\\]+)?)', clean_text):
-        link = m.strip("\"' ")
-        full_url = "https:" + link if link.startswith("//") else link
-        if full_url not in found:
-            found.append(full_url)
-
-    # ৩. যেকোনো প্রোটোকল-রিলেটিভ বা ফুল ডোমেইন m3u8 (?cst= বা ?st= টোকেন সহ)
+    # ২. সরাসরি টোকেনযুক্ত লিংক (?cst= বা ?st= বা ?sign= সহ)
     for m in re.findall(r'((?:https?:)?//[a-zA-Z0-9_\-\.]+(?::\d+)?/[^\s"\'<>\\]*?\.m3u8(?:\?[^\s"\'<>\\]+)?)', clean_text):
         link = m.strip("\"' ")
         full_url = "https:" + link if link.startswith("//") else link
         if full_url not in found:
             found.append(full_url)
 
-    # ৪. রিলেটিভ লিংক থাকলে
-    if not found and base_url:
-        for m in re.findall(r'["\'](/hls/[^"\'\s]+\.m3u8(?:\?[^"\'\s]*)?)["\']', clean_text):
-            link = urljoin(base_url, m.strip("\"' "))
-            if link not in found:
-                found.append(link)
+    # ৩. সোর্স কনফিগ
+    for m in re.findall(r'(?:file|source|src|url)\s*[:=]\s*["\']((?:https?:)?//[^"\']+\.m3u8(?:\?[^"\']*)?)["\']', clean_text, re.IGNORECASE):
+        link = m.strip("\"' ")
+        full_url = "https:" + link if link.startswith("//") else link
+        if full_url not in found:
+            found.append(full_url)
+
+    # ৪. টোকেন ছাড়া wedd লিঙ্ক থাকলে সাময়িকভাবে রাখা (পরবর্তীতে টোকেন যোগ হবে)
+    for m in re.findall(r'((?:https?:)?//[a-zA-Z0-9_\-\.]*wedd[^\s"\'<>\\]*?\.m3u8)', clean_text):
+        link = m.strip("\"' ")
+        full_url = "https:" + link if link.startswith("//") else link
+        if full_url not in found:
+            found.append(full_url)
 
     return found
 
 async def resolve_webplayer_deep(client: httpx.AsyncClient, player_url: str, base_site: str) -> list[str]:
-    """
-    webplayer.iframe.php ➔ emb.tvpXX.xyz ➔ azplay.../index.m3u8?cst=...
-    নেস্টেড চেইন রেজোলিউশন
-    """
     streams = []
     visited = set()
     queue = [(player_url, f"{base_site}/")]
@@ -174,12 +211,20 @@ async def resolve_webplayer_deep(client: httpx.AsyncClient, player_url: str, bas
             if resp.status_code != 200:
                 continue
 
-            found_m3u8 = extract_all_m3u8(resp.text, base_url=str(resp.url))
+            raw_html = resp.text
+            found_m3u8 = extract_all_m3u8(raw_html, base_url=str(resp.url))
+
             if found_m3u8:
-                streams.extend(found_m3u8)
+                for link in found_m3u8:
+                    # যদি wedd লিঙ্ক হয় তবে সেটির আসল টোকেন সংগ্রহ করা
+                    if "wedd" in link and "?" not in link:
+                        tokenized_link = await fetch_wedd_tokenized_stream(client, link, raw_html, str(resp.url))
+                        streams.append(tokenized_link)
+                    else:
+                        streams.append(link)
                 break
 
-            # নেস্টেড আইফ্রেম খোঁজা (যেমন: emb.tvpXX.xyz)
+            # নেস্টেড আইফ্রেম খোঁজা
             soup = HTMLParser(resp.content)
             for iframe in soup.css("iframe"):
                 src = iframe.attributes.get("src", "")
@@ -194,7 +239,6 @@ async def resolve_webplayer_deep(client: httpx.AsyncClient, player_url: str, bas
     return list(dict.fromkeys(streams))
 
 async def resolve_event_streams(client: httpx.AsyncClient, event_url: str, base_site: str) -> list[str]:
-    """একটি ম্যাচের সবকটি দৃশ্যমান ও হিডেন ব্রাউজার লিংক সংগ্রহ করা"""
     async with HTTP_SEMAPHORE:
         all_stream_urls = []
         try:
@@ -206,7 +250,7 @@ async def resolve_event_streams(client: httpx.AsyncClient, event_url: str, base_
             raw_html = resp.text
             player_links = []
 
-            # ১. show_webplayer(...) এর দৃশ্যমান ও hiddenlinks এর সব আর্গুমেন্ট
+            # ১. show_webplayer(...) এর দৃশ্যমান ও হিডেন সব ব্রাউজার লিংক
             for m in re.finditer(r"show_webplayer\(\s*['\"]([^'\"]+)['\"]\s*,\s*['\"]?([^,'\"\)]+)['\"]?\s*,\s*([^,'\"\)]+)\s*,\s*([^,'\"\)]+)\s*,\s*([^,'\"\)]+)\s*,\s*([^,'\"\)]+)", raw_html):
                 t, c, eid, lid, ci, si = m.group(1).strip(), m.group(2).strip(), m.group(3).strip(), m.group(4).strip(), m.group(5).strip(), m.group(6).strip()
                 target1 = f"{base_site}/export/webplayer.iframe.php?t={t}&c={c}&lang=en&eid={eid}&lid={lid}&ci={ci}&si={si}"
@@ -215,19 +259,19 @@ async def resolve_event_streams(client: httpx.AsyncClient, event_url: str, base_
                     if tgt not in player_links:
                         player_links.append(tgt)
 
-            # ২. HTML এর সব webplayer2.php এবং webplayer.iframe.php লিংক
+            # ২. HTML এর সব webplayer লিঙ্ক
             for href in re.findall(r'["\']([^"\']*webplayer(?:\.iframe|\d)?\.php\?[^"\']+)["\']', raw_html):
                 clean_link = "https:" + href if href.startswith("//") else urljoin(str(resp.url), href)
                 if clean_link not in player_links:
                     player_links.append(clean_link)
 
-            # ৩. পেজে সরাসরি কোনো emb.tvp আইফ্রেম থাকলে নেওয়া
+            # ৩. emb.tvp আইফ্রেম
             for emb_href in re.findall(r'["\'](//emb\.tvp\d+\.xyz/p2p/\?[^"\']+)["\']', raw_html):
                 clean_emb = "https:" + emb_href
                 if clean_emb not in player_links:
                     player_links.append(clean_emb)
 
-            # প্রতিটি মাল্টি-স্ট্রিম লিংক থেকে m3u8 এক্সট্রাক্ট করা
+            # সবকটি ব্রাউজার লিংক থেকে টোকেনসহ লিঙ্ক এক্সট্রাক্ট করা
             for pl_url in player_links:
                 found = await resolve_webplayer_deep(client, pl_url, base_site)
                 if found:
@@ -314,7 +358,6 @@ async def main():
             log.warning("No matches found from LiveTV.sx!")
             return
 
-        # লাইভ ম্যাচগুলোর মাল্টি-স্ট্রিম লিঙ্ক সংগ্রহ
         live_matches = [
             m for m in matches 
             if calculate_match_status(m.start_dt, m.is_live_site, early_minutes=15) == "LIVE"
@@ -391,7 +434,7 @@ async def main():
             encoding="utf-8"
         )
 
-        # ২. ক্লিন M3U সেভ (সবকটি মাল্টি-স্ট্রিম লিঙ্ক সহ)
+        # ২. ক্লিন M3U সেভ
         m3u_lines = ["#EXTM3U"]
         stream_count = 0
         for ev in final_playlist:
@@ -402,7 +445,7 @@ async def main():
 
         M3U_OUTPUT.write_text("\n".join(m3u_lines) + "\n", encoding="utf-8")
 
-        log.info(f"Done! Successfully generated {len(final_playlist)} matches and {stream_count} active multi-streams in {M3U_OUTPUT.name}.")
+        log.info(f"Done! Saved {len(final_playlist)} matches and {stream_count} active multi-streams in {M3U_OUTPUT.name}.")
 
 if __name__ == "__main__":
     asyncio.run(main())
