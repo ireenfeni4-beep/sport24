@@ -1,83 +1,8 @@
 {
-  "last_updated": "Dec 14, 2026, 06:23 PM",
+  "last_updated": "Dec 14, 2026, 06:33 PM",
   "event_count": 87,
   "events": {
     "events": [
-      {
-        "title": "Kur-Araz – Zangazur",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "kur-araz-zangazur",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 02, 2026, 04:00 PM",
-          "end_time_bst": "Dec 02, 2026, 07:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Kur-Araz",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Zangazur",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Qaradag Lokbatan – Difai",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "qaradag-lokbatan-difai",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 02, 2026, 04:00 PM",
-          "end_time_bst": "Dec 02, 2026, 07:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Qaradag Lokbatan",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Difai",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Agdash – Agstafa Junior",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "agdash-agstafa-junior",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 02, 2026, 04:00 PM",
-          "end_time_bst": "Dec 02, 2026, 07:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Agdash",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Agstafa Junior",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
       {
         "title": "Van – Alashkert",
         "sport": "Football",
@@ -205,7 +130,7 @@
           {
             "channel_name": "Stream #1",
             "stream_type": "HLS",
-            "url": "https://a122.azplay59.me/hls/streama270935/index.m3u8?cst=edfa4a29a8e27c9b5210e1839f781d3f",
+            "url": "https://a90.azplay59.me/hls/streama270935/index.m3u8?cst=1e2e41ed539f026670b36482b0f336c2",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -214,7 +139,7 @@
           {
             "channel_name": "Stream #2",
             "stream_type": "HLS",
-            "url": "https://a74.azplay59.me/hls/streama270935/index.m3u8?cst=96fe98c7ec252c424458b7e82a5b4a27",
+            "url": "https://a74.azplay59.me/hls/streama270935/index.m3u8?cst=b61cba9585aca663c0d577dfcba68516",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -223,7 +148,7 @@
           {
             "channel_name": "Stream #3",
             "stream_type": "HLS",
-            "url": "https://a78.azplay59.me/hls/streama270955/index.m3u8?cst=f42073f1e02f0dd720566e6dd88ae0bc",
+            "url": "https://a90.azplay59.me/hls/streama270955/index.m3u8?cst=719875679270eddb8a74ec5b4d2155f7",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -232,69 +157,7 @@
           {
             "channel_name": "Stream #4",
             "stream_type": "HLS",
-            "url": "https://a73.azplay59.me/hls/streama270955/index.m3u8?cst=6892c066ed224aa20666ae6f3aa97b9b",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Obolon – Epitsentr",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "obolon-epitsentr",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 05:10 PM",
-          "end_time_bst": "Dec 14, 2026, 08:10 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Obolon",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Epitsentr",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a51.azplay59.me/hls/streama270935/index.m3u8?cst=6d77d03d52ff7e59661bec6782fc8e98",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a120.azplay59.me/hls/streama270935/index.m3u8?cst=fff4f9faf42da55bcbdc205dcd91c1c0",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          },
-          {
-            "channel_name": "Stream #3",
-            "stream_type": "HLS",
-            "url": "https://a74.azplay59.me/hls/streama270955/index.m3u8?cst=4f093b5e7d908c26d81fabc2b8d5a4e1",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          },
-          {
-            "channel_name": "Stream #4",
-            "stream_type": "HLS",
-            "url": "https://a115.azplay59.me/hls/streama270955/index.m3u8?cst=878949736641b5f9d630795375ad1b6d",
+            "url": "https://a80.azplay59.me/hls/streama270955/index.m3u8?cst=b710c3c2aaab9d1dac19c4068851a198",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -454,7 +317,7 @@
           {
             "channel_name": "Stream #1",
             "stream_type": "HLS",
-            "url": "https://embedded.slevel.ru/translations/OTk5NGY4YzJkNjA1ZGY2ZjQwYTIyZTQ0ZGJiMjcyZGY6NDU0Mzk4NzoyNzo6/playlist3.m3u8?sign=MTc5NzI1ODE4MTo1MGEyMzgzODNhYTc2MDAwMmE3N2Q0Mzc3MjI3NzhmNGU4YjE3NTRm",
+            "url": "https://embedded.slevel.ru/translations/OTk5NGY4YzJkNjA1ZGY2ZjQwYTIyZTQ0ZGJiMjcyZGY6NDU0Mzk4NzoyNzo6/playlist3.m3u8?sign=MTc5NzI1ODgyMzpmOTAwZmMxNDZiZjgyYTVkMTE4ZmEwNGIxOTFlM2I1N2U5ZjE4M2Ux",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -498,31 +361,6 @@
         ]
       },
       {
-        "title": "Loznica – Metalac",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "loznica-metalac",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 06:00 PM",
-          "end_time_bst": "Dec 14, 2026, 09:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Loznica",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Metalac",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Sokol Krasnoyarsk – Norilsk",
         "sport": "Football",
         "sub_category": "Football",
@@ -549,7 +387,7 @@
           {
             "channel_name": "Stream #1",
             "stream_type": "HLS",
-            "url": "https://embedded.slevel.ru/translations/OTk5NGY4YzJkNjA1ZGY2ZjQwYTIyZTQ0ZGJiMjcyZGY6NDU0Mzk4NzoyNzo6/playlist3.m3u8?sign=MTc5NzI1ODE4ODphZjBhODg4YTJhNzk2NmQ2ZjhiN2M3YWMzZTUyOTdkZDRmMGY1Nzhh",
+            "url": "https://embedded.slevel.ru/translations/OTk5NGY4YzJkNjA1ZGY2ZjQwYTIyZTQ0ZGJiMjcyZGY6NDU0Mzk4NzoyNzo6/playlist3.m3u8?sign=MTc5NzI1ODgzNDoyM2E5NTg2Mjg0Y2ZjZjRlNGQxNGQyN2ZhYTEzMTViNzA1ZWM0OGU3",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -566,8 +404,8 @@
         "slug": "liaoning-flying-leopards-tianjin-pioneers",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 06:22 PM",
-          "end_time_bst": "Dec 14, 2026, 09:22 PM"
+          "start_time_bst": "Dec 14, 2026, 06:33 PM",
+          "end_time_bst": "Dec 14, 2026, 09:33 PM"
         },
         "teams": {
           "team_a": {
@@ -591,8 +429,8 @@
         "slug": "jilin-northeast-tigers-zhejiang-lions",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 06:22 PM",
-          "end_time_bst": "Dec 14, 2026, 09:22 PM"
+          "start_time_bst": "Dec 14, 2026, 06:33 PM",
+          "end_time_bst": "Dec 14, 2026, 09:33 PM"
         },
         "teams": {
           "team_a": {
@@ -616,8 +454,8 @@
         "slug": "jiangsu-dragons-zhejiang-golden-bulls",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 06:22 PM",
-          "end_time_bst": "Dec 14, 2026, 09:22 PM"
+          "start_time_bst": "Dec 14, 2026, 06:33 PM",
+          "end_time_bst": "Dec 14, 2026, 09:33 PM"
         },
         "teams": {
           "team_a": {
@@ -641,8 +479,8 @@
         "slug": "guangzhou-beijing-royal-fighters",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 06:22 PM",
-          "end_time_bst": "Dec 14, 2026, 09:22 PM"
+          "start_time_bst": "Dec 14, 2026, 06:33 PM",
+          "end_time_bst": "Dec 14, 2026, 09:33 PM"
         },
         "teams": {
           "team_a": {
@@ -666,8 +504,8 @@
         "slug": "guangdong-southern-tigers-sichuan-blue-whales",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 06:22 PM",
-          "end_time_bst": "Dec 14, 2026, 09:22 PM"
+          "start_time_bst": "Dec 14, 2026, 06:33 PM",
+          "end_time_bst": "Dec 14, 2026, 09:33 PM"
         },
         "teams": {
           "team_a": {
@@ -691,8 +529,8 @@
         "slug": "beijing-ducks-fujian-xunxing",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 14, 2026, 06:22 PM",
-          "end_time_bst": "Dec 14, 2026, 09:22 PM"
+          "start_time_bst": "Dec 14, 2026, 06:33 PM",
+          "end_time_bst": "Dec 14, 2026, 09:33 PM"
         },
         "teams": {
           "team_a": {
@@ -706,6 +544,50 @@
         },
         "logo": null,
         "channels": []
+      },
+      {
+        "title": "Turan Tovuz – Araz-Naxcivan",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "turan-tovuz-araz-naxcivan",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 14, 2026, 07:00 PM",
+          "end_time_bst": "Dec 14, 2026, 10:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Turan Tovuz",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Araz-Naxcivan",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a90.azplay59.me/hls/streama272439/index.m3u8?cst=ab1343e4044fe40309cf6d3f58a1f06c",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a119.azplay59.me/hls/streama272439/index.m3u8?cst=bc765bec725710cfbe7bc66bf214b84e",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          }
+        ]
       },
       {
         "title": "Scottish Open",
@@ -734,7 +616,7 @@
           {
             "channel_name": "Stream #1",
             "stream_type": "HLS",
-            "url": "https://a49.azplay59.me/hls/streama268837/index.m3u8?cst=b9ea342b02544e5749ebd4953e665c6a",
+            "url": "https://a85.azplay59.me/hls/streama268837/index.m3u8?cst=78e08054fc9f13301dae372d5e149793",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -743,7 +625,7 @@
           {
             "channel_name": "Stream #2",
             "stream_type": "HLS",
-            "url": "https://a27.azplay59.me/hls/streama268837/index.m3u8?cst=da6b6ed7b5e49e2217c2974cc601e6ef",
+            "url": "https://a73.azplay59.me/hls/streama268837/index.m3u8?cst=d0be11e7f7722ee1774eb42f578caeb5",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -752,7 +634,7 @@
           {
             "channel_name": "Stream #3",
             "stream_type": "HLS",
-            "url": "https://a119.azplay59.me/hls/streama269484/index.m3u8?cst=db95dcddbe66fc915b76b6509a3d3b95",
+            "url": "https://a51.azplay59.me/hls/streama269484/index.m3u8?cst=bb7605d279d630ed1b6009436afc4756",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -761,7 +643,7 @@
           {
             "channel_name": "Stream #4",
             "stream_type": "HLS",
-            "url": "https://a74.azplay59.me/hls/streama269484/index.m3u8?cst=a4b3b142235c6710b180bc8e40012655",
+            "url": "https://a51.azplay59.me/hls/streama269484/index.m3u8?cst=2fa05b47bae27142676de817f0b075b6",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -770,7 +652,7 @@
           {
             "channel_name": "Stream #5",
             "stream_type": "HLS",
-            "url": "https://a120.azplay59.me/hls/streama270465/index.m3u8?cst=58f1decc4bbabbcbc52278ec7ffbdc2f",
+            "url": "https://a27.azplay59.me/hls/streama270465/index.m3u8?cst=afc6c892e643d9757900866472a2bd0e",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -779,13 +661,38 @@
           {
             "channel_name": "Stream #6",
             "stream_type": "HLS",
-            "url": "https://a75.azplay59.me/hls/streama270465/index.m3u8?cst=a2c7521c5cd569eceb2a713c4271b3b3",
+            "url": "https://a52.azplay59.me/hls/streama270465/index.m3u8?cst=eb6d6f268f26e43ea07756cdaaaa3500",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
             }
           }
         ]
+      },
+      {
+        "title": "Sanat Naft – Gol Gohar",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "sanat-naft-gol-gohar",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 14, 2026, 07:00 PM",
+          "end_time_bst": "Dec 14, 2026, 10:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Sanat Naft",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Gol Gohar",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
       },
       {
         "title": "Netherlands – Belgium",
@@ -813,6 +720,31 @@
         "channels": []
       },
       {
+        "title": "East Bengal (W) – Juba Sangha (W)",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "east-bengal-w-juba-sangha-w",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 14, 2026, 07:30 PM",
+          "end_time_bst": "Dec 14, 2026, 10:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "East Bengal (W)",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Juba Sangha (W)",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Kyrgyzstan – Afghanistan",
         "sport": "Football",
         "sub_category": "Football",
@@ -831,6 +763,31 @@
           },
           "team_b": {
             "name": "Afghanistan",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Kerala Blasters – Punjab",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "kerala-blasters-punjab",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 14, 2026, 08:00 PM",
+          "end_time_bst": "Dec 14, 2026, 11:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Kerala Blasters",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Punjab",
             "logo": null
           }
         },
@@ -2138,56 +2095,6 @@
         "channels": []
       },
       {
-        "title": "Ultimate Pool",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "ultimate-pool",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 12:00 AM",
-          "end_time_bst": "Dec 15, 2026, 03:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Ultimate Pool",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Ultimate Pool",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Ultimate Pool",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "ultimate-pool",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 12:00 AM",
-          "end_time_bst": "Dec 15, 2026, 03:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Ultimate Pool",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Ultimate Pool",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Warsaw (W) – SMS ZPRP Plock (W)",
         "sport": "Football",
         "sub_category": "Football",
@@ -2231,6 +2138,56 @@
           },
           "team_b": {
             "name": "German Championship",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Ultimate Pool",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "ultimate-pool",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 15, 2026, 12:00 AM",
+          "end_time_bst": "Dec 15, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Ultimate Pool",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Ultimate Pool",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Ultimate Pool",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "ultimate-pool",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 15, 2026, 12:00 AM",
+          "end_time_bst": "Dec 15, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Ultimate Pool",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Ultimate Pool",
             "logo": null
           }
         },
@@ -2288,24 +2245,24 @@
         "channels": []
       },
       {
-        "title": "Kolos Kovalivka U-21 – Zoria U21",
+        "title": "Beitar Jerusalem – Hapoel Tel Aviv",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "kolos-kovalivka-u-21-zoria-u21",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "beitar-jerusalem-hapoel-tel-aviv",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 21, 2026, 04:00 PM",
-          "end_time_bst": "Dec 21, 2026, 07:00 PM"
+          "start_time_bst": "Dec 15, 2026, 12:30 AM",
+          "end_time_bst": "Dec 15, 2026, 03:30 AM"
         },
         "teams": {
           "team_a": {
-            "name": "Kolos Kovalivka U-21",
+            "name": "Beitar Jerusalem",
             "logo": null
           },
           "team_b": {
-            "name": "Zoria U21",
+            "name": "Hapoel Tel Aviv",
             "logo": null
           }
         },
@@ -2313,24 +2270,49 @@
         "channels": []
       },
       {
-        "title": "Veres U21 – Kharkiv U21",
+        "title": "Spain – Germany",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "veres-u21-kharkiv-u21",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "spain-germany",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 21, 2026, 04:00 PM",
-          "end_time_bst": "Dec 21, 2026, 07:00 PM"
+          "start_time_bst": "Dec 15, 2026, 12:30 AM",
+          "end_time_bst": "Dec 15, 2026, 03:30 AM"
         },
         "teams": {
           "team_a": {
-            "name": "Veres U21",
+            "name": "Spain",
             "logo": null
           },
           "team_b": {
-            "name": "Kharkiv U21",
+            "name": "Germany",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Joaquin Aguilar Cardozo – Lorenzo Joaquin Rodriguez",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "joaquin-aguilar-cardozo-lorenzo-joaquin-rodriguez",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 15, 2026, 12:30 AM",
+          "end_time_bst": "Dec 15, 2026, 03:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Joaquin Aguilar Cardozo",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Lorenzo Joaquin Rodriguez",
             "logo": null
           }
         },
