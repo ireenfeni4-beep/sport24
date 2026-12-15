@@ -1,13 +1,21 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="Football", San Jose – Vancouver | Stream #1
-https://a52.azplay59.me/hls/streama269850/index.m3u8?cst=d957abb7b3db57cd408e7cfc88078c36
-#EXTINF:-1 tvg-logo="" group-title="Football", San Jose – Vancouver | Stream #2
-https://a121.azplay59.me/hls/streama269850/index.m3u8?cst=8434642d93cfd4c380e00548c626683e
-#EXTINF:-1 tvg-logo="" group-title="Football", San Jose – Vancouver | Stream #3
-https://a50.azplay59.me/hls/streama270127/index.m3u8?cst=0c2e9bdce41a6f2198fe7bc1f98ab81c
-#EXTINF:-1 tvg-logo="" group-title="Football", San Jose – Vancouver | Stream #4
-https://a59.azplay59.me/hls/streama270127/index.m3u8?cst=64c9bbae768f00dcd8f7004c66f40c96
 #EXTINF:-1 tvg-logo="" group-title="Football", New Zealand (W) – Bangladesh (W) | Stream #1
-https://a121.azplay59.me/hls/streama269484/index.m3u8?cst=e460184cdf7fb8d429cbfbaa68e4616b
+https://a115.azplay59.me/hls/streama269484/index.m3u8?cst=642ac980e4c6178c540edd7d24eeba59
 #EXTINF:-1 tvg-logo="" group-title="Football", New Zealand (W) – Bangladesh (W) | Stream #2
-https://a85.azplay59.me/hls/streama269484/index.m3u8?cst=ac8fbb2c58df0cbea886f8ccbf3c5355
+https://a52.azplay59.me/hls/streama269484/index.m3u8?cst=73689dd4d0fbcfa8b8dfc8970dd74eba
+#EXTINF:-1 tvg-logo="" group-title="Football", Brisbane Heat – Sydney Sixers | Stream #1
+https://a73.azplay59.me/hls/streama266771/index.m3u8?cst=53ca350cc7790acbb95755a23bc2d17c
+#EXTINF:-1 tvg-logo="" group-title="Football", Brisbane Heat – Sydney Sixers | Stream #2
+https://a115.azplay59.me/hls/streama266771/index.m3u8?cst=fd39dbae7e89ec3998d3cd8e646b6344
+#EXTINF:-1 tvg-logo="" group-title="Football", Brisbane Heat – Sydney Sixers | Stream #3
+https://a73.azplay59.me/hls/streama272466/index.m3u8?cst=ef2d21c286e1432f17d6dae36ec15226
+#EXTINF:-1 tvg-logo="" group-title="Football", Brisbane Heat – Sydney Sixers | Stream #4
+https://a52.azplay59.me/hls/streama272466/index.m3u8?cst=ff89cbe5b90de7e7ff35ed123e5413ba
+#EXTINF:-1 tvg-logo="" group-title="Football", Adelaide United – Brisbane Roar | Stream #1
+https://a49.azplay59.me/hls/streama269484/index.m3u8?cst=acb149af7d4b45ff93ac0c4c8ea52ea9
+#EXTINF:-1 tvg-logo="" group-title="Football", Adelaide United – Brisbane Roar | Stream #2
+https://a49.azplay59.me/hls/streama269484/index.m3u8?cst=836b98105000809b714dcdd2e54327e5
+#EXTINF:-1 tvg-logo="" group-title="Football", Adelaide United – Brisbane Roar | Stream #1
+https://a93.azplay59.me/hls/streama269484/index.m3u8?cst=82449b3c1f333e8947aa867060f95fae
+#EXTINF:-1 tvg-logo="" group-title="Football", Adelaide United – Brisbane Roar | Stream #2
+https://a122.azplay59.me/hls/streama269484/index.m3u8?cst=a2c3c760fbbc66289533b0865d94a483
