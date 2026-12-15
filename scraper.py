@@ -3,7 +3,7 @@ import html
 import json
 import logging
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
@@ -16,8 +16,7 @@ from selectolax.lexbor import LexborHTMLParser as HTMLParser
 ROOT_DIR = Path(__file__).resolve().parent
 
 BASE_URL = "https://livetv.sx"
-# ১ নম্বর স্ক্রিনশটের আসল ইউআরএল (ক্যাটেগরি ১ = Football)
-FOOTBALL_UPCOMING_PATH = "/enx/allupcomingsports/1/Football/"
+FOOTBALL_UPCOMING_PATH = "/enx/allupcomingsports/1/"
 ALT_MIRRORS = [
     "https://livetv.sx",
     "https://livetv940.me",
@@ -77,7 +76,6 @@ def parse_teams(title: str) -> tuple[str, str]:
     return title.strip(), title.strip()
 
 def parse_livetv_football_time(time_str: str) -> datetime:
-    """ফুটবল পেজের সময় পার্স করে (যেমন: '14 December at 17:00' বা '17:00')"""
     now_cet = datetime.now(CET_TZ)
     clean_str = cleanup_text(time_str)
 
@@ -121,50 +119,41 @@ def calculate_match_status(start_dt: datetime, is_live_site: bool, early_minutes
         return "UPCOMING"
     return "LIVE"
 
-def is_valid_persistent_stream(url: str) -> bool:
-    if not url or ".m3u8" not in url:
-        return False
-    # ২ মিনিটের অকেজো লিঙ্ক বাদ দেওয়া
-    if "wedd" in url and ("?t=" not in url or "ttl=120" in url):
-        return False
-    return True
-
-def extract_all_m3u8(text: str, base_url: str = "") -> list[str]:
-    found = []
+def extract_exact_azplay(text: str) -> str | None:
+    """
+    স্ক্রিনশট ৪ এর ৩১৮ ও ৩২১ নম্বর লাইনের আসল প্যাটার্ন:
+    pl.init('//aXX.azplay59.me/.../index.m3u8?cst=...')
+    window._p2pPlayer = {"stream": "//aXX.azplay59.me/..."}
+    """
     if not text:
-        return found
+        return None
     clean_text = html.unescape(text).replace(r"\/", "/")
 
-    # _p2pPlayer কনফিগের azplay লিঙ্ক
-    for m in re.finditer(r'stream\s*:\s*["\']((?:https?:)?//[^\s"\'<>]+\.m3u8(?:\?[^\s"\'<>]*)?)["\']', clean_text, re.IGNORECASE):
-        raw_url = m.group(1).strip()
-        full_url = "https:" + raw_url if raw_url.startswith("//") else raw_url
-        if is_valid_persistent_stream(full_url) and full_url not in found:
-            found.append(full_url)
+    # ১. pl.init(...) থেকে এক্সট্রাক্ট করা (লাইন ৩১৮)
+    m1 = re.search(r"pl\.init\(\s*['\"]((?:https?:)?//[^\s'\"<>]+\.m3u8(?:\?[^\s'\"<>]*)?)['\"]\s*\)", clean_text)
+    if m1:
+        raw_url = m1.group(1).strip()
+        return "https:" + raw_url if raw_url.startswith("//") else raw_url
 
-    # azplay টোকেনযুক্ত লিঙ্ক
-    for m in re.findall(r'((?:https?:)?//[a-zA-Z0-9_\-\.]*azplay[^\s"\'<>\\]*?\.m3u8(?:\?[^\s"\'<>\\]+)?)', clean_text):
-        link = m.strip("\"' ")
-        full_url = "https:" + link if link.startswith("//") else link
-        if is_valid_persistent_stream(full_url) and full_url not in found:
-            found.append(full_url)
+    # ২. window._p2pPlayer = { "stream": ... } (লাইন ৩২১)
+    m2 = re.search(r'["\']stream["\']\s*:\s*["\']((?:https?:)?//[^\s\'\"<>]+\.m3u8(?:\?[^\s\'\"<>]*)?)["\']', clean_text)
+    if m2:
+        raw_url = m2.group(1).strip()
+        return "https:" + raw_url if raw_url.startswith("//") else raw_url
 
-    # অন্যান্য দীর্ঘস্থায়ী টোকেনযুক্ত লিঙ্ক (?cst=, ?sign=, ?st=)
-    for m in re.findall(r'((?:https?:)?//[a-zA-Z0-9_\-\.]+(?::\d+)?/[^\s"\'<>\\]*?\.m3u8\?[^\s"\'<>\\]+)', clean_text):
-        link = m.strip("\"' ")
-        full_url = "https:" + link if link.startswith("//") else link
-        if is_valid_persistent_stream(full_url) and full_url not in found:
-            found.append(full_url)
+    # ৩. সরাসরি azplay লিংক
+    m3 = re.search(r'((?:https?:)?//[a-zA-Z0-9_\-\.]*azplay[^\s"\'<>\\]*?\.m3u8(?:\?[^\s"\'<>\\]+)?)', clean_text)
+    if m3:
+        raw_url = m3.group(1).strip()
+        return "https:" + raw_url if raw_url.startswith("//") else raw_url
 
-    # সরাসরি akamaized বা slevel ব্রডকাস্ট
-    for m in re.findall(r'(https?://[a-zA-Z0-9_\-\.]*(?:akamaized|slevel)[^\s"\'<>\\]*?\.m3u8(?:\?[^\s"\'<>\\]+)?)', clean_text):
-        link = m.strip("\"' ")
-        if is_valid_persistent_stream(link) and link not in found:
-            found.append(link)
+    return None
 
-    return found
-
-async def resolve_webplayer_deep(client: httpx.AsyncClient, player_url: str, base_site: str) -> list[str]:
+async def resolve_webplayer_deep(client: httpx.AsyncClient, player_url: str, base_site: str) -> list[dict]:
+    """
+    webplayer.iframe.php ➔ emb.tvpXX.xyz ➔ azplay.../index.m3u8?cst=...
+    সঠিক এমবেড রেফারার সহ লিংক সংগ্রহ
+    """
     streams = []
     visited = set()
     queue = [(player_url, f"{base_site}/")]
@@ -187,11 +176,19 @@ async def resolve_webplayer_deep(client: httpx.AsyncClient, player_url: str, bas
             if resp.status_code != 200:
                 continue
 
-            found_m3u8 = extract_all_m3u8(resp.text, base_url=str(resp.url))
-            if found_m3u8:
-                streams.extend(found_m3u8)
+            # স্ক্রিনশট ৪ এর সূত্র দিয়ে azplay লিংক খোঁজা
+            found_url = extract_exact_azplay(resp.text)
+            if found_url:
+                # এমবেড পেজের হোস্টই হলো সঠিক রেফারার (যেমন: https://emb.tvp62.xyz/)
+                emb_origin = f"{urlsplit(str(resp.url)).scheme}://{urlsplit(str(resp.url)).netloc}"
+                streams.append({
+                    "url": found_url,
+                    "referer": f"{emb_origin}/",
+                    "origin": emb_origin
+                })
                 break
 
+            # নেস্টেড আইফ্রেম খোঁজা
             soup = HTMLParser(resp.content)
             for iframe in soup.css("iframe"):
                 src = iframe.attributes.get("src", "")
@@ -203,20 +200,23 @@ async def resolve_webplayer_deep(client: httpx.AsyncClient, player_url: str, bas
         except Exception:
             pass
 
-    return list(dict.fromkeys(streams))
+    return streams
 
-async def resolve_event_streams(client: httpx.AsyncClient, event_url: str, base_site: str) -> list[str]:
+async def resolve_event_streams(client: httpx.AsyncClient, event_url: str, base_site: str) -> list[dict]:
+    """একটি ম্যাচের দৃশ্যমান ও হিডেন সব ব্রাউজার লিংক সংগ্রহ করা"""
     async with HTTP_SEMAPHORE:
-        all_stream_urls = []
+        all_streams = []
+        seen_urls = set()
         try:
             headers = {"User-Agent": STREAM_UA, "Referer": f"{base_site}/"}
             resp = await client.get(event_url, headers=headers, follow_redirects=True, timeout=12.0)
             if resp.status_code != 200:
-                return all_stream_urls
+                return all_streams
 
             raw_html = resp.text
             player_links = []
 
+            # show_webplayer এর দৃশ্যমান ও hiddenlinks এর সব ব্রাউজার লিংক
             for m in re.finditer(r"show_webplayer\(\s*['\"]([^'\"]+)['\"]\s*,\s*['\"]?([^,'\"\)]+)['\"]?\s*,\s*([^,'\"\)]+)\s*,\s*([^,'\"\)]+)\s*,\s*([^,'\"\)]+)\s*,\s*([^,'\"\)]+)", raw_html):
                 t, c, eid, lid, ci, si = m.group(1).strip(), m.group(2).strip(), m.group(3).strip(), m.group(4).strip(), m.group(5).strip(), m.group(6).strip()
                 target1 = f"{base_site}/export/webplayer.iframe.php?t={t}&c={c}&lang=en&eid={eid}&lid={lid}&ci={ci}&si={si}"
@@ -237,21 +237,17 @@ async def resolve_event_streams(client: httpx.AsyncClient, event_url: str, base_
 
             for pl_url in player_links:
                 found = await resolve_webplayer_deep(client, pl_url, base_site)
-                if found:
-                    for u in found:
-                        if u not in all_stream_urls:
-                            all_stream_urls.append(u)
+                for item in found:
+                    if item["url"] not in seen_urls:
+                        seen_urls.add(item["url"])
+                        all_streams.append(item)
 
         except Exception as e:
             log.debug(f"Error resolving event {event_url}: {e}")
 
-        return list(dict.fromkeys(all_stream_urls))
+        return all_streams
 
 async def fetch_only_football_matches(client: httpx.AsyncClient) -> tuple[str, list[ScrapedMatch]]:
-    """
-    ১ নম্বর স্ক্রিনশটের আসল ফুটবল পেজ (/enx/allupcomingsports/1/) থেকে
-    শুধুমাত্র খাঁটি ফুটবল ম্যাচগুলো নির্ভুলভাবে স্ক্র্যাপ করা।
-    """
     matches = []
     clean_base = "https://livetv.sx"
 
@@ -265,45 +261,46 @@ async def fetch_only_football_matches(client: httpx.AsyncClient) -> tuple[str, l
                 active_base = f"{parts.scheme}://{parts.netloc}"
                 soup = HTMLParser(resp.content)
 
-                seen_events = set()
-                event_links = soup.css("a[href*='/eventinfo/']")
+                # সেন্ট্রাল ফুটবল কলাম
+                center_column = soup.css_first("td[width='100%'][align='center'], td[align='center']")
+                if not center_column:
+                    center_column = soup
+
+                event_links = center_column.css("a[href*='/eventinfo/']")
+                seen_slugs = set()
 
                 for a in event_links:
                     href = a.attributes.get("href", "")
-                    if not href or href in seen_events:
-                        continue
-
                     title = cleanup_text(a.text())
-                    if not title or len(title) < 3 or "more" in title.lower():
+
+                    if not href or not title or len(title) < 3 or "more" in title.lower():
                         continue
 
-                    # প্যারেন্ট সেল (td) বের করা (শুধু নিজের সেল চেক করা, পুরো পেজ নয়)
+                    slug = create_slug(title)
+                    if slug in seen_slugs:
+                        continue
+
                     td_cell = a.parent
                     while td_cell and td_cell.tag != "td" and td_cell.tag != "body":
                         td_cell = td_cell.parent
 
                     cell_text = td_cell.text() if td_cell and td_cell.tag == "td" else ""
 
-                    # ====================================================
-                    # সাইডবার ফিল্টার: শুধুমাত্র নিজের সেলের স্পোর্টস আইকন চেক
-                    # ====================================================
-                    # সাইডবারের নন-ফুটবল খেলাগুলোর (হকি=২, বাস্কেটবল=৩, স্নুকার=১৩ ইত্যাদি) আইকন চেক
+                    # সাইডবারের নন-ফুটবল খেলা বাদ দেওয়া
                     is_non_football = False
                     if td_cell:
                         for img in td_cell.css("img[src*='sports/']"):
                             src = img.attributes.get("src", "")
-                            # sports/1 ছাড়া অন্য কোনো স্পোর্টস আইডি (যেমন sports/2, sports/3) থাকলে বাদ
                             if not re.search(r'sports/1\.(?:gif|png|jpg)', src):
                                 is_non_football = True
                                 break
                     if is_non_football:
                         continue
 
-                    # স্নুকার বা ডার্টস এর মতো সরাসরি নন-ফুটবল শব্দ নিজস্ব সেলে থাকলে বাদ
                     if any(bad in cell_text.lower() for bad in ["snooker", "darts", "cba", "vhl", "billiards"]):
                         continue
 
-                    seen_events.add(href)
+                    seen_slugs.add(slug)
                     full_event_url = urljoin(active_base, href)
                     is_live = bool(a.attributes.get("class") == "live" or "live" in a.attributes.get("class", "").lower() or "LIVE" in cell_text)
 
@@ -356,7 +353,6 @@ async def main():
             log.warning("No football matches found from LiveTV.sx!")
             return
 
-        # লাইভ ম্যাচগুলোর জন্য মাল্টি-স্ট্রিম লিঙ্ক সংগ্রহ
         live_matches = [
             m for m in matches 
             if calculate_match_status(m.start_dt, m.is_live_site, early_minutes=15) == "LIVE"
@@ -374,31 +370,38 @@ async def main():
             start_time_str = start_bst.strftime("%b %d, %Y, %I:%M %p")
             end_time_str = (start_bst + timedelta(hours=3)).strftime("%b %d, %Y, %I:%M %p")
 
-            stream_urls = streams_map.get(m.event_url, [])
+            stream_items = streams_map.get(m.event_url, [])
             actual_status = calculate_match_status(m.start_dt, m.is_live_site, early_minutes=15)
 
             event_channels_json = []
             event_channels_m3u = []
             idx = 1
-            for m3u8_url in stream_urls:
-                # JSON ফাইলে প্রতিটি স্ট্রিম লিঙ্কের পেছনে |User-Agent=... থাকবে
-                json_stream_url = f"{m3u8_url}|User-Agent={STREAM_UA}"
+            for item in stream_items:
+                m3u8_url = item["url"]
+                emb_ref = item["referer"]
+                emb_orig = item["origin"]
+
+                # প্লেব্যাক নিশ্চিত করার জন্য পাইপলাইন ফরম্যাট
+                raw_link = f"{m3u8_url}|Referer={emb_ref}&Origin={emb_orig}&User-Agent={STREAM_UA}"
 
                 event_channels_json.append({
                     "channel_name": f"Stream #{idx}",
                     "stream_type": "HLS",
-                    "url": json_stream_url,
-                    "raw_link": json_stream_url,
+                    "url": raw_link,
+                    "raw_link": raw_link,
                     "headers": {
                         "User-Agent": STREAM_UA,
-                        "Referer": f"{active_base}/"
+                        "Referer": emb_ref,
+                        "Origin": emb_orig
                     }
                 })
 
-                # M3U ফাইলের জন্য ক্লিন লিঙ্ক
                 event_channels_m3u.append({
                     "channel_name": f"Stream #{idx}",
-                    "url": m3u8_url
+                    "url": m3u8_url,
+                    "raw_link": raw_link,
+                    "referer": emb_ref,
+                    "origin": emb_orig
                 })
                 idx += 1
 
@@ -426,13 +429,10 @@ async def main():
                 "_timestamp": m.start_dt.timestamp()
             })
 
-        # ==========================================================
-        # সর্টিং: LIVE ম্যাচ সবার শীর্ষে, তারপর সময় অনুযায়ী UPCOMING
-        # ==========================================================
         priority = {"LIVE": 0, "UPCOMING": 1, "ENDED": 2}
         final_playlist.sort(key=lambda x: (priority.get(x["status"], 99), x["_timestamp"]))
 
-        # ১. JSON ফাইল সেভ (প্রতিটি লিঙ্কের পেছনে |User-Agent=... থাকবে)
+        # ১. JSON ফাইল সেভ
         json_save_data = []
         for item in final_playlist:
             clean_item = dict(item)
@@ -453,19 +453,22 @@ async def main():
             encoding="utf-8"
         )
 
-        # ২. M3U প্লেলিস্ট সেভ (LIVE ম্যাচ সবার উপরে থাকবে)
+        # ২. M3U প্লেলিস্ট সেভ (যাতে যেকোনো IPTV প্লেয়ার ও VLC তে সরাসরি প্লে হয়)
         m3u_lines = ["#EXTM3U"]
         stream_count = 0
         for ev in final_playlist:
             for ch in ev.get("_m3u_channels", []):
                 tvg_logo = ev["logo"] or ""
                 m3u_lines.append(f'#EXTINF:-1 tvg-logo="{tvg_logo}" group-title="Football", {ev["title"]} | {ch["channel_name"]}')
-                m3u_lines.append(ch["url"])
+                m3u_lines.append(f'#EXTVLCOPT:http-referrer={ch["referer"]}')
+                m3u_lines.append(f'#EXTVLCOPT:http-origin={ch["origin"]}')
+                m3u_lines.append(f'#EXTVLCOPT:http-user-agent={STREAM_UA}')
+                m3u_lines.append(ch["raw_link"])
                 stream_count += 1
 
         M3U_OUTPUT.write_text("\n".join(m3u_lines) + "\n", encoding="utf-8")
 
-        log.info(f"Done! Successfully generated {len(final_playlist)} PURE FOOTBALL matches and {stream_count} active streams in {M3U_OUTPUT.name}.")
+        log.info(f"Done! Successfully generated {len(final_playlist)} PURE FOOTBALL matches and {stream_count} active playable streams in {M3U_OUTPUT.name}.")
 
 if __name__ == "__main__":
     asyncio.run(main())
