@@ -1,58 +1,8 @@
 {
-  "last_updated": "Dec 15, 2026, 06:59 PM",
-  "event_count": 366,
+  "last_updated": "Dec 15, 2026, 07:34 PM",
+  "event_count": 384,
   "events": {
     "events": [
-      {
-        "title": "Obolon U21 – Epicenter U21",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "obolon-u21-epicenter-u21",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 05:00 PM",
-          "end_time_bst": "Dec 15, 2026, 08:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Obolon U21",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Epicenter U21",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Sisaket United – Samui United",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "sisaket-united-samui-united",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 05:00 PM",
-          "end_time_bst": "Dec 15, 2026, 08:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Sisaket United",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Samui United",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
       {
         "title": "Ayutthaya Utd – Bangkapi",
         "sport": "Football",
@@ -194,8 +144,8 @@
         "title": "Gokulam (W) – HOPS (W)",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "gokulam-w-hops-w",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -213,7 +163,62 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=DhcWPSBQoC8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://www.youtube.com/watch?v=DhcWPSBQoC8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          },
+          {
+            "channel_name": "YouTube Live #2",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=P_JY57DlwFA|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://www.youtube.com/watch?v=P_JY57DlwFA|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          },
+          {
+            "channel_name": "YouTube Live #3",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=t3pNxPBRd98|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://www.youtube.com/watch?v=t3pNxPBRd98|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          },
+          {
+            "channel_name": "YouTube Live #4",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/embed/DhcWPSBQoC8?autoplay=1|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://www.youtube.com/embed/DhcWPSBQoC8?autoplay=1|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          },
+          {
+            "channel_name": "YouTube Live #5",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/embed/P_JY57DlwFA?autoplay=1|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://www.youtube.com/embed/P_JY57DlwFA?autoplay=1|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          },
+          {
+            "channel_name": "YouTube Live #6",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/embed/t3pNxPBRd98?autoplay=1|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://www.youtube.com/embed/t3pNxPBRd98?autoplay=1|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Benfica U-23 – Portimonense U-23",
@@ -9184,6 +9189,506 @@
           },
           "team_b": {
             "name": "Anderlecht",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Rayo Vallecano – Malaga",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "rayo-vallecano-malaga",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 07:00 PM",
+          "end_time_bst": "Dec 20, 2026, 10:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Rayo Vallecano",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Malaga",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Colchester Utd – Fleetwood Town",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "colchester-utd-fleetwood-town",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 07:00 PM",
+          "end_time_bst": "Dec 20, 2026, 10:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Colchester Utd",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Fleetwood Town",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Albacete – Mallorca",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "albacete-mallorca",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 07:00 PM",
+          "end_time_bst": "Dec 20, 2026, 10:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Albacete",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Mallorca",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "AEK Larnaca – Nea Salamina",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "aek-larnaca-nea-salamina",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 07:00 PM",
+          "end_time_bst": "Dec 20, 2026, 10:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "AEK Larnaca",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Nea Salamina",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Igdir – Vanspor",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "igdir-vanspor",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 07:00 PM",
+          "end_time_bst": "Dec 20, 2026, 10:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Igdir",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Vanspor",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Vaduz – Lugano",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "vaduz-lugano",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 07:00 PM",
+          "end_time_bst": "Dec 20, 2026, 10:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Vaduz",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Lugano",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "RB Leipzig (W) – Hoffenheim (W)",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "rb-leipzig-w-hoffenheim-w",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 07:00 PM",
+          "end_time_bst": "Dec 20, 2026, 10:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "RB Leipzig (W)",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Hoffenheim (W)",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Samsunspor – Gaziantep",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "samsunspor-gaziantep",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 07:00 PM",
+          "end_time_bst": "Dec 20, 2026, 10:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Samsunspor",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Gaziantep",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Neftchi – Gabala",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "neftchi-gabala",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 07:15 PM",
+          "end_time_bst": "Dec 20, 2026, 10:15 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Neftchi",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Gabala",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "TS Galaxy – Milford",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "ts-galaxy-milford",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 07:30 PM",
+          "end_time_bst": "Dec 20, 2026, 10:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "TS Galaxy",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Milford",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Richards Bay – Siwelele",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "richards-bay-siwelele",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 07:30 PM",
+          "end_time_bst": "Dec 20, 2026, 10:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Richards Bay",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Siwelele",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Pro Vercelli – AlbinoLeffe",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "pro-vercelli-albinoleffe",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 07:30 PM",
+          "end_time_bst": "Dec 20, 2026, 10:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Pro Vercelli",
+            "logo": null
+          },
+          "team_b": {
+            "name": "AlbinoLeffe",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Giana Erminio – Arzignano Valchiampo",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "giana-erminio-arzignano-valchiampo",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 07:30 PM",
+          "end_time_bst": "Dec 20, 2026, 10:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Giana Erminio",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Arzignano Valchiampo",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Folgore Caratese – Ospitaletto",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "folgore-caratese-ospitaletto",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 07:30 PM",
+          "end_time_bst": "Dec 20, 2026, 10:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Folgore Caratese",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Ospitaletto",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Union Brescia – Lumezzane",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "union-brescia-lumezzane",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 07:30 PM",
+          "end_time_bst": "Dec 20, 2026, 10:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Union Brescia",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Lumezzane",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Perugia – Atalanta U-23",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "perugia-atalanta-u-23",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 07:30 PM",
+          "end_time_bst": "Dec 20, 2026, 10:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Perugia",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Atalanta U-23",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Catania – Foggia",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "catania-foggia",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 07:30 PM",
+          "end_time_bst": "Dec 20, 2026, 10:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Catania",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Foggia",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Stellenbosch – Mamelodi Sundowns",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "stellenbosch-mamelodi-sundowns",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 07:30 PM",
+          "end_time_bst": "Dec 20, 2026, 10:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Stellenbosch",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Mamelodi Sundowns",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Feyenoord – Twente",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "feyenoord-twente",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 07:30 PM",
+          "end_time_bst": "Dec 20, 2026, 10:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Feyenoord",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Twente",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Cambuur – Groningen",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "cambuur-groningen",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 07:30 PM",
+          "end_time_bst": "Dec 20, 2026, 10:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Cambuur",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Groningen",
             "logo": null
           }
         },
