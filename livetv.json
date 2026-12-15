@@ -1,245 +1,8 @@
 {
-  "last_updated": "Dec 15, 2026, 05:44 PM",
-  "event_count": 370,
+  "last_updated": "Dec 15, 2026, 06:19 PM",
+  "event_count": 358,
   "events": {
     "events": [
-      {
-        "title": "New Zealand (W) – Bangladesh (W)",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "new-zealand-w-bangladesh-w",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 09:00 AM",
-          "end_time_bst": "Dec 15, 2026, 12:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "New Zealand (W)",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Bangladesh (W)",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a122.azplay59.me/hls/streama269484/index.m3u8?cst=4e33be75d25fb11c81577749c7994919|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a122.azplay59.me/hls/streama269484/index.m3u8?cst=4e33be75d25fb11c81577749c7994919|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a114.azplay59.me/hls/streama269484/index.m3u8?cst=36711e3d1549cf442dccfca559b43cde|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a114.azplay59.me/hls/streama269484/index.m3u8?cst=36711e3d1549cf442dccfca559b43cde|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Sri Lanka (W) – Australia (W)",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "sri-lanka-w-australia-w",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 10:30 AM",
-          "end_time_bst": "Dec 15, 2026, 01:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Sri Lanka (W)",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Australia (W)",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Brisbane Heat – Sydney Sixers",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "brisbane-heat-sydney-sixers",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 02:15 PM",
-          "end_time_bst": "Dec 15, 2026, 05:15 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Brisbane Heat",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Sydney Sixers",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a73.azplay59.me/hls/streama266771/index.m3u8?cst=226e11460f8434bb990b56dd150f47d2|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a73.azplay59.me/hls/streama266771/index.m3u8?cst=226e11460f8434bb990b56dd150f47d2|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a116.azplay59.me/hls/streama266771/index.m3u8?cst=f48411ee3d4559704c63e5476bd4c31d|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a116.azplay59.me/hls/streama266771/index.m3u8?cst=f48411ee3d4559704c63e5476bd4c31d|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          },
-          {
-            "channel_name": "Stream #3",
-            "stream_type": "HLS",
-            "url": "https://a93.azplay59.me/hls/streama272466/index.m3u8?cst=4085961b10183ece129b4073473ce5dc|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a93.azplay59.me/hls/streama272466/index.m3u8?cst=4085961b10183ece129b4073473ce5dc|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          },
-          {
-            "channel_name": "Stream #4",
-            "stream_type": "HLS",
-            "url": "https://a117.azplay59.me/hls/streama272466/index.m3u8?cst=a13bf96a9d41b197c9ebaaf4936de91d|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a117.azplay59.me/hls/streama272466/index.m3u8?cst=a13bf96a9d41b197c9ebaaf4936de91d|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Admiral – Amur",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "admiral-amur",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 03:30 PM",
-          "end_time_bst": "Dec 15, 2026, 06:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Admiral",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Amur",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Karpaty U21 – Kryvbas U21",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "karpaty-u21-kryvbas-u21",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 04:00 PM",
-          "end_time_bst": "Dec 15, 2026, 07:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Karpaty U21",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Kryvbas U21",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "MODUS Super Series",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "modus-super-series",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 04:45 PM",
-          "end_time_bst": "Dec 15, 2026, 07:45 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "MODUS Super Series",
-            "logo": null
-          },
-          "team_b": {
-            "name": "MODUS Super Series",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Ukrainian Cup Draw",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "ukrainian-cup-draw",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 05:00 PM",
-          "end_time_bst": "Dec 15, 2026, 08:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Ukrainian Cup Draw",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Ukrainian Cup Draw",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
       {
         "title": "Ukrainian Cup Draw",
         "sport": "Football",
@@ -291,147 +54,6 @@
         "channels": []
       },
       {
-        "title": "Youth World Championships, Vilamoura",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "youth-world-championships-vilamoura",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 05:00 PM",
-          "end_time_bst": "Dec 15, 2026, 08:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Youth World Championships, Vilamoura",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Youth World Championships, Vilamoura",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "ChelGU – Karaganda",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "chelgu-karaganda",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 05:30 PM",
-          "end_time_bst": "Dec 15, 2026, 08:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "ChelGU",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Karaganda",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Goyang Sono Skygunners – Tainan TSG GhostHawks",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "goyang-sono-skygunners-tainan-tsg-ghosthawks",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 05:43 PM",
-          "end_time_bst": "Dec 15, 2026, 08:43 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Goyang Sono Skygunners",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Tainan TSG GhostHawks",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Sibir – SKA",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "sibir-ska",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 06:30 PM",
-          "end_time_bst": "Dec 15, 2026, 09:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Sibir",
-            "logo": null
-          },
-          "team_b": {
-            "name": "SKA",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a25.azplay59.me/hls/streama270634/index.m3u8?cst=c7eb1ee0455c8d141b7c8884d3ba2eb3|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a25.azplay59.me/hls/streama270634/index.m3u8?cst=c7eb1ee0455c8d141b7c8884d3ba2eb3|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a122.azplay59.me/hls/streama270634/index.m3u8?cst=380c8cf2c896f4a29a39703b72056660|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a122.azplay59.me/hls/streama270634/index.m3u8?cst=380c8cf2c896f4a29a39703b72056660|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          },
-          {
-            "channel_name": "Stream #3",
-            "stream_type": "HLS",
-            "url": "https://a121.azplay59.me/hls/streama270973/index.m3u8?cst=f02a3f426cf310aba9b56de37f151010|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a121.azplay59.me/hls/streama270973/index.m3u8?cst=f02a3f426cf310aba9b56de37f151010|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          },
-          {
-            "channel_name": "Stream #4",
-            "stream_type": "HLS",
-            "url": "https://a50.azplay59.me/hls/streama270973/index.m3u8?cst=fb08045010a5279d8b3dc660b936d185|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a50.azplay59.me/hls/streama270973/index.m3u8?cst=fb08045010a5279d8b3dc660b936d185|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          }
-        ]
-      },
-      {
         "title": "Mohammedan – City Club",
         "sport": "Football",
         "sub_category": "Football",
@@ -450,106 +72,6 @@
           },
           "team_b": {
             "name": "City Club",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Mohammedan – City Club",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "mohammedan-city-club",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 06:30 PM",
-          "end_time_bst": "Dec 15, 2026, 09:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Mohammedan",
-            "logo": null
-          },
-          "team_b": {
-            "name": "City Club",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "World Championships",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "world-championships",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 06:45 PM",
-          "end_time_bst": "Dec 15, 2026, 09:45 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "World Championships",
-            "logo": null
-          },
-          "team_b": {
-            "name": "World Championships",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Borac – Siroki",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "borac-siroki",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 07:00 PM",
-          "end_time_bst": "Dec 15, 2026, 10:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Borac",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Siroki",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Avangard – Barys",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "avangard-barys",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 07:30 PM",
-          "end_time_bst": "Dec 15, 2026, 10:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Avangard",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Barys",
             "logo": null
           }
         },
@@ -3825,31 +3347,6 @@
           },
           "team_b": {
             "name": "Copenhagen",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Simulcast",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "simulcast",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 18, 2026, 02:00 AM",
-          "end_time_bst": "Dec 18, 2026, 05:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Simulcast",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Simulcast",
             "logo": null
           }
         },
@@ -9350,6 +8847,106 @@
           },
           "team_b": {
             "name": "Casarano",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Honved – Gyori ETO",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "honved-gyori-eto",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 06:00 PM",
+          "end_time_bst": "Dec 20, 2026, 09:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Honved",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Gyori ETO",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Manchester City (W) – Everton (W)",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "manchester-city-w-everton-w",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 06:00 PM",
+          "end_time_bst": "Dec 20, 2026, 09:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Manchester City (W)",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Everton (W)",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Charlton Athletic (W) – Arsenal (W)",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "charlton-athletic-w-arsenal-w",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 06:00 PM",
+          "end_time_bst": "Dec 20, 2026, 09:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Charlton Athletic (W)",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Arsenal (W)",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Aberdeen – Celtic",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "aberdeen-celtic",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 06:00 PM",
+          "end_time_bst": "Dec 20, 2026, 09:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Aberdeen",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Celtic",
             "logo": null
           }
         },
