@@ -1,6 +1,6 @@
 {
-  "last_updated": "Dec 15, 2026, 09:06 PM",
-  "event_count": 399,
+  "last_updated": "Dec 15, 2026, 09:26 PM",
+  "event_count": 401,
   "events": {
     "events": [
       {
@@ -26,62 +26,7 @@
           }
         },
         "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=DhcWPSBQoC8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://www.youtube.com/watch?v=DhcWPSBQoC8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          },
-          {
-            "channel_name": "YouTube Live #2",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=P_JY57DlwFA|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://www.youtube.com/watch?v=P_JY57DlwFA|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          },
-          {
-            "channel_name": "YouTube Live #3",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=t3pNxPBRd98|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://www.youtube.com/watch?v=t3pNxPBRd98|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          },
-          {
-            "channel_name": "YouTube Live #4",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/embed/DhcWPSBQoC8?autoplay=1|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://www.youtube.com/embed/DhcWPSBQoC8?autoplay=1|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          },
-          {
-            "channel_name": "YouTube Live #5",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/embed/P_JY57DlwFA?autoplay=1|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://www.youtube.com/embed/P_JY57DlwFA?autoplay=1|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          },
-          {
-            "channel_name": "YouTube Live #6",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/embed/t3pNxPBRd98?autoplay=1|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://www.youtube.com/embed/t3pNxPBRd98?autoplay=1|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
+        "channels": []
       },
       {
         "title": "Benfica – Portimonense",
@@ -110,19 +55,12 @@
           {
             "channel_name": "Stream #1",
             "stream_type": "HLS",
-            "url": "https://a27.azplay59.me/hls/streama268991/index.m3u8?cst=083fc8a40564b74eda6c460f15b8357b|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a27.azplay59.me/hls/streama268991/index.m3u8?cst=083fc8a40564b74eda6c460f15b8357b|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "url": "https://a114.azplay59.me/hls/streama268991/index.m3u8?cst=4d5495fe380056ac6a67dc30d6e1c163",
+            "raw_link": "https://a114.azplay59.me/hls/streama268991/index.m3u8?cst=4d5495fe380056ac6a67dc30d6e1c163|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a78.azplay59.me/hls/streama268991/index.m3u8?cst=f37cb9bc6a253b748e244747f7f87b07|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a78.azplay59.me/hls/streama268991/index.m3u8?cst=f37cb9bc6a253b748e244747f7f87b07|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp62.xyz/",
+              "Origin": "https://emb.tvp62.xyz"
             }
           }
         ]
@@ -154,19 +92,12 @@
           {
             "channel_name": "Stream #1",
             "stream_type": "HLS",
-            "url": "https://a121.azplay59.me/hls/streama269523/index.m3u8?cst=bae7eed276f23d9a336fc8e43887aa9a|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a121.azplay59.me/hls/streama269523/index.m3u8?cst=bae7eed276f23d9a336fc8e43887aa9a|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "url": "https://a51.azplay59.me/hls/streama269523/index.m3u8?cst=46ae94eda3d601c5b126797ad95975ef",
+            "raw_link": "https://a51.azplay59.me/hls/streama269523/index.m3u8?cst=46ae94eda3d601c5b126797ad95975ef|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a78.azplay59.me/hls/streama269523/index.m3u8?cst=01c114baf9ba684f188a17b04a127267|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a78.azplay59.me/hls/streama269523/index.m3u8?cst=01c114baf9ba684f188a17b04a127267|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp62.xyz/",
+              "Origin": "https://emb.tvp62.xyz"
             }
           }
         ]
@@ -10065,6 +9996,56 @@
           },
           "team_b": {
             "name": "U Cluj",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Celta – Atletico Madrid",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "celta-atletico-madrid",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 09:15 PM",
+          "end_time_bst": "Dec 21, 2026, 12:15 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Celta",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Atletico Madrid",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Tenerife – Real Oviedo",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "tenerife-real-oviedo",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 09:15 PM",
+          "end_time_bst": "Dec 21, 2026, 12:15 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Tenerife",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Real Oviedo",
             "logo": null
           }
         },
