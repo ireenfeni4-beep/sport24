@@ -6,7 +6,7 @@ import re
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import urljoin, urlsplit
+from urllib.parse import urljoin, urlsplit, parse_qs
 from zoneinfo import ZoneInfo
 
 import httpx
@@ -76,7 +76,6 @@ def parse_teams(title: str) -> tuple[str, str]:
     return title.strip(), title.strip()
 
 def parse_livetv_football_time(time_str: str) -> datetime:
-    """ফুটবল পেজের সময় পার্স করে (CET থেকে UTC তে রূপান্তর)"""
     now_cet = datetime.now(CET_TZ)
     clean_str = cleanup_text(time_str)
 
@@ -109,11 +108,6 @@ def parse_livetv_football_time(time_str: str) -> datetime:
     return datetime.now(timezone.utc)
 
 def calculate_match_status(start_dt: datetime, is_live_badge: bool, early_minutes: int = 15) -> str:
-    """
-    ১. সাইটে লাল LIVE ||| স্কোরবোর্ড থাকলে সরাসরি LIVE
-    ২. শুরু হতে ১৫ মিনিটের বেশি বাকি থাকলে নিশ্চিতভাবে UPCOMING
-    ৩. ১৫ মিনিট সময় এলে বা শুরু হলে LIVE
-    """
     if is_live_badge:
         return "LIVE"
 
@@ -122,23 +116,16 @@ def calculate_match_status(start_dt: datetime, is_live_badge: bool, early_minute
     live_start = start_utc - timedelta(minutes=early_minutes)
     live_end = start_utc + timedelta(hours=3, minutes=30)
 
-    if now_utc < live_start:
+    if now_utc < live_start and not is_live_badge:
         return "UPCOMING"
 
-    if live_start <= now_utc <= live_end:
+    if live_start <= now_utc <= live_end or is_live_badge:
         return "LIVE"
 
     return "ENDED"
 
-def is_valid_persistent_stream(url: str) -> bool:
-    if not url or ".m3u8" not in url:
-        return False
-    if "wedd" in url and ("?t=" not in url or "ttl=120" in url):
-        return False
-    return True
-
 def extract_exact_azplay(text: str) -> str | None:
-    """স্ক্রিনশটের ৩১৮ ও ৩২১ লাইনের সূত্র: pl.init ও _p2pPlayer"""
+    """স্ক্রিনশটের সূত্র অনুযায়ী azplay m3u8 এক্সট্রাক্ট করা"""
     if not text:
         return None
     clean_text = html.unescape(text).replace(r"\/", "/")
@@ -155,13 +142,13 @@ def extract_exact_azplay(text: str) -> str | None:
         raw_url = m2.group(1).strip()
         return "https:" + raw_url if raw_url.startswith("//") else raw_url
 
-    # azplay প্যাটার্ন
+    # সরাসরি azplay প্যাটার্ন
     m3 = re.search(r'((?:https?:)?//[a-zA-Z0-9_\-\.]*azplay[^\s"\'<>\\]*?\.m3u8(?:\?[^\s"\'<>\\]+)?)', clean_text)
     if m3:
         raw_url = m3.group(1).strip()
         return "https:" + raw_url if raw_url.startswith("//") else raw_url
 
-    # অন্যান্য টোকেনযুক্ত লিংক
+    # যেকোনো টোকেনযুক্ত m3u8
     m4 = re.search(r'((?:https?:)?//[a-zA-Z0-9_\-\.]+(?::\d+)?/[^\s"\'<>\\]*?\.m3u8\?[^\s"\'<>\\]+)', clean_text)
     if m4:
         raw_url = m4.group(1).strip()
@@ -170,6 +157,7 @@ def extract_exact_azplay(text: str) -> str | None:
     return None
 
 async def resolve_webplayer_deep(client: httpx.AsyncClient, player_url: str, base_site: str) -> list[dict]:
+    """এমবেড পেজ ও আইফ্রেম সমাধান করা"""
     streams = []
     visited = set()
     queue = [(player_url, f"{base_site}/")]
@@ -183,6 +171,16 @@ async def resolve_webplayer_deep(client: httpx.AsyncClient, player_url: str, bas
         visited.add(current_url)
 
         try:
+            # যদি সরাসরি ইউটিউব লিংক থাকে
+            if "youtube.com" in current_url or "youtu.be" in current_url:
+                streams.append({
+                    "url": current_url,
+                    "referer": f"{base_site}/",
+                    "origin": base_site,
+                    "is_youtube": True
+                })
+                break
+
             headers = {
                 "User-Agent": STREAM_UA,
                 "Referer": referer,
@@ -192,13 +190,27 @@ async def resolve_webplayer_deep(client: httpx.AsyncClient, player_url: str, bas
             if resp.status_code != 200:
                 continue
 
+            # পেজের ভেতর ইউটিউব এম্বেড থাকলে নেওয়া
+            yt_match = re.search(r'["\'](https?://(?:www\.)?youtube\.com/embed/([a-zA-Z0-9_-]+)[^"\']*)["\']', resp.text)
+            if yt_match:
+                yt_video_id = yt_match.group(2)
+                yt_full_url = f"https://www.youtube.com/watch?v={yt_video_id}"
+                streams.append({
+                    "url": yt_full_url,
+                    "referer": f"{base_site}/",
+                    "origin": base_site,
+                    "is_youtube": True
+                })
+                break
+
             found_url = extract_exact_azplay(resp.text)
-            if found_url and is_valid_persistent_stream(found_url):
+            if found_url and ".m3u8" in found_url:
                 emb_origin = f"{urlsplit(str(resp.url)).scheme}://{urlsplit(str(resp.url)).netloc}"
                 streams.append({
                     "url": found_url,
                     "referer": f"{emb_origin}/",
-                    "origin": emb_origin
+                    "origin": emb_origin,
+                    "is_youtube": False
                 })
                 break
 
@@ -216,6 +228,7 @@ async def resolve_webplayer_deep(client: httpx.AsyncClient, player_url: str, bas
     return streams
 
 async def resolve_event_streams(client: httpx.AsyncClient, event_url: str, base_site: str) -> list[dict]:
+    """একটি ম্যাচের সবকটি ব্রডকাস্টার লিঙ্ক (ইউটিউব ও m3u8 উভয়ই) সংগ্রহ করা"""
     async with HTTP_SEMAPHORE:
         all_streams = []
         seen_urls = set()
@@ -228,27 +241,37 @@ async def resolve_event_streams(client: httpx.AsyncClient, event_url: str, base_
             raw_html = resp.text
             player_links = []
 
-            # show_webplayer(...) এর পূর্ণাঙ্গ প্যারামিটার পার্স করা
+            # ১. ইউটিউব ব্রডকাস্ট ডিটেকশন (t=youtube&c=...)
+            for m in re.finditer(r"show_webplayer\(\s*['\"]youtube['\"]\s*,\s*['\"]([^'\"]+)['\"]", raw_html):
+                video_id = m.group(1).strip()
+                yt_url = f"https://www.youtube.com/watch?v={video_id}"
+                if yt_url not in seen_urls:
+                    seen_urls.add(yt_url)
+                    all_streams.append({
+                        "url": yt_url,
+                        "referer": f"{base_site}/",
+                        "origin": base_site,
+                        "is_youtube": True
+                    })
+
+            # ২. show_webplayer(...) এর অন্যান্য সব প্রোভাইডার (tvope, ifr ইত্যাদি)
             for m in re.finditer(r"show_webplayer\(\s*['\"]([^'\"]+)['\"]\s*,\s*['\"]?([^,'\"\)]+)['\"]?\s*,\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)", raw_html):
                 t, c, eid, lid, ci, si = m.group(1).strip(), m.group(2).strip(), m.group(3).strip(), m.group(4).strip(), m.group(5).strip(), m.group(6).strip()
+                if t.lower() == "youtube":
+                    continue
                 target1 = f"{base_site}/export/webplayer.iframe.php?t={t}&c={c}&lang=en&eid={eid}&lid={lid}&ci={ci}&si={si}"
                 target2 = f"{base_site}/webplayer2.php?t={t}&c={c}&lang=en&eid={eid}&lid={lid}&ci={ci}&si={si}"
                 for tgt in [target1, target2]:
                     if tgt not in player_links:
                         player_links.append(tgt)
 
-            # সরাসরি webplayer লিংক
+            # ৩. সাধারণ webplayer লিঙ্ক
             for href in re.findall(r'href=["\']([^"\']*webplayer(?:\.iframe|\d)?\.php\?[^"\']*(?:eid|lid|c)=[0-9a-zA-Z]+[^"\']*)["\']', raw_html):
                 clean_link = "https:" + href if href.startswith("//") else urljoin(str(resp.url), href)
                 if clean_link not in player_links:
                     player_links.append(clean_link)
 
-            # সরাসরি emb.tvp আইফ্রেম
-            for emb_href in re.findall(r'src=["\'](//emb\.tvp\d+\.xyz/p2p/\?[^"\']+)["\']', raw_html):
-                clean_emb = "https:" + emb_href
-                if clean_emb not in player_links:
-                    player_links.append(clean_emb)
-
+            # ৪. এমবেড পেজ রেজোলিউশন
             for pl_url in player_links:
                 found = await resolve_webplayer_deep(client, pl_url, base_site)
                 for item in found:
@@ -310,9 +333,7 @@ async def fetch_only_football_matches(client: httpx.AsyncClient) -> tuple[str, l
 
                     cell_text = td_cell.text() if td_cell and td_cell.tag == "td" else ""
 
-                    # =========================================================================
-                    # প্রকৃত LIVE ব্যাজ ডিটেকশন: লাল রঙের LIVE ||| বা live.gif
-                    # =========================================================================
+                    # লাইভ ব্যাজ যাচাই
                     has_live_indicator = bool(
                         "LIVE |||" in cell_text or
                         "live.gif" in cell_text or
@@ -370,7 +391,7 @@ async def main():
             log.warning("No football matches found from LiveTV.sx!")
             return
 
-        # শুধুমাত্র যে ম্যাচগুলো প্রকৃতপক্ষে LIVE চলছে বা ১৫ মিনিটে শুরু হবে (১০-২০টি ম্যাচ)
+        # লাইভ ম্যাচগুলোর জন্য স্ট্রিম সংগ্রহ
         live_matches = [
             m for m in matches 
             if calculate_match_status(m.start_dt, m.is_live_badge, early_minutes=15) == "LIVE"
@@ -395,30 +416,39 @@ async def main():
             event_channels_m3u = []
             idx = 1
             for item in stream_items:
-                m3u8_url = item["url"]
-                emb_ref = item["referer"]
-                emb_orig = item["origin"]
+                stream_url = item["url"]
+                is_yt = item.get("is_youtube", False)
 
-                raw_link = f"{m3u8_url}|Referer={emb_ref}&Origin={emb_orig}&User-Agent={STREAM_UA}"
+                if is_yt:
+                    # ইউটিউব লাইভ লিঙ্ক ফরম্যাটিং
+                    channel_name = f"YouTube Live #{idx}"
+                    stream_type = "YouTube"
+                    raw_link = f"{stream_url}|User-Agent={STREAM_UA}"
+                else:
+                    # টোকেনযুক্ত HLS / azplay লিঙ্ক
+                    channel_name = f"Stream #{idx}"
+                    stream_type = "HLS"
+                    emb_ref = item.get("referer", f"{active_base}/")
+                    emb_orig = item.get("origin", active_base)
+                    raw_link = f"{stream_url}|Referer={emb_ref}&Origin={emb_orig}&User-Agent={STREAM_UA}"
 
                 event_channels_json.append({
-                    "channel_name": f"Stream #{idx}",
-                    "stream_type": "HLS",
+                    "channel_name": channel_name,
+                    "stream_type": stream_type,
                     "url": raw_link,
                     "raw_link": raw_link,
                     "headers": {
-                        "User-Agent": STREAM_UA,
-                        "Referer": emb_ref,
-                        "Origin": emb_orig
+                        "User-Agent": STREAM_UA
                     }
                 })
 
                 event_channels_m3u.append({
-                    "channel_name": f"Stream #{idx}",
-                    "url": m3u8_url,
+                    "channel_name": channel_name,
+                    "url": stream_url,
                     "raw_link": raw_link,
-                    "referer": emb_ref,
-                    "origin": emb_orig
+                    "referer": item.get("referer", f"{active_base}/"),
+                    "origin": item.get("origin", active_base),
+                    "is_youtube": is_yt
                 })
                 idx += 1
 
@@ -477,10 +507,13 @@ async def main():
             for ch in ev.get("_m3u_channels", []):
                 tvg_logo = ev["logo"] or ""
                 m3u_lines.append(f'#EXTINF:-1 tvg-logo="{tvg_logo}" group-title="Football", {ev["title"]} | {ch["channel_name"]}')
-                m3u_lines.append(f'#EXTVLCOPT:http-referrer={ch["referer"]}')
-                m3u_lines.append(f'#EXTVLCOPT:http-origin={ch["origin"]}')
-                m3u_lines.append(f'#EXTVLCOPT:http-user-agent={STREAM_UA}')
-                m3u_lines.append(ch["raw_link"])
+                if not ch.get("is_youtube"):
+                    m3u_lines.append(f'#EXTVLCOPT:http-referrer={ch["referer"]}')
+                    m3u_lines.append(f'#EXTVLCOPT:http-origin={ch["origin"]}')
+                    m3u_lines.append(f'#EXTVLCOPT:http-user-agent={STREAM_UA}')
+                    m3u_lines.append(ch["raw_link"])
+                else:
+                    m3u_lines.append(ch["url"])
                 stream_count += 1
 
         M3U_OUTPUT.write_text("\n".join(m3u_lines) + "\n", encoding="utf-8")
