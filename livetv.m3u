@@ -1,11 +1,46 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="Football", Benfica – Portimonense | Stream #1
+#EXTINF:-1 tvg-logo="" group-title="Football", Levski – Ludogorets | Stream #1
 #EXTVLCOPT:http-referrer=https://emb.tvp62.xyz/
 #EXTVLCOPT:http-origin=https://emb.tvp62.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a119.azplay59.me/hls/streama268991/index.m3u8?cst=98c1d782ad11307ff4c6db5b4a61f687|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Al-Hazem – Al Quadisiya | Stream #1
+https://a94.azplay59.me/hls/streama268669/index.m3u8?cst=f099650691ca64d242ef5b054f011365|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Levski – Ludogorets | Stream #2
 #EXTVLCOPT:http-referrer=https://emb.tvp62.xyz/
 #EXTVLCOPT:http-origin=https://emb.tvp62.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a122.azplay59.me/hls/streama269523/index.m3u8?cst=ca0aa960b13b43e9ed91b332beb9e021|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a52.azplay59.me/hls/streama271206/index.m3u8?cst=f34f925deb63412d29d9f6a4951d6e45|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Levski – Ludogorets | Stream #3
+#EXTVLCOPT:http-referrer=https://emb.tvp62.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp62.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a120.azplay59.me/hls/streama271210/index.m3u8?cst=4edefa597cf5f6d31dd4c7cf1d4e5c0f|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Omonia Aradippou – Omonia | Stream #1
+#EXTVLCOPT:http-referrer=https://emb.tvp62.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp62.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a119.azplay59.me/hls/streama272440/index.m3u8?cst=53f1218db90d4e8cf5eb0b590bc2c417|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Al Ahli Jeddah – Al-Ettifaq | Stream #1
+#EXTVLCOPT:http-referrer=https://emb.tvp62.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp62.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a59.azplay59.me/hls/streama269563/index.m3u8?cst=f4382c444cfe28702ce35eb115ff0720|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Al Ahli Jeddah – Al-Ettifaq | Stream #2
+#EXTVLCOPT:http-referrer=https://emb.tvp62.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp62.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a93.azplay59.me/hls/streama270939/index.m3u8?cst=a5af812ca9386b982715ec9815f4fb33|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Concordia Chiajna – Steaua Bucharest | Stream #1
+#EXTVLCOPT:http-referrer=https://emb.tvp62.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp62.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a80.azplay59.me/hls/streama271169/index.m3u8?cst=526cb71462fbe5596aadb5747b7f5b57|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Durban City – Marumo Gallants | Stream #1
+#EXTVLCOPT:http-referrer=https://emb.tvp62.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp62.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a118.azplay59.me/hls/streama271199/index.m3u8?cst=0fb060eb4cd8fdb9ea0a88946c8a4df8|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Kruger United – Siwelele | Stream #1
+#EXTVLCOPT:http-referrer=https://emb.tvp62.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp62.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a25.azplay59.me/hls/streama271804/index.m3u8?cst=213f05883631ac70bc4536d87f015139|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
