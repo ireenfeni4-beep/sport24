@@ -1,12 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="Football", Mohammedan – City Club | YouTube Live #1
-https://www.youtube.com/watch?v=qqvLuSEt0fc
-#EXTINF:-1 tvg-logo="" group-title="Football", Mohammedan – City Club | YouTube Live #2
-https://www.youtube.com/watch?v=XYkOibH8270
-#EXTINF:-1 tvg-logo="" group-title="Football", Mohammedan – City Club | YouTube Live #3
-https://www.youtube.com/embed/qqvLuSEt0fc?autoplay=1
-#EXTINF:-1 tvg-logo="" group-title="Football", Mohammedan – City Club | YouTube Live #4
-https://www.youtube.com/embed/XYkOibH8270?autoplay=1
 #EXTINF:-1 tvg-logo="" group-title="Football", Gokulam (W) – HOPS (W) | YouTube Live #1
 https://www.youtube.com/watch?v=DhcWPSBQoC8
 #EXTINF:-1 tvg-logo="" group-title="Football", Gokulam (W) – HOPS (W) | YouTube Live #2
@@ -19,3 +11,23 @@ https://www.youtube.com/embed/DhcWPSBQoC8?autoplay=1
 https://www.youtube.com/embed/P_JY57DlwFA?autoplay=1
 #EXTINF:-1 tvg-logo="" group-title="Football", Gokulam (W) – HOPS (W) | YouTube Live #6
 https://www.youtube.com/embed/t3pNxPBRd98?autoplay=1
+#EXTINF:-1 tvg-logo="" group-title="Football", Benfica – Portimonense | Stream #1
+#EXTVLCOPT:http-referrer=https://emb.tvp62.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp62.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a27.azplay59.me/hls/streama268991/index.m3u8?cst=083fc8a40564b74eda6c460f15b8357b|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Benfica – Portimonense | Stream #2
+#EXTVLCOPT:http-referrer=https://emb.tvp62.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp62.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a78.azplay59.me/hls/streama268991/index.m3u8?cst=f37cb9bc6a253b748e244747f7f87b07|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Al-Hazem – Al Quadisiya | Stream #1
+#EXTVLCOPT:http-referrer=https://emb.tvp62.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp62.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a121.azplay59.me/hls/streama269523/index.m3u8?cst=bae7eed276f23d9a336fc8e43887aa9a|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Al-Hazem – Al Quadisiya | Stream #2
+#EXTVLCOPT:http-referrer=https://emb.tvp62.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp62.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a78.azplay59.me/hls/streama269523/index.m3u8?cst=01c114baf9ba684f188a17b04a127267|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
