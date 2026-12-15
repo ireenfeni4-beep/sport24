@@ -1,108 +1,8 @@
 {
-  "last_updated": "Dec 15, 2026, 05:19 AM",
-  "event_count": 358,
+  "last_updated": "Dec 15, 2026, 07:33 AM",
+  "event_count": 357,
   "events": {
     "events": [
-      {
-        "title": "Chaves – Porto B",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "chaves-porto-b",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 03:15 AM",
-          "end_time_bst": "Dec 15, 2026, 06:15 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Chaves",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Porto B",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Universidad Catolica – Everton VM",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "universidad-catolica-everton-vm",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 05:00 AM",
-          "end_time_bst": "Dec 15, 2026, 08:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Universidad Catolica",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Everton VM",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Universidad Catolica – Everton VM",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "universidad-catolica-everton-vm",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 05:00 AM",
-          "end_time_bst": "Dec 15, 2026, 08:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Universidad Catolica",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Everton VM",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Caxias do Sul – Uniao Corinthians",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "caxias-do-sul-uniao-corinthians",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 05:18 AM",
-          "end_time_bst": "Dec 15, 2026, 08:18 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Caxias do Sul",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Uniao Corinthians",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
       {
         "title": "Philadelphia – Florida",
         "sport": "Football",
@@ -130,8 +30,8 @@
           {
             "channel_name": "Stream #1",
             "stream_type": "HLS",
-            "url": "https://a73.azplay59.me/hls/streama270144/index.m3u8?cst=ba22715c9ca3a4cd2633c2184495ee20|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a73.azplay59.me/hls/streama270144/index.m3u8?cst=ba22715c9ca3a4cd2633c2184495ee20|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "url": "https://a80.azplay59.me/hls/streama270144/index.m3u8?cst=ba5a6ae76468fa417e0cf6ede56a749b|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a80.azplay59.me/hls/streama270144/index.m3u8?cst=ba5a6ae76468fa417e0cf6ede56a749b|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -140,8 +40,8 @@
           {
             "channel_name": "Stream #2",
             "stream_type": "HLS",
-            "url": "https://a122.azplay59.me/hls/streama270144/index.m3u8?cst=38220a23aadd663ee0d50e794ed3b193|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a122.azplay59.me/hls/streama270144/index.m3u8?cst=38220a23aadd663ee0d50e794ed3b193|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "url": "https://a25.azplay59.me/hls/streama270144/index.m3u8?cst=b9e195169780e705e0cfd9112fe1a6b0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a25.azplay59.me/hls/streama270144/index.m3u8?cst=b9e195169780e705e0cfd9112fe1a6b0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -150,8 +50,8 @@
           {
             "channel_name": "Stream #3",
             "stream_type": "HLS",
-            "url": "https://a74.azplay59.me/hls/streama269850/index.m3u8?cst=f963fd3b8d1256c38706f93ec436faad|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a74.azplay59.me/hls/streama269850/index.m3u8?cst=f963fd3b8d1256c38706f93ec436faad|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "url": "https://a94.azplay59.me/hls/streama269850/index.m3u8?cst=9f4ef99b2eec608c1ca903740402d505|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a94.azplay59.me/hls/streama269850/index.m3u8?cst=9f4ef99b2eec608c1ca903740402d505|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -160,8 +60,8 @@
           {
             "channel_name": "Stream #4",
             "stream_type": "HLS",
-            "url": "https://a118.azplay59.me/hls/streama269850/index.m3u8?cst=43db66a06cb400860c771a4273d269c7|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a118.azplay59.me/hls/streama269850/index.m3u8?cst=43db66a06cb400860c771a4273d269c7|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "url": "https://a116.azplay59.me/hls/streama269850/index.m3u8?cst=042dc89111203c9d06d29289f08fa911|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a116.azplay59.me/hls/streama269850/index.m3u8?cst=042dc89111203c9d06d29289f08fa911|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -170,8 +70,8 @@
           {
             "channel_name": "Stream #5",
             "stream_type": "HLS",
-            "url": "https://a27.azplay59.me/hls/streama270127/index.m3u8?cst=c29764cf4e86f569140a1b1e214c2a40|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a27.azplay59.me/hls/streama270127/index.m3u8?cst=c29764cf4e86f569140a1b1e214c2a40|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "url": "https://a93.azplay59.me/hls/streama270127/index.m3u8?cst=219e5f4f26d7aff8fdc8a12f516e23ce|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a93.azplay59.me/hls/streama270127/index.m3u8?cst=219e5f4f26d7aff8fdc8a12f516e23ce|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -180,8 +80,8 @@
           {
             "channel_name": "Stream #6",
             "stream_type": "HLS",
-            "url": "https://a49.azplay59.me/hls/streama270127/index.m3u8?cst=f5b404b9eb9779cbdf32d5b5c1308479|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a49.azplay59.me/hls/streama270127/index.m3u8?cst=f5b404b9eb9779cbdf32d5b5c1308479|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "url": "https://a116.azplay59.me/hls/streama270127/index.m3u8?cst=cc16b8d40e4043f7fb186a58318340f1|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a116.azplay59.me/hls/streama270127/index.m3u8?cst=cc16b8d40e4043f7fb186a58318340f1|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -190,8 +90,8 @@
           {
             "channel_name": "Stream #7",
             "stream_type": "HLS",
-            "url": "https://a78.azplay59.me/hls/streama271227/index.m3u8?cst=f08aa3d576821f37c65c59cde4a7878b|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a78.azplay59.me/hls/streama271227/index.m3u8?cst=f08aa3d576821f37c65c59cde4a7878b|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "url": "https://a121.azplay59.me/hls/streama271227/index.m3u8?cst=7947141f7a0a12f349a5597593fa333a|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a121.azplay59.me/hls/streama271227/index.m3u8?cst=7947141f7a0a12f349a5597593fa333a|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -200,326 +100,8 @@
           {
             "channel_name": "Stream #8",
             "stream_type": "HLS",
-            "url": "https://a120.azplay59.me/hls/streama271227/index.m3u8?cst=573f55eb2668a749cd3b7a7f20ef29c6|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a120.azplay59.me/hls/streama271227/index.m3u8?cst=573f55eb2668a749cd3b7a7f20ef29c6|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Detroit – Brooklyn Nets",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "detroit-brooklyn-nets",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 06:00 AM",
-          "end_time_bst": "Dec 15, 2026, 09:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Detroit",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Brooklyn Nets",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a25.azplay59.me/hls/streama270346/index.m3u8?cst=e97dd6ad6ad73f7eba205a077842d702|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a25.azplay59.me/hls/streama270346/index.m3u8?cst=e97dd6ad6ad73f7eba205a077842d702|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a52.azplay59.me/hls/streama270346/index.m3u8?cst=eafea65e706988b1b5c04e8da20d7eaf|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a52.azplay59.me/hls/streama270346/index.m3u8?cst=eafea65e706988b1b5c04e8da20d7eaf|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Orlando – Philadelphia",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "orlando-philadelphia",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 06:00 AM",
-          "end_time_bst": "Dec 15, 2026, 09:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Orlando",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Philadelphia",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a51.azplay59.me/hls/streama269469/index.m3u8?cst=8d6d524ccb9003ff5c2410d7c52eef14|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a51.azplay59.me/hls/streama269469/index.m3u8?cst=8d6d524ccb9003ff5c2410d7c52eef14|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a121.azplay59.me/hls/streama269469/index.m3u8?cst=4d8ce2cc49cc50e06d78f02bccb3cbe3|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a121.azplay59.me/hls/streama269469/index.m3u8?cst=4d8ce2cc49cc50e06d78f02bccb3cbe3|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          },
-          {
-            "channel_name": "Stream #3",
-            "stream_type": "HLS",
-            "url": "https://a119.azplay59.me/hls/streama266079/index.m3u8?cst=c850a4fdf6e6cc6a3de7978a71a9a9d7|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a119.azplay59.me/hls/streama266079/index.m3u8?cst=c850a4fdf6e6cc6a3de7978a71a9a9d7|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          },
-          {
-            "channel_name": "Stream #4",
-            "stream_type": "HLS",
-            "url": "https://a50.azplay59.me/hls/streama266079/index.m3u8?cst=8b978b3ad41c67a8338addb090aab7c2|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a50.azplay59.me/hls/streama266079/index.m3u8?cst=8b978b3ad41c67a8338addb090aab7c2|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          },
-          {
-            "channel_name": "Stream #5",
-            "stream_type": "HLS",
-            "url": "https://a78.azplay59.me/hls/streama270622/index.m3u8?cst=221deba0a886baf94be61f2ac3b216ef|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a78.azplay59.me/hls/streama270622/index.m3u8?cst=221deba0a886baf94be61f2ac3b216ef|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          },
-          {
-            "channel_name": "Stream #6",
-            "stream_type": "HLS",
-            "url": "https://a27.azplay59.me/hls/streama270622/index.m3u8?cst=b2f3e901672be84a7b0c878324d00356|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a27.azplay59.me/hls/streama270622/index.m3u8?cst=b2f3e901672be84a7b0c878324d00356|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          },
-          {
-            "channel_name": "Stream #7",
-            "stream_type": "HLS",
-            "url": "https://a75.azplay59.me/hls/streama271463/index.m3u8?cst=74eafe73beef4f705edfca568a740343|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a75.azplay59.me/hls/streama271463/index.m3u8?cst=74eafe73beef4f705edfca568a740343|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          },
-          {
-            "channel_name": "Stream #8",
-            "stream_type": "HLS",
-            "url": "https://a50.azplay59.me/hls/streama271463/index.m3u8?cst=5e3eaad69c9e3015e37dcd76c2147cca|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a50.azplay59.me/hls/streama271463/index.m3u8?cst=5e3eaad69c9e3015e37dcd76c2147cca|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          },
-          {
-            "channel_name": "Stream #9",
-            "stream_type": "HLS",
-            "url": "https://a78.azplay59.me/hls/streama268668/index.m3u8?cst=00fe5e7d06d720167e486344d332e7b2|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a78.azplay59.me/hls/streama268668/index.m3u8?cst=00fe5e7d06d720167e486344d332e7b2|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          },
-          {
-            "channel_name": "Stream #10",
-            "stream_type": "HLS",
-            "url": "https://a115.azplay59.me/hls/streama268668/index.m3u8?cst=646271119a56c1d41456f554030634ec|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a115.azplay59.me/hls/streama268668/index.m3u8?cst=646271119a56c1d41456f554030634ec|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          },
-          {
-            "channel_name": "Stream #11",
-            "stream_type": "HLS",
-            "url": "https://a78.azplay59.me/hls/streama270620/index.m3u8?cst=ecebaa894656da868db7e08d625af905|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a78.azplay59.me/hls/streama270620/index.m3u8?cst=ecebaa894656da868db7e08d625af905|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          },
-          {
-            "channel_name": "Stream #12",
-            "stream_type": "HLS",
-            "url": "https://a51.azplay59.me/hls/streama270620/index.m3u8?cst=25b6b4fa3b9268ab641b3a8e12a1d474|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a51.azplay59.me/hls/streama270620/index.m3u8?cst=25b6b4fa3b9268ab641b3a8e12a1d474|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          },
-          {
-            "channel_name": "Stream #13",
-            "stream_type": "HLS",
-            "url": "https://a59.azplay59.me/hls/streama270624/index.m3u8?cst=207c3a10b9e5ae36cd4015bcdd853a07|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a59.azplay59.me/hls/streama270624/index.m3u8?cst=207c3a10b9e5ae36cd4015bcdd853a07|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          },
-          {
-            "channel_name": "Stream #14",
-            "stream_type": "HLS",
-            "url": "https://a114.azplay59.me/hls/streama270624/index.m3u8?cst=66aa939dd658ddfa49b268e3a71af171|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a114.azplay59.me/hls/streama270624/index.m3u8?cst=66aa939dd658ddfa49b268e3a71af171|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          },
-          {
-            "channel_name": "Stream #15",
-            "stream_type": "HLS",
-            "url": "https://a78.azplay59.me/hls/streama271212/index.m3u8?cst=1fb20f3a69eb75839cc1c9dcaeb6915a|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a78.azplay59.me/hls/streama271212/index.m3u8?cst=1fb20f3a69eb75839cc1c9dcaeb6915a|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          },
-          {
-            "channel_name": "Stream #16",
-            "stream_type": "HLS",
-            "url": "https://a119.azplay59.me/hls/streama271212/index.m3u8?cst=7faeabdd53db5000eaf82ec07b4f65ed|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a119.azplay59.me/hls/streama271212/index.m3u8?cst=7faeabdd53db5000eaf82ec07b4f65ed|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          },
-          {
-            "channel_name": "Stream #17",
-            "stream_type": "HLS",
-            "url": "https://a117.azplay59.me/hls/streama272421/index.m3u8?cst=337cf88f1ab3662bc7ee2ac3352e427f|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a117.azplay59.me/hls/streama272421/index.m3u8?cst=337cf88f1ab3662bc7ee2ac3352e427f|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          },
-          {
-            "channel_name": "Stream #18",
-            "stream_type": "HLS",
-            "url": "https://a25.azplay59.me/hls/streama272421/index.m3u8?cst=18fac4eb2a9dd04b74ffa0ee23ff046a|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a25.azplay59.me/hls/streama272421/index.m3u8?cst=18fac4eb2a9dd04b74ffa0ee23ff046a|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Charlotte – Toronto",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "charlotte-toronto",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 06:00 AM",
-          "end_time_bst": "Dec 15, 2026, 09:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Charlotte",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Toronto",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a51.azplay59.me/hls/streama272424/index.m3u8?cst=098c2ba6d19cdc80665857ce4475f173|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a51.azplay59.me/hls/streama272424/index.m3u8?cst=098c2ba6d19cdc80665857ce4475f173|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a117.azplay59.me/hls/streama272424/index.m3u8?cst=38464fa92d9060e96db0c83a7e86de09|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a117.azplay59.me/hls/streama272424/index.m3u8?cst=38464fa92d9060e96db0c83a7e86de09|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          },
-          {
-            "channel_name": "Stream #3",
-            "stream_type": "HLS",
-            "url": "https://a114.azplay59.me/hls/streama272559/index.m3u8?cst=bf7dfc7ae07d1eb6f0375b49650823f1|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a114.azplay59.me/hls/streama272559/index.m3u8?cst=bf7dfc7ae07d1eb6f0375b49650823f1|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          },
-          {
-            "channel_name": "Stream #4",
-            "stream_type": "HLS",
-            "url": "https://a90.azplay59.me/hls/streama272559/index.m3u8?cst=89cca7b814de9f860851aa8f5181fc86|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a90.azplay59.me/hls/streama272559/index.m3u8?cst=89cca7b814de9f860851aa8f5181fc86|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "url": "https://a73.azplay59.me/hls/streama271227/index.m3u8?cst=39aab8c0f3b3beb3dc953ba20115ecf4|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a73.azplay59.me/hls/streama271227/index.m3u8?cst=39aab8c0f3b3beb3dc953ba20115ecf4|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -579,8 +161,8 @@
           {
             "channel_name": "Stream #1",
             "stream_type": "HLS",
-            "url": "https://a27.azplay59.me/hls/streama269538/index.m3u8?cst=338ceb38791113011e119807c53d6dfc|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a27.azplay59.me/hls/streama269538/index.m3u8?cst=338ceb38791113011e119807c53d6dfc|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "url": "https://a49.azplay59.me/hls/streama269538/index.m3u8?cst=2f6b289626d2766485e109f515211c66|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a49.azplay59.me/hls/streama269538/index.m3u8?cst=2f6b289626d2766485e109f515211c66|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -589,8 +171,8 @@
           {
             "channel_name": "Stream #2",
             "stream_type": "HLS",
-            "url": "https://a49.azplay59.me/hls/streama269538/index.m3u8?cst=4605ebb62bd27890f347ce13b70a1d74|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a49.azplay59.me/hls/streama269538/index.m3u8?cst=4605ebb62bd27890f347ce13b70a1d74|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "url": "https://a50.azplay59.me/hls/streama269538/index.m3u8?cst=56429d209d24580086e880f980a06f96|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a50.azplay59.me/hls/streama269538/index.m3u8?cst=56429d209d24580086e880f980a06f96|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -599,8 +181,8 @@
           {
             "channel_name": "Stream #3",
             "stream_type": "HLS",
-            "url": "https://a51.azplay59.me/hls/streama271031/index.m3u8?cst=a6232c0432229dd244d5d36b1b956375|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a51.azplay59.me/hls/streama271031/index.m3u8?cst=a6232c0432229dd244d5d36b1b956375|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "url": "https://a49.azplay59.me/hls/streama271031/index.m3u8?cst=5734fb2e3f81dea3e4745820bfa70eec|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a49.azplay59.me/hls/streama271031/index.m3u8?cst=5734fb2e3f81dea3e4745820bfa70eec|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
@@ -609,39 +191,14 @@
           {
             "channel_name": "Stream #4",
             "stream_type": "HLS",
-            "url": "https://a78.azplay59.me/hls/streama271031/index.m3u8?cst=8b2581cf175c476ebe41c1dedaa43035|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a78.azplay59.me/hls/streama271031/index.m3u8?cst=8b2581cf175c476ebe41c1dedaa43035|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "url": "https://a93.azplay59.me/hls/streama271031/index.m3u8?cst=528e1383fc243757e8fcfb186f9b13a3|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a93.azplay59.me/hls/streama271031/index.m3u8?cst=528e1383fc243757e8fcfb186f9b13a3|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://livetv.sx/"
             }
           }
         ]
-      },
-      {
-        "title": "Bigua – Gimnasia CR",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "bigua-gimnasia-cr",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 06:10 AM",
-          "end_time_bst": "Dec 15, 2026, 09:10 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Bigua",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Gimnasia CR",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
       },
       {
         "title": "Montreal – Edmonton",
@@ -666,107 +223,68 @@
           }
         },
         "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Boston – Washington",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "boston-washington",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 06:30 AM",
-          "end_time_bst": "Dec 15, 2026, 09:30 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Boston",
-            "logo": null
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a122.azplay59.me/hls/streama269936/index.m3u8?cst=a827688ea6f076a09fa5a4e6a88bfaa5|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a122.azplay59.me/hls/streama269936/index.m3u8?cst=a827688ea6f076a09fa5a4e6a88bfaa5|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
           },
-          "team_b": {
-            "name": "Washington",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Chicago – Miami",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "chicago-miami",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 07:00 AM",
-          "end_time_bst": "Dec 15, 2026, 10:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Chicago",
-            "logo": null
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a93.azplay59.me/hls/streama269936/index.m3u8?cst=412846bd58dc30fb33263356030964c8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a93.azplay59.me/hls/streama269936/index.m3u8?cst=412846bd58dc30fb33263356030964c8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
           },
-          "team_b": {
-            "name": "Miami",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Dallas – Milwaukee",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "dallas-milwaukee",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 07:00 AM",
-          "end_time_bst": "Dec 15, 2026, 10:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Dallas",
-            "logo": null
+          {
+            "channel_name": "Stream #3",
+            "stream_type": "HLS",
+            "url": "https://a50.azplay59.me/hls/streama271162/index.m3u8?cst=4066a37ba7fbba49254455d9abce79d9|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a50.azplay59.me/hls/streama271162/index.m3u8?cst=4066a37ba7fbba49254455d9abce79d9|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
           },
-          "team_b": {
-            "name": "Milwaukee",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Memphis – Golden State",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "memphis-golden-state",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 15, 2026, 07:00 AM",
-          "end_time_bst": "Dec 15, 2026, 10:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Memphis",
-            "logo": null
+          {
+            "channel_name": "Stream #4",
+            "stream_type": "HLS",
+            "url": "https://a122.azplay59.me/hls/streama271162/index.m3u8?cst=d10bca28d1bd28cc59df6354427a2bf4|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a122.azplay59.me/hls/streama271162/index.m3u8?cst=d10bca28d1bd28cc59df6354427a2bf4|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
           },
-          "team_b": {
-            "name": "Golden State",
-            "logo": null
+          {
+            "channel_name": "Stream #5",
+            "stream_type": "HLS",
+            "url": "https://a74.azplay59.me/hls/streama272078/index.m3u8?cst=b5ce07d1f25f52b21233910086d2eb39|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a74.azplay59.me/hls/streama272078/index.m3u8?cst=b5ce07d1f25f52b21233910086d2eb39|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #6",
+            "stream_type": "HLS",
+            "url": "https://a25.azplay59.me/hls/streama272078/index.m3u8?cst=2aabc93302e8433457f11d4e732e0db7|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a25.azplay59.me/hls/streama272078/index.m3u8?cst=2aabc93302e8433457f11d4e732e0db7|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
           }
-        },
-        "logo": null,
-        "channels": []
+        ]
       },
       {
         "title": "Austin Spurs – Texas Legends",
@@ -792,6 +310,52 @@
         },
         "logo": null,
         "channels": []
+      },
+      {
+        "title": "America (W) – Pumas (W)",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "america-w-pumas-w",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 15, 2026, 07:00 AM",
+          "end_time_bst": "Dec 15, 2026, 10:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "America (W)",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Pumas (W)",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a52.azplay59.me/hls/streama268971/index.m3u8?cst=b6f52263a2f2c0cf6ce50151ca64c7d1|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a52.azplay59.me/hls/streama268971/index.m3u8?cst=b6f52263a2f2c0cf6ce50151ca64c7d1|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a116.azplay59.me/hls/streama268971/index.m3u8?cst=a52a04209fb22104e5423cee4d4acab8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a116.azplay59.me/hls/streama268971/index.m3u8?cst=a52a04209fb22104e5423cee4d4acab8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          }
+        ]
       },
       {
         "title": "Turks and Caicos Islands (W) – British Virgin Islands (W)",
@@ -837,6 +401,930 @@
           },
           "team_b": {
             "name": "Pumas (W)",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a114.azplay59.me/hls/streama268971/index.m3u8?cst=fcee2e79af88038ec35883e7bc5e9777|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a114.azplay59.me/hls/streama268971/index.m3u8?cst=fcee2e79af88038ec35883e7bc5e9777|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a25.azplay59.me/hls/streama268971/index.m3u8?cst=5d7a857a026a81469b28a0db476de098|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a25.azplay59.me/hls/streama268971/index.m3u8?cst=5d7a857a026a81469b28a0db476de098|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Jacksonville Jaguars – Pittsburgh Steelers",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "jacksonville-jaguars-pittsburgh-steelers",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 15, 2026, 07:15 AM",
+          "end_time_bst": "Dec 15, 2026, 10:15 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Jacksonville Jaguars",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Pittsburgh Steelers",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a93.azplay59.me/hls/streama269469/index.m3u8?cst=1d9125a0b07fdeeaefa35cfd6be8019a|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a93.azplay59.me/hls/streama269469/index.m3u8?cst=1d9125a0b07fdeeaefa35cfd6be8019a|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a117.azplay59.me/hls/streama269469/index.m3u8?cst=203c9d29263f3d6cc8f64155795d1353|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a117.azplay59.me/hls/streama269469/index.m3u8?cst=203c9d29263f3d6cc8f64155795d1353|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #3",
+            "stream_type": "HLS",
+            "url": "https://a118.azplay59.me/hls/streama268817/index.m3u8?cst=f0fd02410868af23d01f98aeb61978f9|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a118.azplay59.me/hls/streama268817/index.m3u8?cst=f0fd02410868af23d01f98aeb61978f9|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #4",
+            "stream_type": "HLS",
+            "url": "https://a51.azplay59.me/hls/streama268817/index.m3u8?cst=08921c750af5f1661ad743f8ba00a30a|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a51.azplay59.me/hls/streama268817/index.m3u8?cst=08921c750af5f1661ad743f8ba00a30a|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #5",
+            "stream_type": "HLS",
+            "url": "https://a74.azplay59.me/hls/streama271557/index.m3u8?cst=b914d38dde6fe52812eb7e6f938f7622|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a74.azplay59.me/hls/streama271557/index.m3u8?cst=b914d38dde6fe52812eb7e6f938f7622|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #6",
+            "stream_type": "HLS",
+            "url": "https://a116.azplay59.me/hls/streama271557/index.m3u8?cst=4260cb798bc10fe849447d1446746253|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a116.azplay59.me/hls/streama271557/index.m3u8?cst=4260cb798bc10fe849447d1446746253|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #7",
+            "stream_type": "HLS",
+            "url": "https://a114.azplay59.me/hls/streama272510/index.m3u8?cst=08a15cb93ff49159c79b8664289f33e4|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a114.azplay59.me/hls/streama272510/index.m3u8?cst=08a15cb93ff49159c79b8664289f33e4|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #8",
+            "stream_type": "HLS",
+            "url": "https://a115.azplay59.me/hls/streama272510/index.m3u8?cst=81343c9dc7a16f31846ea260145bba48|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a115.azplay59.me/hls/streama272510/index.m3u8?cst=81343c9dc7a16f31846ea260145bba48|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #9",
+            "stream_type": "HLS",
+            "url": "https://a51.azplay59.me/hls/streama272060/index.m3u8?cst=75d82e4f6867f46e28087257af14e64e|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a51.azplay59.me/hls/streama272060/index.m3u8?cst=75d82e4f6867f46e28087257af14e64e|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #10",
+            "stream_type": "HLS",
+            "url": "https://a114.azplay59.me/hls/streama272060/index.m3u8?cst=874bc140e23424d6cbd915e4e9dec558|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a114.azplay59.me/hls/streama272060/index.m3u8?cst=874bc140e23424d6cbd915e4e9dec558|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #11",
+            "stream_type": "HLS",
+            "url": "https://a52.azplay59.me/hls/streama272104/index.m3u8?cst=de36e51fdff195d8dca2ec8d19f0b3c8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a52.azplay59.me/hls/streama272104/index.m3u8?cst=de36e51fdff195d8dca2ec8d19f0b3c8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #12",
+            "stream_type": "HLS",
+            "url": "https://a90.azplay59.me/hls/streama272104/index.m3u8?cst=90eb85adbd51fe2132e215bcd2da04af|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a90.azplay59.me/hls/streama272104/index.m3u8?cst=90eb85adbd51fe2132e215bcd2da04af|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #13",
+            "stream_type": "HLS",
+            "url": "https://a117.azplay59.me/hls/streama268788/index.m3u8?cst=a358eadac0c7961a8980f12e1ba0cdf5|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a117.azplay59.me/hls/streama268788/index.m3u8?cst=a358eadac0c7961a8980f12e1ba0cdf5|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #14",
+            "stream_type": "HLS",
+            "url": "https://a122.azplay59.me/hls/streama268788/index.m3u8?cst=252fd2d0f362edc284a44ca044bc733d|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a122.azplay59.me/hls/streama268788/index.m3u8?cst=252fd2d0f362edc284a44ca044bc733d|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #15",
+            "stream_type": "HLS",
+            "url": "https://a80.azplay59.me/hls/streama269831/index.m3u8?cst=adc084bb1ed654d81426055a3750b4e4|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a80.azplay59.me/hls/streama269831/index.m3u8?cst=adc084bb1ed654d81426055a3750b4e4|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #16",
+            "stream_type": "HLS",
+            "url": "https://a78.azplay59.me/hls/streama269831/index.m3u8?cst=74ef581d62d2697de694f9f7f7ccf46c|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a78.azplay59.me/hls/streama269831/index.m3u8?cst=74ef581d62d2697de694f9f7f7ccf46c|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #17",
+            "stream_type": "HLS",
+            "url": "https://a73.azplay59.me/hls/streama270127/index.m3u8?cst=2bb51f473150253344b104af6d4ccf08|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a73.azplay59.me/hls/streama270127/index.m3u8?cst=2bb51f473150253344b104af6d4ccf08|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #18",
+            "stream_type": "HLS",
+            "url": "https://a73.azplay59.me/hls/streama270127/index.m3u8?cst=389d2d9879e52ebaaf9095101ddffd92|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a73.azplay59.me/hls/streama270127/index.m3u8?cst=389d2d9879e52ebaaf9095101ddffd92|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #19",
+            "stream_type": "HLS",
+            "url": "https://a93.azplay59.me/hls/streama271214/index.m3u8?cst=10b9fb8529edbcd03ebc033e12370015|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a93.azplay59.me/hls/streama271214/index.m3u8?cst=10b9fb8529edbcd03ebc033e12370015|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #20",
+            "stream_type": "HLS",
+            "url": "https://a25.azplay59.me/hls/streama271214/index.m3u8?cst=0db57fdcd5fb095596157c480b73a4f6|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a25.azplay59.me/hls/streama271214/index.m3u8?cst=0db57fdcd5fb095596157c480b73a4f6|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #21",
+            "stream_type": "HLS",
+            "url": "https://a118.azplay59.me/hls/streama271837/index.m3u8?cst=8919c523291d702179702138882f926b|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a118.azplay59.me/hls/streama271837/index.m3u8?cst=8919c523291d702179702138882f926b|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #22",
+            "stream_type": "HLS",
+            "url": "https://a75.azplay59.me/hls/streama271837/index.m3u8?cst=e6e41c3d93916e3254c7196244309c9a|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a75.azplay59.me/hls/streama271837/index.m3u8?cst=e6e41c3d93916e3254c7196244309c9a|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #23",
+            "stream_type": "HLS",
+            "url": "https://a27.azplay59.me/hls/streama271927/index.m3u8?cst=603b2fdcbd1be8c1e9de644f0cc2b5da|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a27.azplay59.me/hls/streama271927/index.m3u8?cst=603b2fdcbd1be8c1e9de644f0cc2b5da|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #24",
+            "stream_type": "HLS",
+            "url": "https://a119.azplay59.me/hls/streama271927/index.m3u8?cst=388bdf0083873c4280cc2ba205dc9771|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a119.azplay59.me/hls/streama271927/index.m3u8?cst=388bdf0083873c4280cc2ba205dc9771|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #25",
+            "stream_type": "HLS",
+            "url": "https://a73.azplay59.me/hls/streama272061/index.m3u8?cst=77bfec43832705903ae8f82bd3b7e282|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a73.azplay59.me/hls/streama272061/index.m3u8?cst=77bfec43832705903ae8f82bd3b7e282|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #26",
+            "stream_type": "HLS",
+            "url": "https://a74.azplay59.me/hls/streama272061/index.m3u8?cst=fd8088677a71b54a20aa096c2fea56f3|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a74.azplay59.me/hls/streama272061/index.m3u8?cst=fd8088677a71b54a20aa096c2fea56f3|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #27",
+            "stream_type": "HLS",
+            "url": "https://a115.azplay59.me/hls/streama272549/index.m3u8?cst=c34ca61b6af500d6fc8f637e4c472ca7|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a115.azplay59.me/hls/streama272549/index.m3u8?cst=c34ca61b6af500d6fc8f637e4c472ca7|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #28",
+            "stream_type": "HLS",
+            "url": "https://a51.azplay59.me/hls/streama272549/index.m3u8?cst=8da1cde19e9097a2873643f94ed79ce0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a51.azplay59.me/hls/streama272549/index.m3u8?cst=8da1cde19e9097a2873643f94ed79ce0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Houston – New York",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "houston-new-york",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 15, 2026, 07:30 AM",
+          "end_time_bst": "Dec 15, 2026, 10:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Houston",
+            "logo": null
+          },
+          "team_b": {
+            "name": "New York",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a59.azplay59.me/hls/streama271160/index.m3u8?cst=3a6aecb4dd45cca9eaa4a89a0c5e820d|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a59.azplay59.me/hls/streama271160/index.m3u8?cst=3a6aecb4dd45cca9eaa4a89a0c5e820d|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a73.azplay59.me/hls/streama271160/index.m3u8?cst=beea9405b367f604ae585a805e4059c7|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a73.azplay59.me/hls/streama271160/index.m3u8?cst=beea9405b367f604ae585a805e4059c7|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #3",
+            "stream_type": "HLS",
+            "url": "https://a49.azplay59.me/hls/streama271861/index.m3u8?cst=6425e370c5cf871e23bd1566c8714fcd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a49.azplay59.me/hls/streama271861/index.m3u8?cst=6425e370c5cf871e23bd1566c8714fcd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #4",
+            "stream_type": "HLS",
+            "url": "https://a73.azplay59.me/hls/streama271861/index.m3u8?cst=7acd53588924de0c31561fb1a4ad6394|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a73.azplay59.me/hls/streama271861/index.m3u8?cst=7acd53588924de0c31561fb1a4ad6394|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #5",
+            "stream_type": "HLS",
+            "url": "https://a75.azplay59.me/hls/streama202888/index.m3u8?cst=8a8bbeaa963a578499c4b8c5f3df8dbf|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a75.azplay59.me/hls/streama202888/index.m3u8?cst=8a8bbeaa963a578499c4b8c5f3df8dbf|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Detroit – Brooklyn Nets",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "detroit-brooklyn-nets",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 15, 2026, 07:32 AM",
+          "end_time_bst": "Dec 15, 2026, 10:32 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Detroit",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Brooklyn Nets",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a49.azplay59.me/hls/streama270346/index.m3u8?cst=bd4dddd517b114c16cea4d59e0f04246|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a49.azplay59.me/hls/streama270346/index.m3u8?cst=bd4dddd517b114c16cea4d59e0f04246|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a75.azplay59.me/hls/streama270346/index.m3u8?cst=d06766614bee77041f5737a23d328f84|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a75.azplay59.me/hls/streama270346/index.m3u8?cst=d06766614bee77041f5737a23d328f84|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #3",
+            "stream_type": "HLS",
+            "url": "https://a74.azplay59.me/hls/streama260291/index.m3u8?cst=bd0283c294d0f7bd1525f38dfc590638|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a74.azplay59.me/hls/streama260291/index.m3u8?cst=bd0283c294d0f7bd1525f38dfc590638|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Orlando – Philadelphia",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "orlando-philadelphia",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 15, 2026, 07:32 AM",
+          "end_time_bst": "Dec 15, 2026, 10:32 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Orlando",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Philadelphia",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a90.azplay59.me/hls/streama269469/index.m3u8?cst=80cdb1b2fc819706ff6ad9a1f8fbe406|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a90.azplay59.me/hls/streama269469/index.m3u8?cst=80cdb1b2fc819706ff6ad9a1f8fbe406|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a73.azplay59.me/hls/streama269469/index.m3u8?cst=516c904642fc5d76b64ed9bf1cf0cbae|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a73.azplay59.me/hls/streama269469/index.m3u8?cst=516c904642fc5d76b64ed9bf1cf0cbae|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #3",
+            "stream_type": "HLS",
+            "url": "https://a120.azplay59.me/hls/streama266079/index.m3u8?cst=8f85483c0b45e19ea6cbab4beae00765|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a120.azplay59.me/hls/streama266079/index.m3u8?cst=8f85483c0b45e19ea6cbab4beae00765|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #4",
+            "stream_type": "HLS",
+            "url": "https://a85.azplay59.me/hls/streama266079/index.m3u8?cst=42018e1712f2c8b9fca6fa1f7418e35a|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a85.azplay59.me/hls/streama266079/index.m3u8?cst=42018e1712f2c8b9fca6fa1f7418e35a|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #5",
+            "stream_type": "HLS",
+            "url": "https://a115.azplay59.me/hls/streama270622/index.m3u8?cst=9066d14b38d501029afb44da78fe07fc|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a115.azplay59.me/hls/streama270622/index.m3u8?cst=9066d14b38d501029afb44da78fe07fc|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #6",
+            "stream_type": "HLS",
+            "url": "https://a121.azplay59.me/hls/streama270622/index.m3u8?cst=10e29cc00df7fdbb7ecbc1e9f9278255|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a121.azplay59.me/hls/streama270622/index.m3u8?cst=10e29cc00df7fdbb7ecbc1e9f9278255|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #7",
+            "stream_type": "HLS",
+            "url": "https://a122.azplay59.me/hls/streama271463/index.m3u8?cst=3f68198939fe146601b6a699244a996c|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a122.azplay59.me/hls/streama271463/index.m3u8?cst=3f68198939fe146601b6a699244a996c|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #8",
+            "stream_type": "HLS",
+            "url": "https://a116.azplay59.me/hls/streama271463/index.m3u8?cst=2ee4eb7eee40f07595d6deab245e5a6c|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a116.azplay59.me/hls/streama271463/index.m3u8?cst=2ee4eb7eee40f07595d6deab245e5a6c|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #9",
+            "stream_type": "HLS",
+            "url": "https://a120.azplay59.me/hls/streama268668/index.m3u8?cst=1fa2cbd5c0c751ab82add3da58061d6e|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a120.azplay59.me/hls/streama268668/index.m3u8?cst=1fa2cbd5c0c751ab82add3da58061d6e|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #10",
+            "stream_type": "HLS",
+            "url": "https://a90.azplay59.me/hls/streama268668/index.m3u8?cst=e6c79806b6be6ee2634ba32eb8d70673|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a90.azplay59.me/hls/streama268668/index.m3u8?cst=e6c79806b6be6ee2634ba32eb8d70673|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #11",
+            "stream_type": "HLS",
+            "url": "https://a118.azplay59.me/hls/streama270620/index.m3u8?cst=f7b31fc80342f57c97a6c99cb74e5f5f|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a118.azplay59.me/hls/streama270620/index.m3u8?cst=f7b31fc80342f57c97a6c99cb74e5f5f|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #12",
+            "stream_type": "HLS",
+            "url": "https://a59.azplay59.me/hls/streama270620/index.m3u8?cst=774994ebbf9fb464338be1c5996356b5|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a59.azplay59.me/hls/streama270620/index.m3u8?cst=774994ebbf9fb464338be1c5996356b5|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #13",
+            "stream_type": "HLS",
+            "url": "https://a118.azplay59.me/hls/streama270624/index.m3u8?cst=c2dc803f9cc0887daa37ccb83fc3d4cf|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a118.azplay59.me/hls/streama270624/index.m3u8?cst=c2dc803f9cc0887daa37ccb83fc3d4cf|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #14",
+            "stream_type": "HLS",
+            "url": "https://a85.azplay59.me/hls/streama270624/index.m3u8?cst=4f29f925d458798f8592249c56a0da5a|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a85.azplay59.me/hls/streama270624/index.m3u8?cst=4f29f925d458798f8592249c56a0da5a|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #15",
+            "stream_type": "HLS",
+            "url": "https://a51.azplay59.me/hls/streama271212/index.m3u8?cst=6f55602059774a351a76f749a0e30534|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a51.azplay59.me/hls/streama271212/index.m3u8?cst=6f55602059774a351a76f749a0e30534|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #16",
+            "stream_type": "HLS",
+            "url": "https://a73.azplay59.me/hls/streama271212/index.m3u8?cst=7c2cc0831a606496a12b0f2cf8c7e6d0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a73.azplay59.me/hls/streama271212/index.m3u8?cst=7c2cc0831a606496a12b0f2cf8c7e6d0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #17",
+            "stream_type": "HLS",
+            "url": "https://a50.azplay59.me/hls/streama272421/index.m3u8?cst=20d20069997af89b7fa41fd4f204f468|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a50.azplay59.me/hls/streama272421/index.m3u8?cst=20d20069997af89b7fa41fd4f204f468|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #18",
+            "stream_type": "HLS",
+            "url": "https://a73.azplay59.me/hls/streama272421/index.m3u8?cst=3abc62234474168ac0d90a71786d38da|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a73.azplay59.me/hls/streama272421/index.m3u8?cst=3abc62234474168ac0d90a71786d38da|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #19",
+            "stream_type": "HLS",
+            "url": "https://a90.azplay59.me/hls/streama210723/index.m3u8?cst=4d4d3e888841d161a0e89f693baeb46e|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a90.azplay59.me/hls/streama210723/index.m3u8?cst=4d4d3e888841d161a0e89f693baeb46e|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Charlotte – Toronto",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "charlotte-toronto",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 15, 2026, 07:32 AM",
+          "end_time_bst": "Dec 15, 2026, 10:32 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Charlotte",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Toronto",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a49.azplay59.me/hls/streama272424/index.m3u8?cst=e31fda519db52916ddf4e541d6d151ed|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a49.azplay59.me/hls/streama272424/index.m3u8?cst=e31fda519db52916ddf4e541d6d151ed|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a90.azplay59.me/hls/streama272424/index.m3u8?cst=6bc4a60c46f0c03f149026c58b7c8151|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a90.azplay59.me/hls/streama272424/index.m3u8?cst=6bc4a60c46f0c03f149026c58b7c8151|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #3",
+            "stream_type": "HLS",
+            "url": "https://a75.azplay59.me/hls/streama272559/index.m3u8?cst=1c128769cbbb5f8ee0be0485a27ee3a3|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a75.azplay59.me/hls/streama272559/index.m3u8?cst=1c128769cbbb5f8ee0be0485a27ee3a3|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #4",
+            "stream_type": "HLS",
+            "url": "https://a73.azplay59.me/hls/streama272559/index.m3u8?cst=add38dd43800fc28205cb7abbe902881|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a73.azplay59.me/hls/streama272559/index.m3u8?cst=add38dd43800fc28205cb7abbe902881|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #5",
+            "stream_type": "HLS",
+            "url": "https://a74.azplay59.me/hls/streama247887/index.m3u8?cst=6678b3e374399fa7b4bb37c908537bfe|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a74.azplay59.me/hls/streama247887/index.m3u8?cst=6678b3e374399fa7b4bb37c908537bfe|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Boston – Washington",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "boston-washington",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 15, 2026, 07:32 AM",
+          "end_time_bst": "Dec 15, 2026, 10:32 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Boston",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Washington",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a78.azplay59.me/hls/streama270509/index.m3u8?cst=543beb25ebafb73a84df57d92dd144ab|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a78.azplay59.me/hls/streama270509/index.m3u8?cst=543beb25ebafb73a84df57d92dd144ab|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a85.azplay59.me/hls/streama270509/index.m3u8?cst=df1291269287b0313b12515446937d26|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a85.azplay59.me/hls/streama270509/index.m3u8?cst=df1291269287b0313b12515446937d26|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #3",
+            "stream_type": "HLS",
+            "url": "https://a94.azplay59.me/hls/streama210129/index.m3u8?cst=70e26269280497a9278aa23634e2101f|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a94.azplay59.me/hls/streama210129/index.m3u8?cst=70e26269280497a9278aa23634e2101f|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Chicago – Miami",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "chicago-miami",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 15, 2026, 07:32 AM",
+          "end_time_bst": "Dec 15, 2026, 10:32 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Chicago",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Miami",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a27.azplay59.me/hls/streama271870/index.m3u8?cst=091044a0801e132f128e68d04a0e3cb0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a27.azplay59.me/hls/streama271870/index.m3u8?cst=091044a0801e132f128e68d04a0e3cb0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a59.azplay59.me/hls/streama271870/index.m3u8?cst=9abf09d5855996a03d4895b470e7b7f2|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a59.azplay59.me/hls/streama271870/index.m3u8?cst=9abf09d5855996a03d4895b470e7b7f2|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          },
+          {
+            "channel_name": "Stream #3",
+            "stream_type": "HLS",
+            "url": "https://a121.azplay59.me/hls/streama210132/index.m3u8?cst=3ab3d6172bddac226081c27bc8620673|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a121.azplay59.me/hls/streama210132/index.m3u8?cst=3ab3d6172bddac226081c27bc8620673|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Memphis – Golden State",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "memphis-golden-state",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 15, 2026, 07:32 AM",
+          "end_time_bst": "Dec 15, 2026, 10:32 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Memphis",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Golden State",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a51.azplay59.me/hls/streama217464/index.m3u8?cst=6da8d32c0eefb890d6989c57a98bb30f|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a51.azplay59.me/hls/streama217464/index.m3u8?cst=6da8d32c0eefb890d6989c57a98bb30f|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Bigua – Gimnasia CR",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "bigua-gimnasia-cr",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 15, 2026, 07:32 AM",
+          "end_time_bst": "Dec 15, 2026, 10:32 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Bigua",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Gimnasia CR",
             "logo": null
           }
         },
@@ -1142,6 +1630,42 @@
         },
         "logo": null,
         "channels": []
+      },
+      {
+        "title": "Dallas – Milwaukee",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "dallas-milwaukee",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 15, 2026, 10:23 PM",
+          "end_time_bst": "Dec 16, 2026, 01:23 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Dallas",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Milwaukee",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a121.azplay59.me/hls/streama195589/index.m3u8?cst=bc3abf55889179aa0564d1449f70e646|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "raw_link": "https://a121.azplay59.me/hls/streama195589/index.m3u8?cst=bc3abf55889179aa0564d1449f70e646|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://livetv.sx/"
+            }
+          }
+        ]
       },
       {
         "title": "Omonia Aradippou – Omonia",
@@ -1619,31 +2143,6 @@
         "channels": []
       },
       {
-        "title": "Antequera – Villarreal",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "antequera-villarreal",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 16, 2026, 02:00 AM",
-          "end_time_bst": "Dec 16, 2026, 05:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Antequera",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Villarreal",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Cartagena – Sevilla",
         "sport": "Football",
         "sub_category": "Football",
@@ -1694,50 +2193,29 @@
         "channels": []
       },
       {
-        "title": "Fluminense (W) – Brasilia Volei (W)",
+        "title": "Antequera – Villarreal",
         "sport": "Football",
         "sub_category": "Football",
         "status": "LIVE",
         "is_hot": true,
-        "slug": "fluminense-w-brasilia-volei-w",
+        "slug": "antequera-villarreal",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 16, 2026, 03:30 AM",
-          "end_time_bst": "Dec 16, 2026, 06:30 AM"
+          "start_time_bst": "Dec 16, 2026, 02:00 AM",
+          "end_time_bst": "Dec 16, 2026, 05:00 AM"
         },
         "teams": {
           "team_a": {
-            "name": "Fluminense (W)",
+            "name": "Antequera",
             "logo": null
           },
           "team_b": {
-            "name": "Brasilia Volei (W)",
+            "name": "Villarreal",
             "logo": null
           }
         },
         "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a49.azplay59.me/hls/streama271031/index.m3u8?cst=2f0ea694e8a5e5902989146bc828a55f|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a49.azplay59.me/hls/streama271031/index.m3u8?cst=2f0ea694e8a5e5902989146bc828a55f|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a59.azplay59.me/hls/streama271031/index.m3u8?cst=78c3b7fc4a136c1fec649c4ec15345d8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "raw_link": "https://a59.azplay59.me/hls/streama271031/index.m3u8?cst=78c3b7fc4a136c1fec649c4ec15345d8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://livetv.sx/"
-            }
-          }
-        ]
+        "channels": []
       },
       {
         "title": "Canterbury Kings – Wellington Firebirds",
@@ -9333,6 +9811,31 @@
           },
           "team_b": {
             "name": "Casa Pia",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Once Caldas – America de Cali",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "once-caldas-america-de-cali",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 07:00 AM",
+          "end_time_bst": "Dec 20, 2026, 10:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Once Caldas",
+            "logo": null
+          },
+          "team_b": {
+            "name": "America de Cali",
             "logo": null
           }
         },
