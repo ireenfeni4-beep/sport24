@@ -1,14 +1,14 @@
 {
-  "last_updated": "Dec 16, 2026, 05:14 AM",
-  "event_count": 427,
+  "last_updated": "Dec 16, 2026, 07:06 AM",
+  "event_count": 428,
   "events": {
     "events": [
       {
         "title": "America de Cali – Once Caldas",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "america-de-cali-once-caldas",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -32,8 +32,8 @@
         "title": "Bahamas (W) – British Virgin Islands (W)",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "bahamas-w-british-virgin-islands-w",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -1179,31 +1179,6 @@
         "channels": []
       },
       {
-        "title": "Roma – Real Madrid",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "roma-real-madrid",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 17, 2026, 02:00 AM",
-          "end_time_bst": "Dec 17, 2026, 05:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Roma",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Real Madrid",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Lyon – Haecken",
         "sport": "Football",
         "sub_category": "Football",
@@ -1272,6 +1247,31 @@
           },
           "team_b": {
             "name": "Barcelona",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Roma – Real Madrid",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "roma-real-madrid",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 17, 2026, 02:00 AM",
+          "end_time_bst": "Dec 17, 2026, 05:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Roma",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Real Madrid",
             "logo": null
           }
         },
@@ -10672,6 +10672,31 @@
           },
           "team_b": {
             "name": "Vitoria",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Municipal – Xelaju MC",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "municipal-xelaju-mc",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 21, 2026, 06:00 AM",
+          "end_time_bst": "Dec 21, 2026, 09:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Municipal",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Xelaju MC",
             "logo": null
           }
         },
