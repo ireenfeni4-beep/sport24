@@ -1,6 +1,6 @@
 {
-  "last_updated": "Dec 16, 2026, 12:52 PM",
-  "event_count": 428,
+  "last_updated": "Dec 16, 2026, 02:54 PM",
+  "event_count": 429,
   "events": {
     "events": [
       {
@@ -1079,12 +1079,12 @@
         "channels": []
       },
       {
-        "title": "Oud-Heverlee – Chelsea",
+        "title": "Manchester City – Austria Vienna",
         "sport": "Football",
         "sub_category": "Football",
         "status": "UPCOMING",
         "is_hot": false,
-        "slug": "oud-heverlee-chelsea",
+        "slug": "manchester-city-austria-vienna",
         "schedule": {
           "timezone": "BST (UTC+6)",
           "start_time_bst": "Dec 17, 2026, 02:00 AM",
@@ -1092,11 +1092,11 @@
         },
         "teams": {
           "team_a": {
-            "name": "Oud-Heverlee",
+            "name": "Manchester City",
             "logo": null
           },
           "team_b": {
-            "name": "Chelsea",
+            "name": "Austria Vienna",
             "logo": null
           }
         },
@@ -1254,12 +1254,12 @@
         "channels": []
       },
       {
-        "title": "Manchester City – Austria Vienna",
+        "title": "Oud-Heverlee – Chelsea",
         "sport": "Football",
         "sub_category": "Football",
         "status": "UPCOMING",
         "is_hot": false,
-        "slug": "manchester-city-austria-vienna",
+        "slug": "oud-heverlee-chelsea",
         "schedule": {
           "timezone": "BST (UTC+6)",
           "start_time_bst": "Dec 17, 2026, 02:00 AM",
@@ -1267,11 +1267,11 @@
         },
         "teams": {
           "team_a": {
-            "name": "Manchester City",
+            "name": "Oud-Heverlee",
             "logo": null
           },
           "team_b": {
-            "name": "Austria Vienna",
+            "name": "Chelsea",
             "logo": null
           }
         },
@@ -10697,6 +10697,31 @@
           },
           "team_b": {
             "name": "Xelaju MC",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Macarthur – Central Coast Mariners",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "macarthur-central-coast-mariners",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 21, 2026, 02:00 PM",
+          "end_time_bst": "Dec 21, 2026, 05:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Macarthur",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Central Coast Mariners",
             "logo": null
           }
         },
