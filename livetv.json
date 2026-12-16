@@ -1,78 +1,8 @@
 {
-  "last_updated": "Dec 16, 2026, 04:48 PM",
-  "event_count": 430,
+  "last_updated": "Dec 16, 2026, 06:49 PM",
+  "event_count": 436,
   "events": {
     "events": [
-      {
-        "title": "Kashima Antlers – Machida Zelvia",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "kashima-antlers-machida-zelvia",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 16, 2026, 04:00 PM",
-          "end_time_bst": "Dec 16, 2026, 07:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Kashima Antlers",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Machida Zelvia",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=6P4shIg0wsM",
-            "raw_link": "https://www.youtube.com/watch?v=6P4shIg0wsM|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Sahdag – Simal",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "sahdag-simal",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 16, 2026, 04:00 PM",
-          "end_time_bst": "Dec 16, 2026, 07:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Sahdag",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Simal",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=v_hVgTYtwSs",
-            "raw_link": "https://www.youtube.com/watch?v=v_hVgTYtwSs|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
       {
         "title": "Ho Chi Minh – Kuching City",
         "sport": "Football",
@@ -96,17 +26,7 @@
           }
         },
         "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=H-E9DiWP_2Y",
-            "raw_link": "https://www.youtube.com/watch?v=H-E9DiWP_2Y|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
+        "channels": []
       },
       {
         "title": "Manila Digger – Buriram",
@@ -131,24 +51,14 @@
           }
         },
         "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=ntuHBgPASUA",
-            "raw_link": "https://www.youtube.com/watch?v=ntuHBgPASUA|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
+        "channels": []
       },
       {
         "title": "Chennaiyin – Inter Kashi",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "chennaiyin-inter-kashi",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -166,14 +76,42 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=KE1X7o5UkGY",
+            "raw_link": "https://www.youtube.com/watch?v=KE1X7o5UkGY|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          },
+          {
+            "channel_name": "YouTube Live #2",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=KVUAljrrIPs",
+            "raw_link": "https://www.youtube.com/watch?v=KVUAljrrIPs|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          },
+          {
+            "channel_name": "YouTube Live #3",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=tdNc-qRq7EA",
+            "raw_link": "https://www.youtube.com/watch?v=tdNc-qRq7EA|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Pusamania Borneo – Ratchaburi MItrphol",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "pusamania-borneo-ratchaburi-mitrphol",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -1119,6 +1057,31 @@
         "channels": []
       },
       {
+        "title": "Oud-Heverlee – Chelsea",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "oud-heverlee-chelsea",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 17, 2026, 02:00 AM",
+          "end_time_bst": "Dec 17, 2026, 05:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Oud-Heverlee",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Chelsea",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Manchester City – Austria Vienna",
         "sport": "Football",
         "sub_category": "Football",
@@ -1244,31 +1207,6 @@
         "channels": []
       },
       {
-        "title": "PSG – Juventus",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "psg-juventus",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 17, 2026, 02:00 AM",
-          "end_time_bst": "Dec 17, 2026, 05:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "PSG",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Juventus",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Bayern Munich – Barcelona",
         "sport": "Football",
         "sub_category": "Football",
@@ -1294,12 +1232,12 @@
         "channels": []
       },
       {
-        "title": "Oud-Heverlee – Chelsea",
+        "title": "PSG – Juventus",
         "sport": "Football",
         "sub_category": "Football",
         "status": "UPCOMING",
         "is_hot": false,
-        "slug": "oud-heverlee-chelsea",
+        "slug": "psg-juventus",
         "schedule": {
           "timezone": "BST (UTC+6)",
           "start_time_bst": "Dec 17, 2026, 02:00 AM",
@@ -1307,11 +1245,11 @@
         },
         "teams": {
           "team_a": {
-            "name": "Oud-Heverlee",
+            "name": "PSG",
             "logo": null
           },
           "team_b": {
-            "name": "Chelsea",
+            "name": "Juventus",
             "logo": null
           }
         },
@@ -1694,6 +1632,31 @@
         "channels": []
       },
       {
+        "title": "Japan U18 – South Korea U18",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "japan-u18-south-korea-u18",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 17, 2026, 03:30 PM",
+          "end_time_bst": "Dec 17, 2026, 06:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Japan U18",
+            "logo": null
+          },
+          "team_b": {
+            "name": "South Korea U18",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Mumbai City – Mohun Bagan",
         "sport": "Football",
         "sub_category": "Football",
@@ -1762,6 +1725,31 @@
           },
           "team_b": {
             "name": "Mes Shahr Babak",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Uruguay U20 – Chile U20",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "uruguay-u20-chile-u20",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 17, 2026, 07:00 PM",
+          "end_time_bst": "Dec 17, 2026, 10:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Uruguay U20",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Chile U20",
             "logo": null
           }
         },
@@ -1937,6 +1925,31 @@
           },
           "team_b": {
             "name": "Abha",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Al-Shamal – Shabab Al Ahli",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "al-shamal-shabab-al-ahli",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 17, 2026, 10:00 PM",
+          "end_time_bst": "Dec 18, 2026, 01:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Al-Shamal",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Shabab Al Ahli",
             "logo": null
           }
         },
@@ -3994,6 +4007,56 @@
         "channels": []
       },
       {
+        "title": "Monterrey – America",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "monterrey-america",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 19, 2026, 08:00 AM",
+          "end_time_bst": "Dec 19, 2026, 11:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Monterrey",
+            "logo": null
+          },
+          "team_b": {
+            "name": "America",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Valkyrie (W) – Taipei Bravo (W)",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "valkyrie-w-taipei-bravo-w",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 19, 2026, 08:00 AM",
+          "end_time_bst": "Dec 19, 2026, 11:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Valkyrie (W)",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Taipei Bravo (W)",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Wellington Phoenix – Auckland",
         "sport": "Football",
         "sub_category": "Football",
@@ -4094,6 +4157,56 @@
         "channels": []
       },
       {
+        "title": "AC Taipei (W) – Hualien (W)",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "ac-taipei-w-hualien-w",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 19, 2026, 01:00 PM",
+          "end_time_bst": "Dec 19, 2026, 04:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "AC Taipei (W)",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Hualien (W)",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Taichung Blue (W) – Kaohsiung (W)",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "taichung-blue-w-kaohsiung-w",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 19, 2026, 01:30 PM",
+          "end_time_bst": "Dec 19, 2026, 04:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Taichung Blue (W)",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Kaohsiung (W)",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Perth Glory – Western Sydney",
         "sport": "Football",
         "sub_category": "Football",
@@ -4112,6 +4225,31 @@
           },
           "team_b": {
             "name": "Western Sydney",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Taichung Sakura (W) – Hang Yuan (W)",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "taichung-sakura-w-hang-yuan-w",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 19, 2026, 03:00 PM",
+          "end_time_bst": "Dec 19, 2026, 06:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Taichung Sakura (W)",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Hang Yuan (W)",
             "logo": null
           }
         },
