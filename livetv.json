@@ -1,454 +1,14 @@
 {
-  "last_updated": "Dec 16, 2026, 10:37 PM",
-  "event_count": 443,
+  "last_updated": "Dec 17, 2026, 12:40 AM",
+  "event_count": 441,
   "events": {
     "events": [
-      {
-        "title": "Vianense – Mafra",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "vianense-mafra",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 16, 2026, 08:00 PM",
-          "end_time_bst": "Dec 16, 2026, 11:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Vianense",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Mafra",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama268991/index.m3u8?cst=d43a5f9e1fe110cb998d10948242156e",
-            "raw_link": "https://a123.azplay59.me/hls/streama268991/index.m3u8?cst=d43a5f9e1fe110cb998d10948242156e|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp62.xyz/",
-              "Origin": "https://emb.tvp62.xyz"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Al-Fateh – Al-Kholood",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "al-fateh-al-kholood",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 16, 2026, 08:30 PM",
-          "end_time_bst": "Dec 16, 2026, 11:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Al-Fateh",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Al-Kholood",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Sabail – Baku Sporting",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "sabail-baku-sporting",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 16, 2026, 08:30 PM",
-          "end_time_bst": "Dec 16, 2026, 11:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Sabail",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Baku Sporting",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Al-Shabab Riyadh – Neom",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "al-shabab-riyadh-neom",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 16, 2026, 08:45 PM",
-          "end_time_bst": "Dec 16, 2026, 11:45 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Al-Shabab Riyadh",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Neom",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Al Mokawloon – Modern Sport",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "al-mokawloon-modern-sport",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 16, 2026, 09:00 PM",
-          "end_time_bst": "Dec 17, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Al Mokawloon",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Modern Sport",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Al-Hussein – Doqarah",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "al-hussein-doqarah",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 16, 2026, 09:00 PM",
-          "end_time_bst": "Dec 17, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Al-Hussein",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Doqarah",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=Ob4b8bzywSU",
-            "raw_link": "https://www.youtube.com/watch?v=Ob4b8bzywSU|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Gancabasar – Mingechevir",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "gancabasar-mingechevir",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 16, 2026, 09:00 PM",
-          "end_time_bst": "Dec 17, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Gancabasar",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Mingechevir",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=OERcOmuMToE",
-            "raw_link": "https://www.youtube.com/watch?v=OERcOmuMToE|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Polokwane City – Golden Arrows",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "polokwane-city-golden-arrows",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 16, 2026, 10:00 PM",
-          "end_time_bst": "Dec 17, 2026, 01:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Polokwane City",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Golden Arrows",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Al-Fayha – Al Nassr",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "al-fayha-al-nassr",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 16, 2026, 10:00 PM",
-          "end_time_bst": "Dec 17, 2026, 01:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Al-Fayha",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Al Nassr",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama269563/index.m3u8?cst=5243aa93df1eed97a33f6466942605e7",
-            "raw_link": "https://a123.azplay59.me/hls/streama269563/index.m3u8?cst=5243aa93df1eed97a33f6466942605e7|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp62.xyz/",
-              "Origin": "https://emb.tvp62.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama268673/index.m3u8?cst=bfcd0019f242e59d0d380e9386a2ffb3",
-            "raw_link": "https://a123.azplay59.me/hls/streama268673/index.m3u8?cst=bfcd0019f242e59d0d380e9386a2ffb3|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp62.xyz/",
-              "Origin": "https://emb.tvp62.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #3",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama268995/index.m3u8?cst=0dae2fa6dbb49a1e3d2c3df20f852dd1",
-            "raw_link": "https://a123.azplay59.me/hls/streama268995/index.m3u8?cst=0dae2fa6dbb49a1e3d2c3df20f852dd1|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp62.xyz/",
-              "Origin": "https://emb.tvp62.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #4",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama269523/index.m3u8?cst=afe0145faf0ce9cba30646618c48a64b",
-            "raw_link": "https://a123.azplay59.me/hls/streama269523/index.m3u8?cst=afe0145faf0ce9cba30646618c48a64b|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp62.xyz/",
-              "Origin": "https://emb.tvp62.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #5",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama270618/index.m3u8?cst=f9539be5182514f4d90340368b22ea36",
-            "raw_link": "https://a123.azplay59.me/hls/streama270618/index.m3u8?cst=f9539be5182514f4d90340368b22ea36|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp62.xyz/",
-              "Origin": "https://emb.tvp62.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #6",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama270620/index.m3u8?cst=27dc6e717cf003c9a5a83dc3325e8c11",
-            "raw_link": "https://a123.azplay59.me/hls/streama270620/index.m3u8?cst=27dc6e717cf003c9a5a83dc3325e8c11|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp62.xyz/",
-              "Origin": "https://emb.tvp62.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #7",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama270938/index.m3u8?cst=5b678da022e69708b51bba74143dd7d8",
-            "raw_link": "https://a123.azplay59.me/hls/streama270938/index.m3u8?cst=5b678da022e69708b51bba74143dd7d8|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp62.xyz/",
-              "Origin": "https://emb.tvp62.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #8",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama271029/index.m3u8?cst=fdbe73c40b0f279e84f37ea7326dd01b",
-            "raw_link": "https://a123.azplay59.me/hls/streama271029/index.m3u8?cst=fdbe73c40b0f279e84f37ea7326dd01b|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp62.xyz/",
-              "Origin": "https://emb.tvp62.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #9",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama271192/index.m3u8?cst=dd6214eb6cc7feb1bcdf6bbf8ac18c1b",
-            "raw_link": "https://a123.azplay59.me/hls/streama271192/index.m3u8?cst=dd6214eb6cc7feb1bcdf6bbf8ac18c1b|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp62.xyz/",
-              "Origin": "https://emb.tvp62.xyz"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Loznica – Metalac",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "loznica-metalac",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 16, 2026, 10:00 PM",
-          "end_time_bst": "Dec 17, 2026, 01:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Loznica",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Metalac",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=SXOXdIFH1b4",
-            "raw_link": "https://www.youtube.com/watch?v=SXOXdIFH1b4|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
-        "title": "PSG – Mamelodi",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "psg-mamelodi",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 16, 2026, 10:00 PM",
-          "end_time_bst": "Dec 17, 2026, 01:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "PSG",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Mamelodi",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama241816/index.m3u8?cst=6d5c27e99899c286a734e82153274458",
-            "raw_link": "https://a123.azplay59.me/hls/streama241816/index.m3u8?cst=6d5c27e99899c286a734e82153274458|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp62.xyz/",
-              "Origin": "https://emb.tvp62.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama272421/index.m3u8?cst=f565450fb6e149a28b3df9fe27d6a89f",
-            "raw_link": "https://a123.azplay59.me/hls/streama272421/index.m3u8?cst=f565450fb6e149a28b3df9fe27d6a89f|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp62.xyz/",
-              "Origin": "https://emb.tvp62.xyz"
-            }
-          }
-        ]
-      },
       {
         "title": "ENPPI – El Geish",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "enppi-el-geish",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -472,8 +32,8 @@
         "title": "Atromitos – AEK",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "atromitos-aek",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -491,14 +51,35 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=wmv4nVDZ-Yo",
+            "raw_link": "https://www.youtube.com/watch?v=wmv4nVDZ-Yo|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama271377/index.m3u8?cst=10f598819c5796f520175e3aed1df010",
+            "raw_link": "https://a123.azplay59.me/hls/streama271377/index.m3u8?cst=10f598819c5796f520175e3aed1df010|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp62.xyz/",
+              "Origin": "https://emb.tvp62.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Krasava Ypsonas – ASIL Lysi",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "krasava-ypsonas-asil-lysi",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -516,14 +97,26 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama272440/index.m3u8?cst=8d06741ff7c1f047db307e9086434303",
+            "raw_link": "https://a123.azplay59.me/hls/streama272440/index.m3u8?cst=8d06741ff7c1f047db307e9086434303|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp62.xyz/",
+              "Origin": "https://emb.tvp62.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "GVVV – Feyenoord",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "gvvv-feyenoord",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -547,8 +140,8 @@
         "title": "Al Sharkeyah-ENPPI – El Geish",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "al-sharkeyah-enppi-el-geish",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -572,8 +165,8 @@
         "title": "Al Masry – Ghazl El Mehalla",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "al-masry-ghazl-el-mehalla",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -597,8 +190,8 @@
         "title": "Reus Deportiu – Real Sociedad",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "reus-deportiu-real-sociedad",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -616,14 +209,48 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama270966/index.m3u8?cst=6eb5552505ae4a0ba5941550ba47f435",
+            "raw_link": "https://a123.azplay59.me/hls/streama270966/index.m3u8?cst=6eb5552505ae4a0ba5941550ba47f435|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp62.xyz/",
+              "Origin": "https://emb.tvp62.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama271170/index.m3u8?cst=6a3b7aafa4e6853d0cb63c22b712be32",
+            "raw_link": "https://a123.azplay59.me/hls/streama271170/index.m3u8?cst=6a3b7aafa4e6853d0cb63c22b712be32|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp62.xyz/",
+              "Origin": "https://emb.tvp62.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #3",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama272096/index.m3u8?cst=65126f33ab7af6e2e374648eb50207c1",
+            "raw_link": "https://a123.azplay59.me/hls/streama272096/index.m3u8?cst=65126f33ab7af6e2e374648eb50207c1|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp62.xyz/",
+              "Origin": "https://emb.tvp62.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Castellon – Albacete",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "castellon-albacete",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -647,8 +274,8 @@
         "title": "Girona – Alaves",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "girona-alaves",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -666,14 +293,37 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama270459/index.m3u8?cst=c619cd8dc056da27148de9a6ff2c2b11",
+            "raw_link": "https://a123.azplay59.me/hls/streama270459/index.m3u8?cst=c619cd8dc056da27148de9a6ff2c2b11|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp62.xyz/",
+              "Origin": "https://emb.tvp62.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama272064/index.m3u8?cst=94e339f15c4128da0d0b8fcf3c65c197",
+            "raw_link": "https://a123.azplay59.me/hls/streama272064/index.m3u8?cst=94e339f15c4128da0d0b8fcf3c65c197|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp62.xyz/",
+              "Origin": "https://emb.tvp62.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Maritimo – Lusitania",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "maritimo-lusitania",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -691,7 +341,41 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama268669/index.m3u8?cst=35cfe7b0b28ea31938334eede863eb2b",
+            "raw_link": "https://a123.azplay59.me/hls/streama268669/index.m3u8?cst=35cfe7b0b28ea31938334eede863eb2b|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp62.xyz/",
+              "Origin": "https://emb.tvp62.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama268991/index.m3u8?cst=f3c332a9c5a19c99416487b67f5376a2",
+            "raw_link": "https://a123.azplay59.me/hls/streama268991/index.m3u8?cst=f3c332a9c5a19c99416487b67f5376a2|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp62.xyz/",
+              "Origin": "https://emb.tvp62.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #3",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama270650/index.m3u8?cst=bb72781874245900ade09219f6aeb428",
+            "raw_link": "https://a123.azplay59.me/hls/streama270650/index.m3u8?cst=bb72781874245900ade09219f6aeb428|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp62.xyz/",
+              "Origin": "https://emb.tvp62.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Leicester City – Charlton Athletic",
@@ -1219,31 +903,6 @@
         "channels": []
       },
       {
-        "title": "Roma – Real Madrid",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "roma-real-madrid",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 17, 2026, 02:00 AM",
-          "end_time_bst": "Dec 17, 2026, 05:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Roma",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Real Madrid",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Lyon – Haecken",
         "sport": "Football",
         "sub_category": "Football",
@@ -1262,6 +921,31 @@
           },
           "team_b": {
             "name": "Haecken",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "PSG – Juventus",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "psg-juventus",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 17, 2026, 02:00 AM",
+          "end_time_bst": "Dec 17, 2026, 05:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "PSG",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Juventus",
             "logo": null
           }
         },
@@ -1294,12 +978,12 @@
         "channels": []
       },
       {
-        "title": "PSG – Juventus",
+        "title": "Roma – Real Madrid",
         "sport": "Football",
         "sub_category": "Football",
         "status": "UPCOMING",
         "is_hot": false,
-        "slug": "psg-juventus",
+        "slug": "roma-real-madrid",
         "schedule": {
           "timezone": "BST (UTC+6)",
           "start_time_bst": "Dec 17, 2026, 02:00 AM",
@@ -1307,11 +991,11 @@
         },
         "teams": {
           "team_a": {
-            "name": "PSG",
+            "name": "Roma",
             "logo": null
           },
           "team_b": {
-            "name": "Juventus",
+            "name": "Real Madrid",
             "logo": null
           }
         },
@@ -11237,6 +10921,231 @@
           },
           "team_b": {
             "name": "Al-Hilal Riyadh",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Al-Ittihad Jeddah – Al-Shabab Riyadh",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "al-ittihad-jeddah-al-shabab-riyadh",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 21, 2026, 11:00 PM",
+          "end_time_bst": "Dec 22, 2026, 02:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Al-Ittihad Jeddah",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Al-Shabab Riyadh",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Manisa – Sariyer",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "manisa-sariyer",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 21, 2026, 11:00 PM",
+          "end_time_bst": "Dec 22, 2026, 02:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Manisa",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Sariyer",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Wolfsburg – Union Berlin",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "wolfsburg-union-berlin",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 21, 2026, 11:00 PM",
+          "end_time_bst": "Dec 22, 2026, 02:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Wolfsburg",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Union Berlin",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Krasava Ypsonas – Omonia Aradippou",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "krasava-ypsonas-omonia-aradippou",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 21, 2026, 11:00 PM",
+          "end_time_bst": "Dec 22, 2026, 02:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Krasava Ypsonas",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Omonia Aradippou",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Olympiakos Nicosia – Pafos",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "olympiakos-nicosia-pafos",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 21, 2026, 11:00 PM",
+          "end_time_bst": "Dec 22, 2026, 02:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Olympiakos Nicosia",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Pafos",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Trabzonspor – Kocaelispor",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "trabzonspor-kocaelispor",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 21, 2026, 11:00 PM",
+          "end_time_bst": "Dec 22, 2026, 02:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Trabzonspor",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Kocaelispor",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "HamKam – Kongsvinger",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "hamkam-kongsvinger",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 21, 2026, 11:00 PM",
+          "end_time_bst": "Dec 22, 2026, 02:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "HamKam",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Kongsvinger",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "U Craiova – Otelul Galati",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "u-craiova-otelul-galati",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 22, 2026, 12:00 AM",
+          "end_time_bst": "Dec 22, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "U Craiova",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Otelul Galati",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Maccabi Haifa – Maccabi Tel Aviv",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "maccabi-haifa-maccabi-tel-aviv",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 22, 2026, 12:30 AM",
+          "end_time_bst": "Dec 22, 2026, 03:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Maccabi Haifa",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Maccabi Tel Aviv",
             "logo": null
           }
         },
