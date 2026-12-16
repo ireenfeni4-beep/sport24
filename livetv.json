@@ -1,142 +1,14 @@
 {
-  "last_updated": "Dec 16, 2026, 06:49 PM",
-  "event_count": 436,
+  "last_updated": "Dec 16, 2026, 08:48 PM",
+  "event_count": 443,
   "events": {
     "events": [
-      {
-        "title": "Ho Chi Minh – Kuching City",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "ho-chi-minh-kuching-city",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 16, 2026, 05:00 PM",
-          "end_time_bst": "Dec 16, 2026, 08:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Ho Chi Minh",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Kuching City",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Manila Digger – Buriram",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "manila-digger-buriram",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 16, 2026, 05:00 PM",
-          "end_time_bst": "Dec 16, 2026, 08:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Manila Digger",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Buriram",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Chennaiyin – Inter Kashi",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "chennaiyin-inter-kashi",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 16, 2026, 05:30 PM",
-          "end_time_bst": "Dec 16, 2026, 08:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Chennaiyin",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Inter Kashi",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=KE1X7o5UkGY",
-            "raw_link": "https://www.youtube.com/watch?v=KE1X7o5UkGY|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          },
-          {
-            "channel_name": "YouTube Live #2",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=KVUAljrrIPs",
-            "raw_link": "https://www.youtube.com/watch?v=KVUAljrrIPs|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          },
-          {
-            "channel_name": "YouTube Live #3",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=tdNc-qRq7EA",
-            "raw_link": "https://www.youtube.com/watch?v=tdNc-qRq7EA|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Pusamania Borneo – Ratchaburi MItrphol",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "pusamania-borneo-ratchaburi-mitrphol",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 16, 2026, 06:00 PM",
-          "end_time_bst": "Dec 16, 2026, 09:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Pusamania Borneo",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Ratchaburi MItrphol",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
       {
         "title": "Richards Bay – Orlando Pirates",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "richards-bay-orlando-pirates",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -160,8 +32,8 @@
         "title": "Odisha – Delhi",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "odisha-delhi",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -179,14 +51,42 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=pjHOUyhe4QE",
+            "raw_link": "https://www.youtube.com/watch?v=pjHOUyhe4QE|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          },
+          {
+            "channel_name": "YouTube Live #2",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=UwwIxk0DsfU",
+            "raw_link": "https://www.youtube.com/watch?v=UwwIxk0DsfU|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          },
+          {
+            "channel_name": "YouTube Live #3",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=9WLvmO7NagQ",
+            "raw_link": "https://www.youtube.com/watch?v=9WLvmO7NagQ|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Vianense – Mafra",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "vianense-mafra",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -210,8 +110,8 @@
         "title": "Al-Fateh – Al-Kholood",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "al-fateh-al-kholood",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -235,8 +135,8 @@
         "title": "Sabail – Baku Sporting",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "sabail-baku-sporting",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -254,14 +154,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=cTXeRwnySVw",
+            "raw_link": "https://www.youtube.com/watch?v=cTXeRwnySVw|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Al-Shabab Riyadh – Neom",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "al-shabab-riyadh-neom",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -285,8 +195,8 @@
         "title": "Al Mokawloon – Modern Sport",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "al-mokawloon-modern-sport",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -310,8 +220,8 @@
         "title": "Al-Hussein – Doqarah",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "al-hussein-doqarah",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -330,6 +240,41 @@
         },
         "logo": null,
         "channels": []
+      },
+      {
+        "title": "Gancabasar – Mingechevir",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "gancabasar-mingechevir",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 16, 2026, 09:00 PM",
+          "end_time_bst": "Dec 17, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Gancabasar",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Mingechevir",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=OERcOmuMToE",
+            "raw_link": "https://www.youtube.com/watch?v=OERcOmuMToE|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Polokwane City – Golden Arrows",
@@ -1107,31 +1052,6 @@
         "channels": []
       },
       {
-        "title": "Servette – Paris",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "servette-paris",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 17, 2026, 02:00 AM",
-          "end_time_bst": "Dec 17, 2026, 05:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Servette",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Paris",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Inter – Arsenal",
         "sport": "Football",
         "sub_category": "Football",
@@ -1207,6 +1127,31 @@
         "channels": []
       },
       {
+        "title": "PSG – Juventus",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "psg-juventus",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 17, 2026, 02:00 AM",
+          "end_time_bst": "Dec 17, 2026, 05:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "PSG",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Juventus",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Bayern Munich – Barcelona",
         "sport": "Football",
         "sub_category": "Football",
@@ -1232,12 +1177,12 @@
         "channels": []
       },
       {
-        "title": "PSG – Juventus",
+        "title": "Servette – Paris",
         "sport": "Football",
         "sub_category": "Football",
         "status": "UPCOMING",
         "is_hot": false,
-        "slug": "psg-juventus",
+        "slug": "servette-paris",
         "schedule": {
           "timezone": "BST (UTC+6)",
           "start_time_bst": "Dec 17, 2026, 02:00 AM",
@@ -1245,11 +1190,11 @@
         },
         "teams": {
           "team_a": {
-            "name": "PSG",
+            "name": "Servette",
             "logo": null
           },
           "team_b": {
-            "name": "Juventus",
+            "name": "Paris",
             "logo": null
           }
         },
@@ -1725,6 +1670,106 @@
           },
           "team_b": {
             "name": "Mes Shahr Babak",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Shan United – Port",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "shan-united-port",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 17, 2026, 05:30 PM",
+          "end_time_bst": "Dec 17, 2026, 08:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Shan United",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Port",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Netherlands U16 – England U16",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "netherlands-u16-england-u16",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 17, 2026, 05:30 PM",
+          "end_time_bst": "Dec 17, 2026, 08:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Netherlands U16",
+            "logo": null
+          },
+          "team_b": {
+            "name": "England U16",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Persib Bandung – Johor",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "persib-bandung-johor",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 17, 2026, 06:00 PM",
+          "end_time_bst": "Dec 17, 2026, 09:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Persib Bandung",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Johor",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Svay Rieng – Lion City Sailors",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "svay-rieng-lion-city-sailors",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 17, 2026, 06:00 PM",
+          "end_time_bst": "Dec 17, 2026, 09:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Svay Rieng",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Lion City Sailors",
             "logo": null
           }
         },
@@ -4800,6 +4845,31 @@
           },
           "team_b": {
             "name": "Chelsea",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Cambrian – Haverfordwest",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "cambrian-haverfordwest",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 19, 2026, 06:45 PM",
+          "end_time_bst": "Dec 19, 2026, 09:45 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Cambrian",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Haverfordwest",
             "logo": null
           }
         },
@@ -10925,6 +10995,131 @@
           },
           "team_b": {
             "name": "Sabah",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Garhwal United (W) – Nita FA (W)",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "garhwal-united-w-nita-fa-w",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 21, 2026, 07:30 PM",
+          "end_time_bst": "Dec 21, 2026, 10:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Garhwal United (W)",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Nita FA (W)",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Mardin 1969 – Pendikspor",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "mardin-1969-pendikspor",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 21, 2026, 08:00 PM",
+          "end_time_bst": "Dec 21, 2026, 11:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Mardin 1969",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Pendikspor",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Shafa – Qarabag",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "shafa-qarabag",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 21, 2026, 08:00 PM",
+          "end_time_bst": "Dec 21, 2026, 11:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Shafa",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Qarabag",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Mumbai City – Inter Kashi",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "mumbai-city-inter-kashi",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 21, 2026, 08:00 PM",
+          "end_time_bst": "Dec 21, 2026, 11:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Mumbai City",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Inter Kashi",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Al-Riyadh – Al-Hilal Riyadh",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "al-riyadh-al-hilal-riyadh",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 21, 2026, 08:45 PM",
+          "end_time_bst": "Dec 21, 2026, 11:45 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Al-Riyadh",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Al-Hilal Riyadh",
             "logo": null
           }
         },
