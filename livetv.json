@@ -1,58 +1,8 @@
 {
-  "last_updated": "Dec 16, 2026, 08:41 AM",
-  "event_count": 429,
+  "last_updated": "Dec 16, 2026, 10:42 AM",
+  "event_count": 427,
   "events": {
     "events": [
-      {
-        "title": "America de Cali – Once Caldas",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "america-de-cali-once-caldas",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 16, 2026, 06:30 AM",
-          "end_time_bst": "Dec 16, 2026, 09:30 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "America de Cali",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Once Caldas",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Bahamas (W) – British Virgin Islands (W)",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "bahamas-w-british-virgin-islands-w",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 16, 2026, 07:00 AM",
-          "end_time_bst": "Dec 16, 2026, 10:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Bahamas (W)",
-            "logo": null
-          },
-          "team_b": {
-            "name": "British Virgin Islands (W)",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
       {
         "title": "Kashima Antlers – Machida Zelvia",
         "sport": "Football",
@@ -1129,31 +1079,6 @@
         "channels": []
       },
       {
-        "title": "Manchester City – Austria Vienna",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "manchester-city-austria-vienna",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 17, 2026, 02:00 AM",
-          "end_time_bst": "Dec 17, 2026, 05:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Manchester City",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Austria Vienna",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Servette – Paris",
         "sport": "Football",
         "sub_category": "Football",
@@ -1297,6 +1222,31 @@
           },
           "team_b": {
             "name": "Barcelona",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Manchester City – Austria Vienna",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "manchester-city-austria-vienna",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 17, 2026, 02:00 AM",
+          "end_time_bst": "Dec 17, 2026, 05:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Manchester City",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Austria Vienna",
             "logo": null
           }
         },
