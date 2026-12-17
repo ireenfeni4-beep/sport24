@@ -1,5 +1,18 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="Football", MOIK – Khankendi | YouTube Live #1
-https://www.youtube.com/watch?v=QNamL3MLBaU
-#EXTINF:-1 tvg-logo="" group-title="Football", Zaqatala – Karvan | YouTube Live #1
-https://www.youtube.com/watch?v=Ltu36Je0-2c
+#EXTINF:-1 tvg-logo="" group-title="Football", Sabah – Sumqayit | YouTube Live #1
+https://www.youtube.com/watch?v=QBJY_eXSu_A
+#EXTINF:-1 tvg-logo="" group-title="Football", Sabah – Sumqayit | Stream #2
+#EXTVLCOPT:http-referrer=https://emb.tvp62.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp62.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama272439/index.m3u8?cst=a5e9b42fe990665b1ac268378efc2dc5|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Mumbai City – Mohun Bagan | YouTube Live #1
+https://www.youtube.com/watch?v=A-s9HrFOYUg
+#EXTINF:-1 tvg-logo="" group-title="Football", Mumbai City – Mohun Bagan | YouTube Live #2
+https://www.youtube.com/watch?v=GxQUHJClo8Q
+#EXTINF:-1 tvg-logo="" group-title="Football", Mumbai City – Mohun Bagan | YouTube Live #3
+https://www.youtube.com/watch?v=6k4nJwr_Z-g
+#EXTINF:-1 tvg-logo="" group-title="Football", Tractor – Nassaji | YouTube Live #1
+https://www.youtube.com/watch?v=yZALMRSEDjk
+#EXTINF:-1 tvg-logo="" group-title="Football", Netherlands U16 – England U16 | YouTube Live #1
+https://www.youtube.com/watch?v=r5dYQrZlPr4
