@@ -1,14 +1,14 @@
 {
-  "last_updated": "Dec 17, 2026, 12:52 PM",
-  "event_count": 408,
+  "last_updated": "Dec 17, 2026, 02:49 PM",
+  "event_count": 409,
   "events": {
     "events": [
       {
         "title": "Chanthabouly – Army",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "chanthabouly-army",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -26,14 +26,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=7hdr4khavak",
+            "raw_link": "https://www.youtube.com/watch?v=7hdr4khavak|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Ezra – Champasak Avenir",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "ezra-champasak-avenir",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -51,14 +61,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=sH4Q4B5EUk8",
+            "raw_link": "https://www.youtube.com/watch?v=sH4Q4B5EUk8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Luang Prabang United – Savannakhet",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "luang-prabang-united-savannakhet",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -76,14 +96,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=Ng4kEgupooo",
+            "raw_link": "https://www.youtube.com/watch?v=Ng4kEgupooo|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Namtha United – BIS",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "namtha-united-bis",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -101,14 +131,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=eXOQnZSsZzI",
+            "raw_link": "https://www.youtube.com/watch?v=eXOQnZSsZzI|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Salavan United – Oudomxay Entremets",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "salavan-united-oudomxay-entremets",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -126,7 +166,17 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=dgLB1ip1dtM",
+            "raw_link": "https://www.youtube.com/watch?v=dgLB1ip1dtM|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Japan U18 – South Korea U18",
@@ -1754,6 +1804,31 @@
         "channels": []
       },
       {
+        "title": "Al-Salt – Al-Faisaly Amman",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "al-salt-al-faisaly-amman",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 18, 2026, 10:00 PM",
+          "end_time_bst": "Dec 19, 2026, 01:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Al-Salt",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Al-Faisaly Amman",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Amed – Goztepe",
         "sport": "Football",
         "sub_category": "Football",
@@ -2954,31 +3029,6 @@
         "channels": []
       },
       {
-        "title": "Perth Glory – Western Sydney",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "perth-glory-western-sydney",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 19, 2026, 03:00 PM",
-          "end_time_bst": "Dec 19, 2026, 06:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Perth Glory",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Western Sydney",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Taichung Sakura (W) – Hang Yuan (W)",
         "sport": "Football",
         "sub_category": "Football",
@@ -3072,6 +3122,31 @@
           },
           "team_b": {
             "name": "Antalyaspor",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Perth Glory – Western Sydney",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "perth-glory-western-sydney",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 19, 2026, 05:00 PM",
+          "end_time_bst": "Dec 19, 2026, 08:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Perth Glory",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Western Sydney",
             "logo": null
           }
         },
@@ -6737,8 +6812,8 @@
         "slug": "once-caldas-america-de-cali",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 20, 2026, 07:00 AM",
-          "end_time_bst": "Dec 20, 2026, 10:00 AM"
+          "start_time_bst": "Dec 20, 2026, 05:00 AM",
+          "end_time_bst": "Dec 20, 2026, 08:00 AM"
         },
         "teams": {
           "team_a": {
@@ -6829,31 +6904,6 @@
         "channels": []
       },
       {
-        "title": "Adelaide United – Newcastle Jets",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "adelaide-united-newcastle-jets",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 20, 2026, 12:00 PM",
-          "end_time_bst": "Dec 20, 2026, 03:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Adelaide United",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Newcastle Jets",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Sydney – Central Coast Mariners",
         "sport": "Football",
         "sub_category": "Football",
@@ -6872,6 +6922,31 @@
           },
           "team_b": {
             "name": "Central Coast Mariners",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Adelaide United – Newcastle Jets",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "adelaide-united-newcastle-jets",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 02:00 PM",
+          "end_time_bst": "Dec 20, 2026, 05:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Adelaide United",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Newcastle Jets",
             "logo": null
           }
         },
