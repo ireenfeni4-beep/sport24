@@ -1,213 +1,8 @@
 {
-  "last_updated": "Dec 17, 2026, 08:46 PM",
-  "event_count": 416,
+  "last_updated": "Dec 17, 2026, 10:39 PM",
+  "event_count": 417,
   "events": {
     "events": [
-      {
-        "title": "Uruguay – Chile",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "uruguay-chile",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 17, 2026, 07:00 PM",
-          "end_time_bst": "Dec 17, 2026, 10:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Uruguay",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Chile",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Sepahan – Aluminium Arak",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "sepahan-aluminium-arak",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 17, 2026, 07:30 PM",
-          "end_time_bst": "Dec 17, 2026, 10:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Sepahan",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Aluminium Arak",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=EtvLN3z0JSs",
-            "raw_link": "https://www.youtube.com/watch?v=EtvLN3z0JSs|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Kickstart (W) – Garhwal United (W)",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "kickstart-w-garhwal-united-w",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 17, 2026, 07:30 PM",
-          "end_time_bst": "Dec 17, 2026, 10:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Kickstart (W)",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Garhwal United (W)",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=1742RCbjxj4",
-            "raw_link": "https://www.youtube.com/watch?v=1742RCbjxj4|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          },
-          {
-            "channel_name": "YouTube Live #2",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=xg4sWVicwZY",
-            "raw_link": "https://www.youtube.com/watch?v=xg4sWVicwZY|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Bengaluru – East Bengal",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "bengaluru-east-bengal",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 17, 2026, 08:00 PM",
-          "end_time_bst": "Dec 17, 2026, 11:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Bengaluru",
-            "logo": null
-          },
-          "team_b": {
-            "name": "East Bengal",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=cpv0NRryD3g",
-            "raw_link": "https://www.youtube.com/watch?v=cpv0NRryD3g|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          },
-          {
-            "channel_name": "YouTube Live #2",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=domhIW1A1lk",
-            "raw_link": "https://www.youtube.com/watch?v=domhIW1A1lk|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          },
-          {
-            "channel_name": "YouTube Live #3",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=X4_IUjmxNNQ",
-            "raw_link": "https://www.youtube.com/watch?v=X4_IUjmxNNQ|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          },
-          {
-            "channel_name": "Stream #4",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama270016/index.m3u8?cst=335d5399ea5d60afcfe24e9890d25f65",
-            "raw_link": "https://a123.azplay59.me/hls/streama270016/index.m3u8?cst=335d5399ea5d60afcfe24e9890d25f65|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp62.xyz/",
-              "Origin": "https://emb.tvp62.xyz"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Mardin 1969 – Sariyer",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "mardin-1969-sariyer",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 17, 2026, 08:00 PM",
-          "end_time_bst": "Dec 17, 2026, 11:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Mardin 1969",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Sariyer",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama271863/index.m3u8?cst=0ed581818ad8d828f1c0fe8803d94512",
-            "raw_link": "https://a123.azplay59.me/hls/streama271863/index.m3u8?cst=0ed581818ad8d828f1c0fe8803d94512|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp62.xyz/",
-              "Origin": "https://emb.tvp62.xyz"
-            }
-          }
-        ]
-      },
       {
         "title": "Duhok – Al-Najaf",
         "sport": "Football",
@@ -231,26 +26,7 @@
           }
         },
         "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=k5quqPI-2xE",
-            "raw_link": "https://www.youtube.com/watch?v=k5quqPI-2xE|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          },
-          {
-            "channel_name": "YouTube Live #2",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=zasYYgnEDAE",
-            "raw_link": "https://www.youtube.com/watch?v=zasYYgnEDAE|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
+        "channels": []
       },
       {
         "title": "Qarabag – Kapaz",
@@ -275,28 +51,7 @@
           }
         },
         "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=MIpeADbAKds",
-            "raw_link": "https://www.youtube.com/watch?v=MIpeADbAKds|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama272439/index.m3u8?cst=a3ba9367bd011274478e8336f201d78d",
-            "raw_link": "https://a123.azplay59.me/hls/streama272439/index.m3u8?cst=a3ba9367bd011274478e8336f201d78d|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp62.xyz/",
-              "Origin": "https://emb.tvp62.xyz"
-            }
-          }
-        ]
+        "channels": []
       },
       {
         "title": "Al-Riyadh – Al-Ittihad Jeddah",
@@ -325,19 +80,8 @@
           {
             "channel_name": "Stream #1",
             "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama268668/index.m3u8?cst=5ce75b52f3345b7dc95ca12f6a78f7cb",
-            "raw_link": "https://a123.azplay59.me/hls/streama268668/index.m3u8?cst=5ce75b52f3345b7dc95ca12f6a78f7cb|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp62.xyz/",
-              "Origin": "https://emb.tvp62.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama272641/index.m3u8?cst=43853cf4cfa696fe74d08ed062a71bc2",
-            "raw_link": "https://a123.azplay59.me/hls/streama272641/index.m3u8?cst=43853cf4cfa696fe74d08ed062a71bc2|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "url": "https://a123.azplay59.me/hls/streama272641/index.m3u8?cst=6cf0912b7c6557946a0c3896f16fc570",
+            "raw_link": "https://a123.azplay59.me/hls/streama272641/index.m3u8?cst=6cf0912b7c6557946a0c3896f16fc570|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://emb.tvp62.xyz/",
@@ -350,8 +94,8 @@
         "title": "Muharraq – Al Khalidiyah",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "muharraq-al-khalidiyah",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -369,14 +113,58 @@
           }
         },
         "logo": null,
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=3KnXPzA5Y7Q",
+            "raw_link": "https://www.youtube.com/watch?v=3KnXPzA5Y7Q|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          },
+          {
+            "channel_name": "YouTube Live #2",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=3W6P3010uYg",
+            "raw_link": "https://www.youtube.com/watch?v=3W6P3010uYg|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Arabi – Salmiya",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "arabi-salmiya",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 17, 2026, 09:45 PM",
+          "end_time_bst": "Dec 18, 2026, 12:45 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Arabi",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Salmiya",
+            "logo": null
+          }
+        },
+        "logo": null,
         "channels": []
       },
       {
         "title": "Al-Hilal Riyadh – Abha",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "al-hilal-riyadh-abha",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -394,14 +182,48 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama271064/index.m3u8?cst=cd19f6d04ceb726842e1151eeec8ad52",
+            "raw_link": "https://a123.azplay59.me/hls/streama271064/index.m3u8?cst=cd19f6d04ceb726842e1151eeec8ad52|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp62.xyz/",
+              "Origin": "https://emb.tvp62.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama271644/index.m3u8?cst=bba4212543e75bcffe0c6a301e383a87",
+            "raw_link": "https://a123.azplay59.me/hls/streama271644/index.m3u8?cst=bba4212543e75bcffe0c6a301e383a87|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp62.xyz/",
+              "Origin": "https://emb.tvp62.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #3",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama269523/index.m3u8?cst=f8e2b7f0a649e9e306faba09f2d07298",
+            "raw_link": "https://a123.azplay59.me/hls/streama269523/index.m3u8?cst=f8e2b7f0a649e9e306faba09f2d07298|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp62.xyz/",
+              "Origin": "https://emb.tvp62.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Al-Shamal – Shabab Al Ahli",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "al-shamal-shabab-al-ahli",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -425,8 +247,8 @@
         "title": "Al-Naft – Al-Qasim",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "al-naft-al-qasim",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -444,7 +266,17 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=6I6yr5ilgYg",
+            "raw_link": "https://www.youtube.com/watch?v=6I6yr5ilgYg|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Kongsvinger – HamKam",
@@ -647,12 +479,12 @@
         "channels": []
       },
       {
-        "title": "Twente – Kairat",
+        "title": "Gent – Brann",
         "sport": "Football",
         "sub_category": "Football",
         "status": "UPCOMING",
         "is_hot": false,
-        "slug": "twente-kairat",
+        "slug": "gent-brann",
         "schedule": {
           "timezone": "BST (UTC+6)",
           "start_time_bst": "Dec 18, 2026, 02:00 AM",
@@ -660,11 +492,11 @@
         },
         "teams": {
           "team_a": {
-            "name": "Twente",
+            "name": "Gent",
             "logo": null
           },
           "team_b": {
-            "name": "Kairat",
+            "name": "Brann",
             "logo": null
           }
         },
@@ -672,12 +504,12 @@
         "channels": []
       },
       {
-        "title": "Pafos – Hearts",
+        "title": "Crvena Zvezda – Trabzonspor",
         "sport": "Football",
         "sub_category": "Football",
         "status": "UPCOMING",
         "is_hot": false,
-        "slug": "pafos-hearts",
+        "slug": "crvena-zvezda-trabzonspor",
         "schedule": {
           "timezone": "BST (UTC+6)",
           "start_time_bst": "Dec 18, 2026, 02:00 AM",
@@ -685,86 +517,11 @@
         },
         "teams": {
           "team_a": {
-            "name": "Pafos",
+            "name": "Crvena Zvezda",
             "logo": null
           },
           "team_b": {
-            "name": "Hearts",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "AS Monaco – Lincoln Red Imps",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "as-monaco-lincoln-red-imps",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 18, 2026, 02:00 AM",
-          "end_time_bst": "Dec 18, 2026, 05:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "AS Monaco",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Lincoln Red Imps",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Ajax – Getafe",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "ajax-getafe",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 18, 2026, 02:00 AM",
-          "end_time_bst": "Dec 18, 2026, 05:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Ajax",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Getafe",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Braga – Egnatia",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "braga-egnatia",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 18, 2026, 02:00 AM",
-          "end_time_bst": "Dec 18, 2026, 05:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Braga",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Egnatia",
+            "name": "Trabzonspor",
             "logo": null
           }
         },
@@ -872,181 +629,6 @@
         "channels": []
       },
       {
-        "title": "Crewe Alexandra – Salford City",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "crewe-alexandra-salford-city",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 18, 2026, 02:00 AM",
-          "end_time_bst": "Dec 18, 2026, 05:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Crewe Alexandra",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Salford City",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Borac Banja Luka – RFS",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "borac-banja-luka-rfs",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 18, 2026, 02:00 AM",
-          "end_time_bst": "Dec 18, 2026, 05:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Borac Banja Luka",
-            "logo": null
-          },
-          "team_b": {
-            "name": "RFS",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Lugano – Sint-Truidense",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "lugano-sint-truidense",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 18, 2026, 02:00 AM",
-          "end_time_bst": "Dec 18, 2026, 05:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Lugano",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Sint-Truidense",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Panathinaikos – Brighton",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "panathinaikos-brighton",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 18, 2026, 02:00 AM",
-          "end_time_bst": "Dec 18, 2026, 05:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Panathinaikos",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Brighton",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Gent – Brann",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "gent-brann",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 18, 2026, 02:00 AM",
-          "end_time_bst": "Dec 18, 2026, 05:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Gent",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Brann",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Crvena Zvezda – Trabzonspor",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "crvena-zvezda-trabzonspor",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 18, 2026, 02:00 AM",
-          "end_time_bst": "Dec 18, 2026, 05:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Crvena Zvezda",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Trabzonspor",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Midtjylland – Hajduk",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "midtjylland-hajduk",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 18, 2026, 02:00 AM",
-          "end_time_bst": "Dec 18, 2026, 05:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Midtjylland",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Hajduk",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Nordsjaelland – KuPS",
         "sport": "Football",
         "sub_category": "Football",
@@ -1115,6 +697,256 @@
           },
           "team_b": {
             "name": "Copenhagen",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Crewe Alexandra – Salford City",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "crewe-alexandra-salford-city",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 18, 2026, 02:00 AM",
+          "end_time_bst": "Dec 18, 2026, 05:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Crewe Alexandra",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Salford City",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Borac Banja Luka – RFS",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "borac-banja-luka-rfs",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 18, 2026, 02:00 AM",
+          "end_time_bst": "Dec 18, 2026, 05:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Borac Banja Luka",
+            "logo": null
+          },
+          "team_b": {
+            "name": "RFS",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Twente – Kairat",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "twente-kairat",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 18, 2026, 02:00 AM",
+          "end_time_bst": "Dec 18, 2026, 05:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Twente",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Kairat",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Lugano – Sint-Truidense",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "lugano-sint-truidense",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 18, 2026, 02:00 AM",
+          "end_time_bst": "Dec 18, 2026, 05:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Lugano",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Sint-Truidense",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Pafos – Hearts",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "pafos-hearts",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 18, 2026, 02:00 AM",
+          "end_time_bst": "Dec 18, 2026, 05:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Pafos",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Hearts",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Panathinaikos – Brighton",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "panathinaikos-brighton",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 18, 2026, 02:00 AM",
+          "end_time_bst": "Dec 18, 2026, 05:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Panathinaikos",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Brighton",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Midtjylland – Hajduk",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "midtjylland-hajduk",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 18, 2026, 02:00 AM",
+          "end_time_bst": "Dec 18, 2026, 05:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Midtjylland",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Hajduk",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "AS Monaco – Lincoln Red Imps",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "as-monaco-lincoln-red-imps",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 18, 2026, 02:00 AM",
+          "end_time_bst": "Dec 18, 2026, 05:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "AS Monaco",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Lincoln Red Imps",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Ajax – Getafe",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "ajax-getafe",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 18, 2026, 02:00 AM",
+          "end_time_bst": "Dec 18, 2026, 05:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Ajax",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Getafe",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Braga – Egnatia",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "braga-egnatia",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 18, 2026, 02:00 AM",
+          "end_time_bst": "Dec 18, 2026, 05:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Braga",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Egnatia",
             "logo": null
           }
         },
@@ -10540,6 +10372,131 @@
           },
           "team_b": {
             "name": "Mohun Bagan",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Sumqayit – Kapaz",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "sumqayit-kapaz",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 22, 2026, 09:00 PM",
+          "end_time_bst": "Dec 23, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Sumqayit",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Kapaz",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Asyut Petroleum – ENPPI",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "asyut-petroleum-enppi",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 22, 2026, 09:00 PM",
+          "end_time_bst": "Dec 23, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Asyut Petroleum",
+            "logo": null
+          },
+          "team_b": {
+            "name": "ENPPI",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Abu Qir Fertilizers – Wadi Degla",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "abu-qir-fertilizers-wadi-degla",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 22, 2026, 09:00 PM",
+          "end_time_bst": "Dec 23, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Abu Qir Fertilizers",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Wadi Degla",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Adana 01 – Amed",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "adana-01-amed",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 22, 2026, 09:00 PM",
+          "end_time_bst": "Dec 23, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Adana 01",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Amed",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Basaksehir – Bursaspor",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "basaksehir-bursaspor",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 22, 2026, 09:30 PM",
+          "end_time_bst": "Dec 23, 2026, 12:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Basaksehir",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Bursaspor",
             "logo": null
           }
         },

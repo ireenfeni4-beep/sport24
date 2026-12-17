@@ -1,44 +1,27 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="Football", Sepahan – Aluminium Arak | YouTube Live #1
-https://www.youtube.com/watch?v=EtvLN3z0JSs
-#EXTINF:-1 tvg-logo="" group-title="Football", Kickstart (W) – Garhwal United (W) | YouTube Live #1
-https://www.youtube.com/watch?v=1742RCbjxj4
-#EXTINF:-1 tvg-logo="" group-title="Football", Kickstart (W) – Garhwal United (W) | YouTube Live #2
-https://www.youtube.com/watch?v=xg4sWVicwZY
-#EXTINF:-1 tvg-logo="" group-title="Football", Bengaluru – East Bengal | YouTube Live #1
-https://www.youtube.com/watch?v=cpv0NRryD3g
-#EXTINF:-1 tvg-logo="" group-title="Football", Bengaluru – East Bengal | YouTube Live #2
-https://www.youtube.com/watch?v=domhIW1A1lk
-#EXTINF:-1 tvg-logo="" group-title="Football", Bengaluru – East Bengal | YouTube Live #3
-https://www.youtube.com/watch?v=X4_IUjmxNNQ
-#EXTINF:-1 tvg-logo="" group-title="Football", Bengaluru – East Bengal | Stream #4
-#EXTVLCOPT:http-referrer=https://emb.tvp62.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp62.xyz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a123.azplay59.me/hls/streama270016/index.m3u8?cst=335d5399ea5d60afcfe24e9890d25f65|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Mardin 1969 – Sariyer | Stream #1
-#EXTVLCOPT:http-referrer=https://emb.tvp62.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp62.xyz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a123.azplay59.me/hls/streama271863/index.m3u8?cst=0ed581818ad8d828f1c0fe8803d94512|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Duhok – Al-Najaf | YouTube Live #1
-https://www.youtube.com/watch?v=k5quqPI-2xE
-#EXTINF:-1 tvg-logo="" group-title="Football", Duhok – Al-Najaf | YouTube Live #2
-https://www.youtube.com/watch?v=zasYYgnEDAE
-#EXTINF:-1 tvg-logo="" group-title="Football", Qarabag – Kapaz | YouTube Live #1
-https://www.youtube.com/watch?v=MIpeADbAKds
-#EXTINF:-1 tvg-logo="" group-title="Football", Qarabag – Kapaz | Stream #2
-#EXTVLCOPT:http-referrer=https://emb.tvp62.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp62.xyz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a123.azplay59.me/hls/streama272439/index.m3u8?cst=a3ba9367bd011274478e8336f201d78d|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="" group-title="Football", Al-Riyadh – Al-Ittihad Jeddah | Stream #1
 #EXTVLCOPT:http-referrer=https://emb.tvp62.xyz/
 #EXTVLCOPT:http-origin=https://emb.tvp62.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a123.azplay59.me/hls/streama268668/index.m3u8?cst=5ce75b52f3345b7dc95ca12f6a78f7cb|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Al-Riyadh – Al-Ittihad Jeddah | Stream #2
+https://a123.azplay59.me/hls/streama272641/index.m3u8?cst=6cf0912b7c6557946a0c3896f16fc570|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Muharraq – Al Khalidiyah | YouTube Live #1
+https://www.youtube.com/watch?v=3KnXPzA5Y7Q
+#EXTINF:-1 tvg-logo="" group-title="Football", Muharraq – Al Khalidiyah | YouTube Live #2
+https://www.youtube.com/watch?v=3W6P3010uYg
+#EXTINF:-1 tvg-logo="" group-title="Football", Al-Hilal Riyadh – Abha | Stream #1
 #EXTVLCOPT:http-referrer=https://emb.tvp62.xyz/
 #EXTVLCOPT:http-origin=https://emb.tvp62.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a123.azplay59.me/hls/streama272641/index.m3u8?cst=43853cf4cfa696fe74d08ed062a71bc2|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama271064/index.m3u8?cst=cd19f6d04ceb726842e1151eeec8ad52|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Al-Hilal Riyadh – Abha | Stream #2
+#EXTVLCOPT:http-referrer=https://emb.tvp62.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp62.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama271644/index.m3u8?cst=bba4212543e75bcffe0c6a301e383a87|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Al-Hilal Riyadh – Abha | Stream #3
+#EXTVLCOPT:http-referrer=https://emb.tvp62.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp62.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama269523/index.m3u8?cst=f8e2b7f0a649e9e306faba09f2d07298|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Al-Naft – Al-Qasim | YouTube Live #1
+https://www.youtube.com/watch?v=6I6yr5ilgYg
