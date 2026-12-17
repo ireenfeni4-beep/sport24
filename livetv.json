@@ -1,189 +1,14 @@
 {
-  "last_updated": "Dec 17, 2026, 02:49 PM",
-  "event_count": 409,
+  "last_updated": "Dec 17, 2026, 04:41 PM",
+  "event_count": 405,
   "events": {
     "events": [
-      {
-        "title": "Chanthabouly – Army",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "chanthabouly-army",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 17, 2026, 02:00 PM",
-          "end_time_bst": "Dec 17, 2026, 05:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Chanthabouly",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Army",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=7hdr4khavak",
-            "raw_link": "https://www.youtube.com/watch?v=7hdr4khavak|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Ezra – Champasak Avenir",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "ezra-champasak-avenir",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 17, 2026, 02:00 PM",
-          "end_time_bst": "Dec 17, 2026, 05:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Ezra",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Champasak Avenir",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=sH4Q4B5EUk8",
-            "raw_link": "https://www.youtube.com/watch?v=sH4Q4B5EUk8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Luang Prabang United – Savannakhet",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "luang-prabang-united-savannakhet",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 17, 2026, 02:00 PM",
-          "end_time_bst": "Dec 17, 2026, 05:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Luang Prabang United",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Savannakhet",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=Ng4kEgupooo",
-            "raw_link": "https://www.youtube.com/watch?v=Ng4kEgupooo|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Namtha United – BIS",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "namtha-united-bis",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 17, 2026, 02:00 PM",
-          "end_time_bst": "Dec 17, 2026, 05:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Namtha United",
-            "logo": null
-          },
-          "team_b": {
-            "name": "BIS",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=eXOQnZSsZzI",
-            "raw_link": "https://www.youtube.com/watch?v=eXOQnZSsZzI|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Salavan United – Oudomxay Entremets",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "salavan-united-oudomxay-entremets",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 17, 2026, 02:00 PM",
-          "end_time_bst": "Dec 17, 2026, 05:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Salavan United",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Oudomxay Entremets",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=dgLB1ip1dtM",
-            "raw_link": "https://www.youtube.com/watch?v=dgLB1ip1dtM|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
       {
         "title": "Japan U18 – South Korea U18",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "japan-u18-south-korea-u18",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -207,8 +32,8 @@
         "title": "MOIK – Khankendi",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "moik-khankendi",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -226,14 +51,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=QNamL3MLBaU",
+            "raw_link": "https://www.youtube.com/watch?v=QNamL3MLBaU|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Zaqatala – Karvan",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "zaqatala-karvan",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -251,7 +86,17 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=Ltu36Je0-2c",
+            "raw_link": "https://www.youtube.com/watch?v=Ltu36Je0-2c|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Mumbai City – Mohun Bagan",
@@ -447,6 +292,31 @@
           },
           "team_b": {
             "name": "Chile U20",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Uruguay – Chile",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "uruguay-chile",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 17, 2026, 07:00 PM",
+          "end_time_bst": "Dec 17, 2026, 10:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Uruguay",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Chile",
             "logo": null
           }
         },
@@ -979,12 +849,12 @@
         "channels": []
       },
       {
-        "title": "Crvena Zvezda – Trabzonspor",
+        "title": "Midtjylland – Hajduk",
         "sport": "Football",
         "sub_category": "Football",
         "status": "UPCOMING",
         "is_hot": false,
-        "slug": "crvena-zvezda-trabzonspor",
+        "slug": "midtjylland-hajduk",
         "schedule": {
           "timezone": "BST (UTC+6)",
           "start_time_bst": "Dec 18, 2026, 02:00 AM",
@@ -992,11 +862,11 @@
         },
         "teams": {
           "team_a": {
-            "name": "Crvena Zvezda",
+            "name": "Midtjylland",
             "logo": null
           },
           "team_b": {
-            "name": "Trabzonspor",
+            "name": "Hajduk",
             "logo": null
           }
         },
@@ -1004,12 +874,12 @@
         "channels": []
       },
       {
-        "title": "Ajax – Getafe",
+        "title": "AS Monaco – Lincoln Red Imps",
         "sport": "Football",
         "sub_category": "Football",
         "status": "UPCOMING",
         "is_hot": false,
-        "slug": "ajax-getafe",
+        "slug": "as-monaco-lincoln-red-imps",
         "schedule": {
           "timezone": "BST (UTC+6)",
           "start_time_bst": "Dec 18, 2026, 02:00 AM",
@@ -1017,11 +887,11 @@
         },
         "teams": {
           "team_a": {
-            "name": "Ajax",
+            "name": "AS Monaco",
             "logo": null
           },
           "team_b": {
-            "name": "Getafe",
+            "name": "Lincoln Red Imps",
             "logo": null
           }
         },
@@ -1079,12 +949,12 @@
         "channels": []
       },
       {
-        "title": "Midtjylland – Hajduk",
+        "title": "Crvena Zvezda – Trabzonspor",
         "sport": "Football",
         "sub_category": "Football",
         "status": "UPCOMING",
         "is_hot": false,
-        "slug": "midtjylland-hajduk",
+        "slug": "crvena-zvezda-trabzonspor",
         "schedule": {
           "timezone": "BST (UTC+6)",
           "start_time_bst": "Dec 18, 2026, 02:00 AM",
@@ -1092,11 +962,11 @@
         },
         "teams": {
           "team_a": {
-            "name": "Midtjylland",
+            "name": "Crvena Zvezda",
             "logo": null
           },
           "team_b": {
-            "name": "Hajduk",
+            "name": "Trabzonspor",
             "logo": null
           }
         },
@@ -1104,12 +974,12 @@
         "channels": []
       },
       {
-        "title": "AS Monaco – Lincoln Red Imps",
+        "title": "Ajax – Getafe",
         "sport": "Football",
         "sub_category": "Football",
         "status": "UPCOMING",
         "is_hot": false,
-        "slug": "as-monaco-lincoln-red-imps",
+        "slug": "ajax-getafe",
         "schedule": {
           "timezone": "BST (UTC+6)",
           "start_time_bst": "Dec 18, 2026, 02:00 AM",
@@ -1117,11 +987,11 @@
         },
         "teams": {
           "team_a": {
-            "name": "AS Monaco",
+            "name": "Ajax",
             "logo": null
           },
           "team_b": {
-            "name": "Lincoln Red Imps",
+            "name": "Getafe",
             "logo": null
           }
         },
