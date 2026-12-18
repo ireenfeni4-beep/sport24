@@ -1,31 +1,12 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="Football", Kheybar Khorramabad – Malavan | YouTube Live #1
-https://www.youtube.com/watch?v=w0nWUArFm4I
-#EXTINF:-1 tvg-logo="" group-title="Football", Chadormalu – Paykan | YouTube Live #1
-https://www.youtube.com/watch?v=9djH9w7LkzU
-#EXTINF:-1 tvg-logo="" group-title="Football", Hapoel Jerusalem – Hapoel Petah Tikva | Stream #1
-#EXTVLCOPT:http-referrer=https://emb.tvp62.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp62.xyz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a123.azplay59.me/hls/streama271930/index.m3u8?cst=d37fbf793377975121d9366ca7c1448e|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Esteghlal Khuzestan – Foolad | YouTube Live #1
-https://www.youtube.com/watch?v=t8868VT1sC8
-#EXTINF:-1 tvg-logo="" group-title="Football", Al-Zawraa – Al-Shatra | YouTube Live #1
-https://www.youtube.com/watch?v=R_rfHR59XYA
-#EXTINF:-1 tvg-logo="" group-title="Football", Champions League Draw | Stream #1
-#EXTVLCOPT:http-referrer=https://emb.tvp62.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp62.xyz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a123.azplay59.me/hls/streama272060/index.m3u8?cst=9f1d0df23579120f8eb4c800d552a153|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Esteghlal Tehran – Fajr Sepasi | YouTube Live #1
-https://www.youtube.com/watch?v=Vu1kGeb0V70
-#EXTINF:-1 tvg-logo="" group-title="Football", Hapoel Rishon LeZion – Maccabi Kiryat Gat | Stream #1
-#EXTVLCOPT:http-referrer=https://emb.tvp62.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp62.xyz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a123.azplay59.me/hls/streama270757/index.m3u8?cst=35242115c6a5025cdcaa7b4e04c26f9f|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="" group-title="Football", Hapoel Raanana – Maccabi Herzliya | Stream #1
 #EXTVLCOPT:http-referrer=https://emb.tvp62.xyz/
 #EXTVLCOPT:http-origin=https://emb.tvp62.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a123.azplay59.me/hls/streama271927/index.m3u8?cst=39492b7b6d0eac36fb4587b3cd7dd7da|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama271927/index.m3u8?cst=261a67a8e7c2dc7e3eaee15a68d29038|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Gokulam (W) – East Bengal (W) | YouTube Live #1
+https://www.youtube.com/watch?v=VlwMbc2NPY0
+#EXTINF:-1 tvg-logo="" group-title="Football", Gokulam (W) – East Bengal (W) | YouTube Live #2
+https://www.youtube.com/watch?v=9IXWpQfQk1M
+#EXTINF:-1 tvg-logo="" group-title="Football", Al-Quwa – Naft Al Wasat | YouTube Live #1
+https://www.youtube.com/watch?v=Fq9WY-ddMew
