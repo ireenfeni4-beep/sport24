@@ -1,12 +1,16 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="Football", Hapoel Raanana – Maccabi Herzliya | Stream #1
+#EXTINF:-1 tvg-logo="" group-title="Football", A`Ali – Al-Budaiya | YouTube Live #1
+https://www.youtube.com/watch?v=5_mL6DPMY7I
+#EXTINF:-1 tvg-logo="" group-title="Football", Sitra – Bahrain SC | YouTube Live #1
+https://www.youtube.com/watch?v=88oTmYhCxDM
+#EXTINF:-1 tvg-logo="" group-title="Football", Sitra – Bahrain SC | YouTube Live #2
+https://www.youtube.com/watch?v=W0Zx-Gf-hdM
+#EXTINF:-1 tvg-logo="" group-title="Football", Al-Salt – Al-Faisaly Amman | YouTube Live #1
+https://www.youtube.com/watch?v=XAvqLj6H6ck
+#EXTINF:-1 tvg-logo="" group-title="Football", Pyramids – Al Hilal Omdurman | Stream #1
 #EXTVLCOPT:http-referrer=https://emb.tvp62.xyz/
 #EXTVLCOPT:http-origin=https://emb.tvp62.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a123.azplay59.me/hls/streama271927/index.m3u8?cst=261a67a8e7c2dc7e3eaee15a68d29038|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Gokulam (W) – East Bengal (W) | YouTube Live #1
-https://www.youtube.com/watch?v=VlwMbc2NPY0
-#EXTINF:-1 tvg-logo="" group-title="Football", Gokulam (W) – East Bengal (W) | YouTube Live #2
-https://www.youtube.com/watch?v=9IXWpQfQk1M
-#EXTINF:-1 tvg-logo="" group-title="Football", Al-Quwa – Naft Al Wasat | YouTube Live #1
-https://www.youtube.com/watch?v=Fq9WY-ddMew
+https://a123.azplay59.me/hls/streama271463/index.m3u8?cst=15ee8b3455c8da425710ddc415c03c93|Referer=https://emb.tvp62.xyz/&Origin=https://emb.tvp62.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Newroz – Al-Jaish | YouTube Live #1
+https://www.youtube.com/watch?v=k5MhbCLzyvY
