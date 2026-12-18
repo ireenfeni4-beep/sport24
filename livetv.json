@@ -1,6 +1,6 @@
 {
-  "last_updated": "Dec 18, 2026, 10:45 AM",
-  "event_count": 391,
+  "last_updated": "Dec 18, 2026, 12:53 PM",
+  "event_count": 394,
   "events": {
     "events": [
       {
@@ -1747,6 +1747,31 @@
           },
           "team_b": {
             "name": "Kaohsiung (W)",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Abahani – Mohammedan",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "abahani-mohammedan",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 19, 2026, 02:30 PM",
+          "end_time_bst": "Dec 19, 2026, 05:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Abahani",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Mohammedan",
             "logo": null
           }
         },
@@ -4147,6 +4172,56 @@
           },
           "team_b": {
             "name": "Falkirk",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Al-Hidd – Malkiya",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "al-hidd-malkiya",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 19, 2026, 09:00 PM",
+          "end_time_bst": "Dec 20, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Al-Hidd",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Malkiya",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Al-Shabab Manama – Al-Hala",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "al-shabab-manama-al-hala",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 19, 2026, 09:00 PM",
+          "end_time_bst": "Dec 20, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Al-Shabab Manama",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Al-Hala",
             "logo": null
           }
         },
