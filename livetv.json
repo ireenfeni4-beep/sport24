@@ -1,73 +1,14 @@
 {
-  "last_updated": "Dec 19, 2026, 10:37 AM",
+  "last_updated": "Dec 19, 2026, 12:45 PM",
   "event_count": 395,
   "events": {
     "events": [
       {
-        "title": "Wellington Phoenix – Auckland",
+        "title": "Melbourne City – Melbourne Victory",
         "sport": "Football",
         "sub_category": "Football",
         "status": "LIVE",
         "is_hot": true,
-        "slug": "wellington-phoenix-auckland",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 19, 2026, 10:00 AM",
-          "end_time_bst": "Dec 19, 2026, 01:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Wellington Phoenix",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Auckland",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama272109/index.m3u8?cst=c1636c786351d258279799d92c94bafc",
-            "raw_link": "https://a123.azplay59.me/hls/streama272109/index.m3u8?cst=c1636c786351d258279799d92c94bafc|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp77.xyz/",
-              "Origin": "https://emb.tvp77.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama272616/index.m3u8?cst=c25221b5ebd1760b60122b6c6d73b014",
-            "raw_link": "https://a123.azplay59.me/hls/streama272616/index.m3u8?cst=c25221b5ebd1760b60122b6c6d73b014|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp77.xyz/",
-              "Origin": "https://emb.tvp77.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #3",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama272617/index.m3u8?cst=3549e0155929eab3b02d10bfb1ee416c",
-            "raw_link": "https://a123.azplay59.me/hls/streama272617/index.m3u8?cst=3549e0155929eab3b02d10bfb1ee416c|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp77.xyz/",
-              "Origin": "https://emb.tvp77.xyz"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Melbourne City – Melbourne Victory",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
         "slug": "melbourne-city-melbourne-victory",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -85,14 +26,26 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama268834/index.m3u8?cst=083944665baad8ff21539ef2f71189bd",
+            "raw_link": "https://a123.azplay59.me/hls/streama268834/index.m3u8?cst=083944665baad8ff21539ef2f71189bd|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp77.xyz/",
+              "Origin": "https://emb.tvp77.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Brisbane Roar – Western Sydney",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "brisbane-roar-western-sydney",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -110,14 +63,37 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama272616/index.m3u8?cst=d087213a0ff4ba26a7d693280927cfdb",
+            "raw_link": "https://a123.azplay59.me/hls/streama272616/index.m3u8?cst=d087213a0ff4ba26a7d693280927cfdb|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp77.xyz/",
+              "Origin": "https://emb.tvp77.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama272617/index.m3u8?cst=b969fe5e925372fff581c88b6a287ab0",
+            "raw_link": "https://a123.azplay59.me/hls/streama272617/index.m3u8?cst=b969fe5e925372fff581c88b6a287ab0|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp77.xyz/",
+              "Origin": "https://emb.tvp77.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Canberra United – Newcastle Jets",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "canberra-united-newcastle-jets",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -135,14 +111,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=f_sSsP7jcYc",
+            "raw_link": "https://www.youtube.com/watch?v=f_sSsP7jcYc|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Vissel Kobe – Yokohama Marinos",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "vissel-kobe-yokohama-marinos",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -160,14 +146,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=5EsKh67jUeM",
+            "raw_link": "https://www.youtube.com/watch?v=5EsKh67jUeM|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "AC Taipei (W) – Hualien (W)",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "ac-taipei-w-hualien-w",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -185,14 +181,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=XMGSYbB_MCQ",
+            "raw_link": "https://www.youtube.com/watch?v=XMGSYbB_MCQ|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Kawasaki Frontale – Kashiwa Reysol",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "kawasaki-frontale-kashiwa-reysol",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -210,7 +216,17 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=oZGkAHujA_Y",
+            "raw_link": "https://www.youtube.com/watch?v=oZGkAHujA_Y|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Taichung Blue (W) – Kaohsiung (W)",
@@ -1638,6 +1654,31 @@
         "channels": []
       },
       {
+        "title": "Sassuolo – Parma",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "sassuolo-parma",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 19, 2026, 08:00 PM",
+          "end_time_bst": "Dec 19, 2026, 11:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Sassuolo",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Parma",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Petrolul – Voluntari",
         "sport": "Football",
         "sub_category": "Football",
@@ -1781,31 +1822,6 @@
           },
           "team_b": {
             "name": "Pisa",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Sassuolo – Parma",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "sassuolo-parma",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 19, 2026, 08:00 PM",
-          "end_time_bst": "Dec 19, 2026, 11:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Sassuolo",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Parma",
             "logo": null
           }
         },
@@ -7031,6 +7047,31 @@
           },
           "team_b": {
             "name": "Nouadhibou",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "East Riffa – Al-Najma",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "east-riffa-al-najma",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 10:00 PM",
+          "end_time_bst": "Dec 21, 2026, 01:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "East Riffa",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Al-Najma",
             "logo": null
           }
         },
