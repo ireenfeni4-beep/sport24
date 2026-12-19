@@ -1,24 +1,21 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="Football", Melbourne City – Melbourne Victory | Stream #1
-#EXTVLCOPT:http-referrer=https://emb.tvp77.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp77.xyz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a123.azplay59.me/hls/streama268834/index.m3u8?cst=083944665baad8ff21539ef2f71189bd|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Brisbane Roar – Western Sydney | Stream #1
-#EXTVLCOPT:http-referrer=https://emb.tvp77.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp77.xyz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a123.azplay59.me/hls/streama272616/index.m3u8?cst=d087213a0ff4ba26a7d693280927cfdb|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Brisbane Roar – Western Sydney | Stream #2
-#EXTVLCOPT:http-referrer=https://emb.tvp77.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp77.xyz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a123.azplay59.me/hls/streama272617/index.m3u8?cst=b969fe5e925372fff581c88b6a287ab0|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Canberra United – Newcastle Jets | YouTube Live #1
-https://www.youtube.com/watch?v=f_sSsP7jcYc
-#EXTINF:-1 tvg-logo="" group-title="Football", Vissel Kobe – Yokohama Marinos | YouTube Live #1
-https://www.youtube.com/watch?v=5EsKh67jUeM
 #EXTINF:-1 tvg-logo="" group-title="Football", AC Taipei (W) – Hualien (W) | YouTube Live #1
 https://www.youtube.com/watch?v=XMGSYbB_MCQ
 #EXTINF:-1 tvg-logo="" group-title="Football", Kawasaki Frontale – Kashiwa Reysol | YouTube Live #1
 https://www.youtube.com/watch?v=oZGkAHujA_Y
+#EXTINF:-1 tvg-logo="" group-title="Football", Taichung Blue (W) – Kaohsiung (W) | YouTube Live #1
+https://www.youtube.com/watch?v=KrFZ98FbJGU
+#EXTINF:-1 tvg-logo="" group-title="Football", Abahani – Mohammedan | YouTube Live #1
+https://www.youtube.com/watch?v=9o_hkQzgxEY
+#EXTINF:-1 tvg-logo="" group-title="Football", City Club – Dhaka Wanderers Club | YouTube Live #1
+https://www.youtube.com/watch?v=hXkinbVlPJY
+#EXTINF:-1 tvg-logo="" group-title="Football", Melbourne City – Melbourne Victory | Stream #1
+#EXTVLCOPT:http-referrer=https://emb.tvp77.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp77.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama269484/index.m3u8?cst=502badb116b9c8c82556a1708cc3af9f|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Melbourne City – Melbourne Victory | Stream #2
+#EXTVLCOPT:http-referrer=https://emb.tvp77.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp77.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama271192/index.m3u8?cst=8ba253e9fd83b86993f8100188c09b3f|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
