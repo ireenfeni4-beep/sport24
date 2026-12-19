@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 19, 2026, 06:50 AM",
+  "last_updated": "Dec 19, 2026, 08:41 AM",
   "event_count": 398,
   "events": {
     "events": [
@@ -7,8 +7,8 @@
         "title": "Vancouver – New England",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "vancouver-new-england",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -26,14 +26,70 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama269782/index.m3u8?cst=0bc274983bbc2818fc758a6558593bef",
+            "raw_link": "https://a123.azplay59.me/hls/streama269782/index.m3u8?cst=0bc274983bbc2818fc758a6558593bef|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp77.xyz/",
+              "Origin": "https://emb.tvp77.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama272684/index.m3u8?cst=06cc50f0fcc305a19e9c6b59029fa5f8",
+            "raw_link": "https://a123.azplay59.me/hls/streama272684/index.m3u8?cst=06cc50f0fcc305a19e9c6b59029fa5f8|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp77.xyz/",
+              "Origin": "https://emb.tvp77.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #3",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama271475/index.m3u8?cst=c38a56030c4c79e3637cfe709cc9d3aa",
+            "raw_link": "https://a123.azplay59.me/hls/streama271475/index.m3u8?cst=c38a56030c4c79e3637cfe709cc9d3aa|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp77.xyz/",
+              "Origin": "https://emb.tvp77.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #4",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama271797/index.m3u8?cst=eba09fb81408092a56164fe7388e8829",
+            "raw_link": "https://a123.azplay59.me/hls/streama271797/index.m3u8?cst=eba09fb81408092a56164fe7388e8829|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp77.xyz/",
+              "Origin": "https://emb.tvp77.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #5",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama272672/index.m3u8?cst=286eb29d9bc840f3addec4e4ab2cd842",
+            "raw_link": "https://a123.azplay59.me/hls/streama272672/index.m3u8?cst=286eb29d9bc840f3addec4e4ab2cd842|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp77.xyz/",
+              "Origin": "https://emb.tvp77.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Monterrey – America",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "monterrey-america",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -51,14 +107,26 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama268972/index.m3u8?cst=6113f937b56a8cea947cb20eb6240ad3",
+            "raw_link": "https://a123.azplay59.me/hls/streama268972/index.m3u8?cst=6113f937b56a8cea947cb20eb6240ad3|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp77.xyz/",
+              "Origin": "https://emb.tvp77.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Valkyrie (W) – Taipei Bravo (W)",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "valkyrie-w-taipei-bravo-w",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -76,7 +144,17 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=fVvqQtuvlf4",
+            "raw_link": "https://www.youtube.com/watch?v=fVvqQtuvlf4|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Wellington Phoenix – Auckland",
@@ -704,6 +782,31 @@
         "channels": []
       },
       {
+        "title": "Brentford – Newcastle United",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "brentford-newcastle-united",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 19, 2026, 06:30 PM",
+          "end_time_bst": "Dec 19, 2026, 09:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Brentford",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Newcastle United",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Sheffield Wednesday – Luton Town",
         "sport": "Football",
         "sub_category": "Football",
@@ -772,31 +875,6 @@
           },
           "team_b": {
             "name": "Exeter City",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Brentford – Newcastle United",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "brentford-newcastle-united",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 19, 2026, 06:30 PM",
-          "end_time_bst": "Dec 19, 2026, 09:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Brentford",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Newcastle United",
             "logo": null
           }
         },
@@ -1079,6 +1157,31 @@
         "channels": []
       },
       {
+        "title": "Sevilla – Racing",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "sevilla-racing",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 19, 2026, 07:00 PM",
+          "end_time_bst": "Dec 19, 2026, 10:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Sevilla",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Racing",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Hansa Rostock – Preussen Muenster",
         "sport": "Football",
         "sub_category": "Football",
@@ -1247,31 +1350,6 @@
           },
           "team_b": {
             "name": "Hapoel Haifa",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Sevilla – Racing",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "sevilla-racing",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 19, 2026, 07:00 PM",
-          "end_time_bst": "Dec 19, 2026, 10:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Sevilla",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Racing",
             "logo": null
           }
         },
@@ -2029,6 +2107,81 @@
         "channels": []
       },
       {
+        "title": "Manchester City – Hull City",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "manchester-city-hull-city",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 19, 2026, 09:00 PM",
+          "end_time_bst": "Dec 20, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Manchester City",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Hull City",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Leeds Utd – Fulham",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "leeds-utd-fulham",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 19, 2026, 09:00 PM",
+          "end_time_bst": "Dec 20, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Leeds Utd",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Fulham",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Bournemouth – Coventry City",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "bournemouth-coventry-city",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 19, 2026, 09:00 PM",
+          "end_time_bst": "Dec 20, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Bournemouth",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Coventry City",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Wycombe – Doncaster Rovers",
         "sport": "Football",
         "sub_category": "Football",
@@ -2472,81 +2625,6 @@
           },
           "team_b": {
             "name": "Barnet",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Manchester City – Hull City",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "manchester-city-hull-city",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 19, 2026, 09:00 PM",
-          "end_time_bst": "Dec 20, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Manchester City",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Hull City",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Leeds Utd – Fulham",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "leeds-utd-fulham",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 19, 2026, 09:00 PM",
-          "end_time_bst": "Dec 20, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Leeds Utd",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Fulham",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Bournemouth – Coventry City",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "bournemouth-coventry-city",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 19, 2026, 09:00 PM",
-          "end_time_bst": "Dec 20, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Bournemouth",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Coventry City",
             "logo": null
           }
         },
@@ -3854,6 +3932,31 @@
         "channels": []
       },
       {
+        "title": "Osasuna – Villarreal",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "osasuna-villarreal",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 19, 2026, 11:30 PM",
+          "end_time_bst": "Dec 20, 2026, 02:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Osasuna",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Villarreal",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Ujpest – Ferencvaros",
         "sport": "Football",
         "sub_category": "Football",
@@ -3947,31 +4050,6 @@
           },
           "team_b": {
             "name": "Beitar Jerusalem",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Osasuna – Villarreal",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "osasuna-villarreal",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 19, 2026, 11:30 PM",
-          "end_time_bst": "Dec 20, 2026, 02:30 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Osasuna",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Villarreal",
             "logo": null
           }
         },
@@ -4329,6 +4407,31 @@
         "channels": []
       },
       {
+        "title": "Roma – Juventus",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "roma-juventus",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 01:45 AM",
+          "end_time_bst": "Dec 20, 2026, 04:45 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Roma",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Juventus",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Lommel – RAAL La Louviere",
         "sport": "Football",
         "sub_category": "Football",
@@ -4372,31 +4475,6 @@
           },
           "team_b": {
             "name": "Genk",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Roma – Juventus",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "roma-juventus",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 20, 2026, 01:45 AM",
-          "end_time_bst": "Dec 20, 2026, 04:45 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Roma",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Juventus",
             "logo": null
           }
         },
