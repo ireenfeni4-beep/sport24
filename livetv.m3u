@@ -1,21 +1,53 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="Football", AC Taipei (W) – Hualien (W) | YouTube Live #1
-https://www.youtube.com/watch?v=XMGSYbB_MCQ
-#EXTINF:-1 tvg-logo="" group-title="Football", Kawasaki Frontale – Kashiwa Reysol | YouTube Live #1
-https://www.youtube.com/watch?v=oZGkAHujA_Y
-#EXTINF:-1 tvg-logo="" group-title="Football", Taichung Blue (W) – Kaohsiung (W) | YouTube Live #1
-https://www.youtube.com/watch?v=KrFZ98FbJGU
 #EXTINF:-1 tvg-logo="" group-title="Football", Abahani – Mohammedan | YouTube Live #1
 https://www.youtube.com/watch?v=9o_hkQzgxEY
-#EXTINF:-1 tvg-logo="" group-title="Football", City Club – Dhaka Wanderers Club | YouTube Live #1
-https://www.youtube.com/watch?v=hXkinbVlPJY
 #EXTINF:-1 tvg-logo="" group-title="Football", Melbourne City – Melbourne Victory | Stream #1
 #EXTVLCOPT:http-referrer=https://emb.tvp77.xyz/
 #EXTVLCOPT:http-origin=https://emb.tvp77.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a123.azplay59.me/hls/streama269484/index.m3u8?cst=502badb116b9c8c82556a1708cc3af9f|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama269484/index.m3u8?cst=e954136f42b33d69c740c4a073725cae|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="" group-title="Football", Melbourne City – Melbourne Victory | Stream #2
 #EXTVLCOPT:http-referrer=https://emb.tvp77.xyz/
 #EXTVLCOPT:http-origin=https://emb.tvp77.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a123.azplay59.me/hls/streama271192/index.m3u8?cst=8ba253e9fd83b86993f8100188c09b3f|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama271192/index.m3u8?cst=79a7e4b3ebf6f70569493d1ca4d167a3|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Taichung Sakura (W) – Hang Yuan (W) | YouTube Live #1
+https://www.youtube.com/watch?v=PkUEo7NIXT0
+#EXTINF:-1 tvg-logo="" group-title="Football", Myawady – Dagon | YouTube Live #1
+https://www.youtube.com/watch?v=AGMuYbTMOoM
+#EXTINF:-1 tvg-logo="" group-title="Football", Ayeyawady United – Sagaing United | YouTube Live #1
+https://www.youtube.com/watch?v=mZvNLC5xcWc
+#EXTINF:-1 tvg-logo="" group-title="Football", Thitsar Arman – Yangon City | YouTube Live #1
+https://www.youtube.com/watch?v=AqxOWzZkxgw
+#EXTINF:-1 tvg-logo="" group-title="Football", Araz-Naxcivan – Shamakhi | YouTube Live #1
+https://www.youtube.com/watch?v=TGj0VL3DfhM
+#EXTINF:-1 tvg-logo="" group-title="Football", Araz-Naxcivan – Shamakhi | Stream #2
+#EXTVLCOPT:http-referrer=https://emb.tvp77.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp77.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama272439/index.m3u8?cst=b1df3bc4ff99f2ae219b8c06041ffde9|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Konyaspor – Eyupspor | Stream #1
+#EXTVLCOPT:http-referrer=https://emb.tvp77.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp77.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama271772/index.m3u8?cst=e79cd2d12d684e07350187935c19e53e|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Konyaspor – Eyupspor | Stream #2
+#EXTVLCOPT:http-referrer=https://emb.tvp77.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp77.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama272528/index.m3u8?cst=e415da5f26e855b4b7bfe2caff96cac1|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Batman Petrolspor – Antalyaspor | Stream #1
+#EXTVLCOPT:http-referrer=https://emb.tvp77.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp77.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama271782/index.m3u8?cst=011bbfc045916ebfd2e2420fe83445a6|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Batman Petrolspor – Antalyaspor | Stream #2
+#EXTVLCOPT:http-referrer=https://emb.tvp77.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp77.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama271863/index.m3u8?cst=18be4439c0a891a8e4205c52f7003702|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Batman Petrolspor – Antalyaspor | Stream #3
+#EXTVLCOPT:http-referrer=https://emb.tvp77.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp77.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama272048/index.m3u8?cst=d54a3e4878af1c364dc349a31500d3f6|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
