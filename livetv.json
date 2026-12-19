@@ -1,167 +1,14 @@
 {
-  "last_updated": "Dec 19, 2026, 08:41 AM",
-  "event_count": 398,
+  "last_updated": "Dec 19, 2026, 10:37 AM",
+  "event_count": 395,
   "events": {
     "events": [
-      {
-        "title": "Vancouver – New England",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "vancouver-new-england",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 19, 2026, 08:00 AM",
-          "end_time_bst": "Dec 19, 2026, 11:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Vancouver",
-            "logo": null
-          },
-          "team_b": {
-            "name": "New England",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama269782/index.m3u8?cst=0bc274983bbc2818fc758a6558593bef",
-            "raw_link": "https://a123.azplay59.me/hls/streama269782/index.m3u8?cst=0bc274983bbc2818fc758a6558593bef|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp77.xyz/",
-              "Origin": "https://emb.tvp77.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama272684/index.m3u8?cst=06cc50f0fcc305a19e9c6b59029fa5f8",
-            "raw_link": "https://a123.azplay59.me/hls/streama272684/index.m3u8?cst=06cc50f0fcc305a19e9c6b59029fa5f8|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp77.xyz/",
-              "Origin": "https://emb.tvp77.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #3",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama271475/index.m3u8?cst=c38a56030c4c79e3637cfe709cc9d3aa",
-            "raw_link": "https://a123.azplay59.me/hls/streama271475/index.m3u8?cst=c38a56030c4c79e3637cfe709cc9d3aa|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp77.xyz/",
-              "Origin": "https://emb.tvp77.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #4",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama271797/index.m3u8?cst=eba09fb81408092a56164fe7388e8829",
-            "raw_link": "https://a123.azplay59.me/hls/streama271797/index.m3u8?cst=eba09fb81408092a56164fe7388e8829|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp77.xyz/",
-              "Origin": "https://emb.tvp77.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #5",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama272672/index.m3u8?cst=286eb29d9bc840f3addec4e4ab2cd842",
-            "raw_link": "https://a123.azplay59.me/hls/streama272672/index.m3u8?cst=286eb29d9bc840f3addec4e4ab2cd842|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp77.xyz/",
-              "Origin": "https://emb.tvp77.xyz"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Monterrey – America",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "monterrey-america",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 19, 2026, 08:00 AM",
-          "end_time_bst": "Dec 19, 2026, 11:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Monterrey",
-            "logo": null
-          },
-          "team_b": {
-            "name": "America",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama268972/index.m3u8?cst=6113f937b56a8cea947cb20eb6240ad3",
-            "raw_link": "https://a123.azplay59.me/hls/streama268972/index.m3u8?cst=6113f937b56a8cea947cb20eb6240ad3|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp77.xyz/",
-              "Origin": "https://emb.tvp77.xyz"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Valkyrie (W) – Taipei Bravo (W)",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "valkyrie-w-taipei-bravo-w",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 19, 2026, 08:00 AM",
-          "end_time_bst": "Dec 19, 2026, 11:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Valkyrie (W)",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Taipei Bravo (W)",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=fVvqQtuvlf4",
-            "raw_link": "https://www.youtube.com/watch?v=fVvqQtuvlf4|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
       {
         "title": "Wellington Phoenix – Auckland",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "wellington-phoenix-auckland",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -179,7 +26,41 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama272109/index.m3u8?cst=c1636c786351d258279799d92c94bafc",
+            "raw_link": "https://a123.azplay59.me/hls/streama272109/index.m3u8?cst=c1636c786351d258279799d92c94bafc|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp77.xyz/",
+              "Origin": "https://emb.tvp77.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama272616/index.m3u8?cst=c25221b5ebd1760b60122b6c6d73b014",
+            "raw_link": "https://a123.azplay59.me/hls/streama272616/index.m3u8?cst=c25221b5ebd1760b60122b6c6d73b014|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp77.xyz/",
+              "Origin": "https://emb.tvp77.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #3",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama272617/index.m3u8?cst=3549e0155929eab3b02d10bfb1ee416c",
+            "raw_link": "https://a123.azplay59.me/hls/streama272617/index.m3u8?cst=3549e0155929eab3b02d10bfb1ee416c|Referer=https://emb.tvp77.xyz/&Origin=https://emb.tvp77.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp77.xyz/",
+              "Origin": "https://emb.tvp77.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Melbourne City – Melbourne Victory",
@@ -4407,31 +4288,6 @@
         "channels": []
       },
       {
-        "title": "Roma – Juventus",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "roma-juventus",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 20, 2026, 01:45 AM",
-          "end_time_bst": "Dec 20, 2026, 04:45 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Roma",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Juventus",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Lommel – RAAL La Louviere",
         "sport": "Football",
         "sub_category": "Football",
@@ -4475,6 +4331,31 @@
           },
           "team_b": {
             "name": "Genk",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Roma – Juventus",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "roma-juventus",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 01:45 AM",
+          "end_time_bst": "Dec 20, 2026, 04:45 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Roma",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Juventus",
             "logo": null
           }
         },
