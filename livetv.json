@@ -1,39 +1,14 @@
 {
-  "last_updated": "Dec 20, 2026, 12:47 PM",
-  "event_count": 237,
+  "last_updated": "Dec 20, 2026, 02:40 PM",
+  "event_count": 236,
   "events": {
     "events": [
-      {
-        "title": "Sydney – Central Coast Mariners",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "sydney-central-coast-mariners",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 20, 2026, 12:00 PM",
-          "end_time_bst": "Dec 20, 2026, 03:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Sydney",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Central Coast Mariners",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
       {
         "title": "Adelaide United – Newcastle Jets",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "adelaide-united-newcastle-jets",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -51,7 +26,30 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama272109/index.m3u8?cst=0e689338e2c2f442b5a0f38725e75be3",
+            "raw_link": "https://a123.azplay59.me/hls/streama272109/index.m3u8?cst=0e689338e2c2f442b5a0f38725e75be3|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp84.xyz/",
+              "Origin": "https://emb.tvp84.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama272617/index.m3u8?cst=72061dc2708688061778bf05579410ee",
+            "raw_link": "https://a123.azplay59.me/hls/streama272617/index.m3u8?cst=72061dc2708688061778bf05579410ee|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp84.xyz/",
+              "Origin": "https://emb.tvp84.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "AmaZulu – Kruger United",
@@ -379,31 +377,6 @@
         "channels": []
       },
       {
-        "title": "Delhi – Churchill Brothers",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "delhi-churchill-brothers",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 20, 2026, 05:30 PM",
-          "end_time_bst": "Dec 20, 2026, 08:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Delhi",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Churchill Brothers",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Fiorentina – Bologna",
         "sport": "Football",
         "sub_category": "Football",
@@ -422,6 +395,31 @@
           },
           "team_b": {
             "name": "Bologna",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Delhi – Churchill Brothers",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "delhi-churchill-brothers",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 05:30 PM",
+          "end_time_bst": "Dec 20, 2026, 08:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Delhi",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Churchill Brothers",
             "logo": null
           }
         },
