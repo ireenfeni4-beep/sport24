@@ -1,56 +1,8 @@
 {
-  "last_updated": "Dec 20, 2026, 06:46 AM",
-  "event_count": 242,
+  "last_updated": "Dec 20, 2026, 08:38 AM",
+  "event_count": 241,
   "events": {
     "events": [
-      {
-        "title": "Once Caldas – America de Cali",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "once-caldas-america-de-cali",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 20, 2026, 05:00 AM",
-          "end_time_bst": "Dec 20, 2026, 08:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Once Caldas",
-            "logo": null
-          },
-          "team_b": {
-            "name": "America de Cali",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama271798/index.m3u8?cst=db81864af5341f3ff2dc4f008a610f23",
-            "raw_link": "https://a123.azplay59.me/hls/streama271798/index.m3u8?cst=db81864af5341f3ff2dc4f008a610f23|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp84.xyz/",
-              "Origin": "https://emb.tvp84.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama271799/index.m3u8?cst=d660418ca9317eccb47c49a1587ca9d2",
-            "raw_link": "https://a123.azplay59.me/hls/streama271799/index.m3u8?cst=d660418ca9317eccb47c49a1587ca9d2|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp84.xyz/",
-              "Origin": "https://emb.tvp84.xyz"
-            }
-          }
-        ]
-      },
       {
         "title": "Managua – Real Esteli",
         "sport": "Football",
@@ -80,8 +32,8 @@
         "title": "Inter FA – FAS",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "inter-fa-fas",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -105,8 +57,8 @@
         "title": "Wellington Phoenix – Brisbane Roar",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "wellington-phoenix-brisbane-roar",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -124,14 +76,48 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama272109/index.m3u8?cst=fabb248a21fbf4a8df393dfef75066b1",
+            "raw_link": "https://a123.azplay59.me/hls/streama272109/index.m3u8?cst=fabb248a21fbf4a8df393dfef75066b1|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp84.xyz/",
+              "Origin": "https://emb.tvp84.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama272616/index.m3u8?cst=6162823f5ba00b4a314e5edd2f546789",
+            "raw_link": "https://a123.azplay59.me/hls/streama272616/index.m3u8?cst=6162823f5ba00b4a314e5edd2f546789|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp84.xyz/",
+              "Origin": "https://emb.tvp84.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #3",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama272617/index.m3u8?cst=7ac97a4becee28ec068d8fc42d814be1",
+            "raw_link": "https://a123.azplay59.me/hls/streama272617/index.m3u8?cst=7ac97a4becee28ec068d8fc42d814be1|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp84.xyz/",
+              "Origin": "https://emb.tvp84.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Cartagines – Alajuelense",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "cartagines-alajuelense",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -927,6 +913,31 @@
         "channels": []
       },
       {
+        "title": "Rayo Vallecano – Malaga",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "rayo-vallecano-malaga",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 07:00 PM",
+          "end_time_bst": "Dec 20, 2026, 10:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Rayo Vallecano",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Malaga",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Colchester Utd – Fleetwood Town",
         "sport": "Football",
         "sub_category": "Football",
@@ -970,31 +981,6 @@
           },
           "team_b": {
             "name": "Hoffenheim",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Rayo Vallecano – Malaga",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "rayo-vallecano-malaga",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 20, 2026, 07:00 PM",
-          "end_time_bst": "Dec 20, 2026, 10:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Rayo Vallecano",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Malaga",
             "logo": null
           }
         },
@@ -1527,56 +1513,6 @@
         "channels": []
       },
       {
-        "title": "West Ham United – Birmingham City",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "west-ham-united-birmingham-city",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 20, 2026, 08:00 PM",
-          "end_time_bst": "Dec 20, 2026, 11:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "West Ham United",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Birmingham City",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Liverpool – Crystal Palace",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "liverpool-crystal-palace",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 20, 2026, 08:00 PM",
-          "end_time_bst": "Dec 20, 2026, 11:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Liverpool",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Crystal Palace",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Sunderland – Crystal Palace",
         "sport": "Football",
         "sub_category": "Football",
@@ -1645,6 +1581,56 @@
           },
           "team_b": {
             "name": "Ipswich Town",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "West Ham United – Birmingham City",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "west-ham-united-birmingham-city",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 08:00 PM",
+          "end_time_bst": "Dec 20, 2026, 11:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "West Ham United",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Birmingham City",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Liverpool – Crystal Palace",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "liverpool-crystal-palace",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 08:00 PM",
+          "end_time_bst": "Dec 20, 2026, 11:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Liverpool",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Crystal Palace",
             "logo": null
           }
         },
@@ -3052,6 +3038,56 @@
         "channels": []
       },
       {
+        "title": "Alaves – Elche",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "alaves-elche",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 11:30 PM",
+          "end_time_bst": "Dec 21, 2026, 02:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Alaves",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Elche",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Getafe – Levante",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "getafe-levante",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 20, 2026, 11:30 PM",
+          "end_time_bst": "Dec 21, 2026, 02:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Getafe",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Levante",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Union Saint-Gilloise – Brugge",
         "sport": "Football",
         "sub_category": "Football",
@@ -3120,56 +3156,6 @@
           },
           "team_b": {
             "name": "AEK",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Alaves – Elche",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "alaves-elche",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 20, 2026, 11:30 PM",
-          "end_time_bst": "Dec 21, 2026, 02:30 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Alaves",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Elche",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Getafe – Levante",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "getafe-levante",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 20, 2026, 11:30 PM",
-          "end_time_bst": "Dec 21, 2026, 02:30 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Getafe",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Levante",
             "logo": null
           }
         },
