@@ -1,34 +1,348 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="Football", Hanthawaddy United – ISPE | YouTube Live #1
-https://www.youtube.com/watch?v=lzJYNXKBqKk
-#EXTINF:-1 tvg-logo="" group-title="Football", Yadanarbon – Yangon United | YouTube Live #1
-https://www.youtube.com/watch?v=H-U99B8AK_8
-#EXTINF:-1 tvg-logo="" group-title="Football", Agstafa Junior – Kur-Araz | YouTube Live #1
-https://www.youtube.com/watch?v=WiU_HaXELMg
-#EXTINF:-1 tvg-logo="" group-title="Football", Marathon – Hypers | YouTube Live #1
-https://www.youtube.com/watch?v=QHkmsy5EEMo
-#EXTINF:-1 tvg-logo="" group-title="Football", Genclerbirligi – Corum | Stream #1
+#EXTINF:-1 tvg-logo="" group-title="Football", Zira – Turan Tovuz | YouTube Live #1
+https://www.youtube.com/watch?v=hQ7IhoiBGQM
+#EXTINF:-1 tvg-logo="" group-title="Football", Zira – Turan Tovuz | Stream #2
 #EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
 #EXTVLCOPT:http-origin=https://emb.tvp84.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a123.azplay59.me/hls/streama271772/index.m3u8?cst=ce9704f7d8776d008a80164cc680b903|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Genclerbirligi – Corum | Stream #2
+https://a123.azplay59.me/hls/streama272439/index.m3u8?cst=7146194e54c1d206fbd8735363b0bd86|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Vizela – Penafiel | Stream #1
 #EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
 #EXTVLCOPT:http-origin=https://emb.tvp84.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a123.azplay59.me/hls/streama272528/index.m3u8?cst=37d22c0883f716e8b20a382ebdf2728d|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Istanbulspor – Sivasspor | Stream #1
+https://a123.azplay59.me/hls/streama270509/index.m3u8?cst=ef48b186fa46f1c84f5c95451335db34|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Rayo Cantabria – Bergantinos | YouTube Live #1
+https://www.youtube.com/watch?v=dwAqNi6-mx8
+#EXTINF:-1 tvg-logo="" group-title="Football", Alcala Henares – Valladolid B | YouTube Live #1
+https://www.youtube.com/watch?v=UooohOYDTLA
+#EXTINF:-1 tvg-logo="" group-title="Football", Porto – Braga | Stream #1
 #EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
 #EXTVLCOPT:http-origin=https://emb.tvp84.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a123.azplay59.me/hls/streama271782/index.m3u8?cst=ee0957f3fde5d88f7b2ef47aafb6b49f|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Istanbulspor – Sivasspor | Stream #2
+https://a123.azplay59.me/hls/streama268990/index.m3u8?cst=8ed485f8c5d440f4e60ab06f52f14c07|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Valencia – Real Sociedad | YouTube Live #1
+https://www.youtube.com/watch?v=IugjJfCiYog
+#EXTINF:-1 tvg-logo="" group-title="Football", NEC – Den Haag | Stream #1
 #EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
 #EXTVLCOPT:http-origin=https://emb.tvp84.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a123.azplay59.me/hls/streama271863/index.m3u8?cst=4a9df44888bb050bf6903bd1ee5c289a|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Istanbulspor – Sivasspor | Stream #3
+https://a123.azplay59.me/hls/streama272067/index.m3u8?cst=b718a47a9b612e20f5e36d5fc87a0b49|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", NEC – Den Haag | Stream #2
 #EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
 #EXTVLCOPT:http-origin=https://emb.tvp84.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a123.azplay59.me/hls/streama272048/index.m3u8?cst=a71aab98f160b2e48ebc3436eba59ca7|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama272609/index.m3u8?cst=a52c38d1ae70f73dfc8ba85bc8fdaf16|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", PSV – Feyenoord | Stream #1
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama267960/index.m3u8?cst=fb36deeb14eb1682d19e78e9468428b4|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Twente – AZ | Stream #1
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama272061/index.m3u8?cst=2a74c8017cf6e3c5c74351e02f4fb861|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Delhi – Churchill Brothers | YouTube Live #1
+https://www.youtube.com/watch?v=2TbFVvvdzl8
+#EXTINF:-1 tvg-logo="" group-title="Football", Delhi – Churchill Brothers | YouTube Live #2
+https://www.youtube.com/watch?v=3yoSOoe2h3s
+#EXTINF:-1 tvg-logo="" group-title="Football", Delhi – Churchill Brothers | YouTube Live #3
+https://www.youtube.com/watch?v=MTG0nBl4shk
+#EXTINF:-1 tvg-logo="" group-title="Football", Delhi – Churchill Brothers | Stream #4
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama270016/index.m3u8?cst=1c10216e3104cc0fb893761631cf62dc|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Fiorentina – Bologna | Stream #1
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama270623/index.m3u8?cst=fc5299c6114039730f36107c36bbf309|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Fiorentina – Bologna | Stream #2
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama267935/index.m3u8?cst=b9404f767499e2970392c0dcbdffd4ea|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Fiorentina – Bologna | Stream #3
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama268995/index.m3u8?cst=53297623e7459ae4f495afa6fe489aaa|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Fiorentina – Bologna | Stream #4
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama270459/index.m3u8?cst=5220b1a7a82551a8c7006984e7c7d906|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Fiorentina – Bologna | Stream #5
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama270868/index.m3u8?cst=d55e4a47cfbc87124daea9d4d1ab1e67|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Fiorentina – Bologna | Stream #6
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama271149/index.m3u8?cst=df3e22c6d9610bc3263373332726efa7|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Fiorentina – Bologna | Stream #7
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama271150/index.m3u8?cst=e2148929f22a334a744df085538128c3|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Fiorentina – Bologna | Stream #8
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama271169/index.m3u8?cst=eeea03bed7f5f183a44df6b990a6fcaf|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Fiorentina – Bologna | Stream #9
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama271214/index.m3u8?cst=36ab318e7a672bd59141866e39fe8751|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Fiorentina – Bologna | Stream #10
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama271867/index.m3u8?cst=91d89e1f3f3bfe18d296cd6945ded453|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Fiorentina – Bologna | Stream #11
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama272066/index.m3u8?cst=5ec43470000b111f478c99f8987e9a04|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Fiorentina – Bologna | Stream #12
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama272224/index.m3u8?cst=d1e8c647dd60b40e63ec487c6a759ffa|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Fiorentina – Bologna | Stream #13
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama272612/index.m3u8?cst=314eea3ba046d0ac09aab64afc618dc1|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Fiorentina – Bologna | Stream #14
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama272735/index.m3u8?cst=b9bcc93a4c9c272491237c1982f0650c|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Dolomiti Bellunesi – Pergolettese | Stream #1
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama271376/index.m3u8?cst=72ee778f28fc9459a60a72a1ad28f643|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Desenzano Calvina – Cittadella | Stream #1
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama271199/index.m3u8?cst=e24b3233a485670c024bf27ce531ee0a|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Inter – Casarano | Stream #1
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama271203/index.m3u8?cst=b95a71c70de9f892c77ae5145e0b4c37|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Manchester City – Everton | YouTube Live #1
+https://www.youtube.com/watch?v=IKRjVmk6wUo
+#EXTINF:-1 tvg-logo="" group-title="Football", Manchester City – Everton | Stream #2
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama271105/index.m3u8?cst=2a4a41b1a9a819c8ac9de151d6db0b1d|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Manchester City – Everton | Stream #3
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama271822/index.m3u8?cst=d15ff5efd0facf5f000e87135ff0fecb|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Manchester City – Everton | Stream #4
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama270967/index.m3u8?cst=c905ca19f7220691ae6f0ccff96d480e|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Manchester City – Everton | Stream #5
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama271191/index.m3u8?cst=978a983d3217e5724fe89d8f3295083c|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Charlton Athletic – Arsenal | YouTube Live #1
+https://www.youtube.com/watch?v=taPGQsUwlyI
+#EXTINF:-1 tvg-logo="" group-title="Football", Charlton Athletic – Arsenal | Stream #2
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama271159/index.m3u8?cst=5c1b10cb9be8a9738c62930edac4596d|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Honved – Gyori ETO | Stream #1
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama269657/index.m3u8?cst=9533961975b52775f21f3be3cf9dd021|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Aberdeen – Celtic | Stream #1
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama270622/index.m3u8?cst=a7001dcdabb4b796aa1dd274779ab066|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Aberdeen – Celtic | Stream #2
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama271809/index.m3u8?cst=c91795997dcf9626e7fdf3f76a84df81|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Aberdeen – Celtic | Stream #3
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama272012/index.m3u8?cst=814ddd957c340b69d1a7668e6678c118|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Aberdeen – Celtic | Stream #4
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama269121/index.m3u8?cst=16c9afdc11457c7ab10be1d7ef32d304|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Aberdeen – Celtic | Stream #5
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama270167/index.m3u8?cst=9ee2fcc6765f8bffd4f876c51eee29c0|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Aberdeen – Celtic | Stream #6
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama270620/index.m3u8?cst=8f177b04f1835c537541c89540f3658b|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Aberdeen – Celtic | Stream #7
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama270624/index.m3u8?cst=a85ec405e7cd9d7102226158af6a4155|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Aberdeen – Celtic | Stream #8
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama270703/index.m3u8?cst=20bc052c7d3bbe619d13d28ebe8141db|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Aberdeen – Celtic | Stream #9
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama270960/index.m3u8?cst=344d50f65c7ab5c36e083943ee8178ed|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Aberdeen – Celtic | Stream #10
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama271029/index.m3u8?cst=e9b3b1105448f0f333b5941d554c0256|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Aberdeen – Celtic | Stream #11
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama271174/index.m3u8?cst=7aa8daea102d7e1608cbb60935728129|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Aberdeen – Celtic | Stream #12
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama271377/index.m3u8?cst=434260ec9ddb9e8ab1082ee0ddd30c72|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Aberdeen – Celtic | Stream #13
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama271615/index.m3u8?cst=2c0b8765f8be465273970d184c81e727|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Aberdeen – Celtic | Stream #14
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama271869/index.m3u8?cst=d34637c1199a7a5f948f7dd828750bef|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Aberdeen – Celtic | Stream #15
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama272731/index.m3u8?cst=0d2227032849c1244eddc3e640e43813|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Durham – Ipswich Town | YouTube Live #1
+https://www.youtube.com/watch?v=PBo9h3XsSsM
+#EXTINF:-1 tvg-logo="" group-title="Football", Eibar – UDG Tenerife | YouTube Live #1
+https://www.youtube.com/watch?v=stXI4-Wwc6U
+#EXTINF:-1 tvg-logo="" group-title="Football", Heidenheim – Braunschweig | Stream #1
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama271211/index.m3u8?cst=671408cef3f29335d40a0b3a1c1c9102|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Heidenheim – Braunschweig | Stream #2
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama271223/index.m3u8?cst=21d01df63d2591e705676d06925e45bf|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Heidenheim – Braunschweig | Stream #3
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama272485/index.m3u8?cst=00d23af7013cdc533e2665bb05e496b9|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Heidenheim – Braunschweig | Stream #4
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama272514/index.m3u8?cst=5c927d3373c8c2b9aa6fb7280c522142|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Heidenheim – Braunschweig | Stream #5
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama272745/index.m3u8?cst=6f9303f1d1c92f12add2089e265d8b69|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Hanover 96 – Kaiserslautern | Stream #1
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama272104/index.m3u8?cst=cb48c609c8b6101ceaf7bdada770d797|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Hanover 96 – Kaiserslautern | Stream #2
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama272548/index.m3u8?cst=5c4ca1cc378167ec84e02495753b56d6|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Hanover 96 – Kaiserslautern | Stream #3
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama270939/index.m3u8?cst=cd9f1481cd0979c44d742532499f2ac9|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Hanover 96 – Kaiserslautern | Stream #4
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama271164/index.m3u8?cst=da3bd0c695942fe18d949865f8e04321|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Hanover 96 – Kaiserslautern | Stream #5
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama271222/index.m3u8?cst=9338261eeada12f10b3c6ca22ee65272|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Hanover 96 – Kaiserslautern | Stream #6
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama272571/index.m3u8?cst=5925a975b7b4d33c683ec8f9d97f50b4|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Hanover 96 – Kaiserslautern | Stream #7
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama272572/index.m3u8?cst=2d2e974f18cbf73c216dbb9f07d753c4|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Hanover 96 – Kaiserslautern | Stream #8
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama272642/index.m3u8?cst=586c58bd5c1664fd3dc231301b378273|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Hanover 96 – Kaiserslautern | Stream #9
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama272745/index.m3u8?cst=3c183c853787c50f1f4216330d27826f|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Darmstadt – Greuther Fuerth | Stream #1
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama272520/index.m3u8?cst=4ea9b70a8c6bed1111415638728350d4|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Darmstadt – Greuther Fuerth | Stream #2
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama272521/index.m3u8?cst=fb0a713f21f539063f92076c4a27f733|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Stuttgart II – Saarbruecken | Stream #1
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama272277/index.m3u8?cst=917c818a92320d00b7c2403c52d7019e|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Sakaryaspor – Fethiyespor | Stream #1
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama271779/index.m3u8?cst=ff338339177d6b6bee681785009e4b77|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Panserraikos – Marko | Stream #1
+#EXTVLCOPT:http-referrer=https://emb.tvp84.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp84.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama271878/index.m3u8?cst=036e68b1e128d8942d73149e70f9fe3a|Referer=https://emb.tvp84.xyz/&Origin=https://emb.tvp84.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
