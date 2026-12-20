@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 20, 2026, 10:37 AM",
+  "last_updated": "Dec 20, 2026, 12:47 PM",
   "event_count": 237,
   "events": {
     "events": [
@@ -7,8 +7,8 @@
         "title": "Sydney – Central Coast Mariners",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "sydney-central-coast-mariners",
         "schedule": {
           "timezone": "BST (UTC+6)",
