@@ -1,45 +1,8 @@
 {
-  "last_updated": "Dec 21, 2026, 07:18 AM",
-  "event_count": 115,
+  "last_updated": "Dec 21, 2026, 08:51 AM",
+  "event_count": 114,
   "events": {
     "events": [
-      {
-        "title": "Municipal – Xelaju MC",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "municipal-xelaju-mc",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 21, 2026, 06:00 AM",
-          "end_time_bst": "Dec 21, 2026, 09:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Municipal",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Xelaju MC",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama271797/index.m3u8?cst=367a48ee199c41715eb7952e7a9eda5d",
-            "raw_link": "https://a123.azplay59.me/hls/streama271797/index.m3u8?cst=367a48ee199c41715eb7952e7a9eda5d|Referer=https://emb.tvp63.xyz/&Origin=https://emb.tvp63.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp63.xyz/",
-              "Origin": "https://emb.tvp63.xyz"
-            }
-          }
-        ]
-      },
       {
         "title": "Macarthur – Central Coast Mariners",
         "sport": "Football",
