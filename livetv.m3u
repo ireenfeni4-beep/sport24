@@ -1,1 +1,17 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="" group-title="Football", Macarthur – Central Coast Mariners | Stream #1
+#EXTVLCOPT:http-referrer=https://emb.tvp63.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp63.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama272616/index.m3u8?cst=4ae30c54fd60c8048212531a73c94b60|Referer=https://emb.tvp63.xyz/&Origin=https://emb.tvp63.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Macarthur – Central Coast Mariners | Stream #2
+#EXTVLCOPT:http-referrer=https://emb.tvp63.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp63.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama272617/index.m3u8?cst=98f3ee658c89bf3626d53b2be27b4209|Referer=https://emb.tvp63.xyz/&Origin=https://emb.tvp63.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Luang Prabang United – Savannakhet | YouTube Live #1
+https://www.youtube.com/watch?v=BR0_yQdQgOA
+#EXTINF:-1 tvg-logo="" group-title="Football", Army – Namtha United | YouTube Live #1
+https://www.youtube.com/watch?v=4qCsmKi0jWE
+#EXTINF:-1 tvg-logo="" group-title="Football", Ezra – Oudomxay Entremets | YouTube Live #1
+https://www.youtube.com/watch?v=mGGa2zz4PsI

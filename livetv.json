@@ -1,14 +1,14 @@
 {
-  "last_updated": "Dec 21, 2026, 01:17 PM",
-  "event_count": 118,
+  "last_updated": "Dec 21, 2026, 02:56 PM",
+  "event_count": 119,
   "events": {
     "events": [
       {
         "title": "Macarthur – Central Coast Mariners",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "macarthur-central-coast-mariners",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -26,14 +26,37 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama272616/index.m3u8?cst=4ae30c54fd60c8048212531a73c94b60",
+            "raw_link": "https://a123.azplay59.me/hls/streama272616/index.m3u8?cst=4ae30c54fd60c8048212531a73c94b60|Referer=https://emb.tvp63.xyz/&Origin=https://emb.tvp63.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp63.xyz/",
+              "Origin": "https://emb.tvp63.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama272617/index.m3u8?cst=98f3ee658c89bf3626d53b2be27b4209",
+            "raw_link": "https://a123.azplay59.me/hls/streama272617/index.m3u8?cst=98f3ee658c89bf3626d53b2be27b4209|Referer=https://emb.tvp63.xyz/&Origin=https://emb.tvp63.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp63.xyz/",
+              "Origin": "https://emb.tvp63.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Luang Prabang United – Savannakhet",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "luang-prabang-united-savannakhet",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -51,14 +74,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=BR0_yQdQgOA",
+            "raw_link": "https://www.youtube.com/watch?v=BR0_yQdQgOA|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Army – Namtha United",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "army-namtha-united",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -76,14 +109,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=4qCsmKi0jWE",
+            "raw_link": "https://www.youtube.com/watch?v=4qCsmKi0jWE|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Ezra – Oudomxay Entremets",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "ezra-oudomxay-entremets",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -101,7 +144,17 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=mGGa2zz4PsI",
+            "raw_link": "https://www.youtube.com/watch?v=mGGa2zz4PsI|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Chinland – Shan United",
@@ -2947,6 +3000,31 @@
           },
           "team_b": {
             "name": "FUS Rabat",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Western Sydney – Newcastle Jets",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "western-sydney-newcastle-jets",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 02:40 PM",
+          "end_time_bst": "Dec 26, 2026, 05:40 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Western Sydney",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Newcastle Jets",
             "logo": null
           }
         },
