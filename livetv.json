@@ -1,39 +1,14 @@
 {
-  "last_updated": "Dec 21, 2026, 04:42 AM",
-  "event_count": 116,
+  "last_updated": "Dec 21, 2026, 07:18 AM",
+  "event_count": 115,
   "events": {
     "events": [
-      {
-        "title": "Santa Clara – Vitoria",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "santa-clara-vitoria",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 21, 2026, 02:30 AM",
-          "end_time_bst": "Dec 21, 2026, 05:30 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Santa Clara",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Vitoria",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
       {
         "title": "Municipal – Xelaju MC",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "municipal-xelaju-mc",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -51,7 +26,19 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama271797/index.m3u8?cst=367a48ee199c41715eb7952e7a9eda5d",
+            "raw_link": "https://a123.azplay59.me/hls/streama271797/index.m3u8?cst=367a48ee199c41715eb7952e7a9eda5d|Referer=https://emb.tvp63.xyz/&Origin=https://emb.tvp63.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp63.xyz/",
+              "Origin": "https://emb.tvp63.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Macarthur – Central Coast Mariners",
@@ -329,31 +316,6 @@
         "channels": []
       },
       {
-        "title": "Al-Ittihad Jeddah – Al-Shabab Riyadh",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "al-ittihad-jeddah-al-shabab-riyadh",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 21, 2026, 11:00 PM",
-          "end_time_bst": "Dec 22, 2026, 02:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Al-Ittihad Jeddah",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Al-Shabab Riyadh",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Manisa – Sariyer",
         "sport": "Football",
         "sub_category": "Football",
@@ -372,6 +334,81 @@
           },
           "team_b": {
             "name": "Sariyer",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Trabzonspor – Kocaelispor",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "trabzonspor-kocaelispor",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 21, 2026, 11:00 PM",
+          "end_time_bst": "Dec 22, 2026, 02:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Trabzonspor",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Kocaelispor",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "HamKam – Kongsvinger",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "hamkam-kongsvinger",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 21, 2026, 11:00 PM",
+          "end_time_bst": "Dec 22, 2026, 02:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "HamKam",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Kongsvinger",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Al-Ittihad Jeddah – Al-Shabab Riyadh",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "al-ittihad-jeddah-al-shabab-riyadh",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 21, 2026, 11:00 PM",
+          "end_time_bst": "Dec 22, 2026, 02:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Al-Ittihad Jeddah",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Al-Shabab Riyadh",
             "logo": null
           }
         },
@@ -447,56 +484,6 @@
           },
           "team_b": {
             "name": "Pafos",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Trabzonspor – Kocaelispor",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "trabzonspor-kocaelispor",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 21, 2026, 11:00 PM",
-          "end_time_bst": "Dec 22, 2026, 02:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Trabzonspor",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Kocaelispor",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "HamKam – Kongsvinger",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "hamkam-kongsvinger",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 21, 2026, 11:00 PM",
-          "end_time_bst": "Dec 22, 2026, 02:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "HamKam",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Kongsvinger",
             "logo": null
           }
         },
