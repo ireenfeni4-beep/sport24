@@ -1,6 +1,6 @@
 {
-  "last_updated": "Dec 21, 2026, 08:51 AM",
-  "event_count": 114,
+  "last_updated": "Dec 21, 2026, 10:57 AM",
+  "event_count": 115,
   "events": {
     "events": [
       {
@@ -22,6 +22,31 @@
           },
           "team_b": {
             "name": "Central Coast Mariners",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Chinland – Shan United",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "chinland-shan-united",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 21, 2026, 03:30 PM",
+          "end_time_bst": "Dec 21, 2026, 06:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Chinland",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Shan United",
             "logo": null
           }
         },
