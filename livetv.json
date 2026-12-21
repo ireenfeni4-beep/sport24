@@ -1,159 +1,8 @@
 {
-  "last_updated": "Dec 21, 2026, 04:50 PM",
-  "event_count": 115,
+  "last_updated": "Dec 21, 2026, 06:54 PM",
+  "event_count": 116,
   "events": {
     "events": [
-      {
-        "title": "Chinland – Shan United",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "chinland-shan-united",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 21, 2026, 03:30 PM",
-          "end_time_bst": "Dec 21, 2026, 06:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Chinland",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Shan United",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=tK1BSd4wC50",
-            "raw_link": "https://www.youtube.com/watch?v=tK1BSd4wC50|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Semkir – Seki",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "semkir-seki",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 21, 2026, 04:00 PM",
-          "end_time_bst": "Dec 21, 2026, 07:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Semkir",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Seki",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=uITGHgJut7A",
-            "raw_link": "https://www.youtube.com/watch?v=uITGHgJut7A|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Dynamo – Agdash",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "dynamo-agdash",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 21, 2026, 04:00 PM",
-          "end_time_bst": "Dec 21, 2026, 07:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Dynamo",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Agdash",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=pXZYo_GdFN4",
-            "raw_link": "https://www.youtube.com/watch?v=pXZYo_GdFN4|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Imisli – Sabah",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "imisli-sabah",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 21, 2026, 04:30 PM",
-          "end_time_bst": "Dec 21, 2026, 07:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Imisli",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Sabah",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=2T8Cu3RvQPo",
-            "raw_link": "https://www.youtube.com/watch?v=2T8Cu3RvQPo|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama272439/index.m3u8?cst=fdb70c91c0c15b123894803794fd6e43",
-            "raw_link": "https://a123.azplay59.me/hls/streama272439/index.m3u8?cst=fdb70c91c0c15b123894803794fd6e43|Referer=https://emb.tvp63.xyz/&Origin=https://emb.tvp63.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp63.xyz/",
-              "Origin": "https://emb.tvp63.xyz"
-            }
-          }
-        ]
-      },
       {
         "title": "Garhwal United (W) – Nita FA (W)",
         "sport": "Football",
@@ -1830,6 +1679,31 @@
         "channels": []
       },
       {
+        "title": "Al Tadamun Buri – Al-Shabab Manama",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "al-tadamun-buri-al-shabab-manama",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 23, 2026, 10:00 PM",
+          "end_time_bst": "Dec 24, 2026, 01:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Al Tadamun Buri",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Al-Shabab Manama",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "PAOK – AEL",
         "sport": "Football",
         "sub_category": "Football",
@@ -2923,6 +2797,106 @@
           },
           "team_b": {
             "name": "Newcastle Jets",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Aston Villa – Leeds Utd",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "aston-villa-leeds-utd",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 06:30 PM",
+          "end_time_bst": "Dec 26, 2026, 09:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Aston Villa",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Leeds Utd",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Sheffield Utd – Middlesbrough",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "sheffield-utd-middlesbrough",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 06:30 PM",
+          "end_time_bst": "Dec 26, 2026, 09:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Sheffield Utd",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Middlesbrough",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Bolton Wanderers – Burnley",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "bolton-wanderers-burnley",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 06:30 PM",
+          "end_time_bst": "Dec 26, 2026, 09:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Bolton Wanderers",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Burnley",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Brugge – Charleroi",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "brugge-charleroi",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 06:30 PM",
+          "end_time_bst": "Dec 26, 2026, 09:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Brugge",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Charleroi",
             "logo": null
           }
         },
