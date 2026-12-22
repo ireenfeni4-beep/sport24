@@ -1,134 +1,14 @@
 {
-  "last_updated": "Dec 22, 2026, 04:45 PM",
+  "last_updated": "Dec 22, 2026, 06:52 PM",
   "event_count": 166,
   "events": {
     "events": [
       {
-        "title": "Brothers Union – Fortis",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "brothers-union-fortis",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 22, 2026, 02:30 PM",
-          "end_time_bst": "Dec 22, 2026, 05:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Brothers Union",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Fortis",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Abahani – Rahmatganj",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "abahani-rahmatganj",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 22, 2026, 02:30 PM",
-          "end_time_bst": "Dec 22, 2026, 05:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Abahani",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Rahmatganj",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Difai Agsu – Sirvan",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "difai-agsu-sirvan",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 22, 2026, 04:00 PM",
-          "end_time_bst": "Dec 22, 2026, 07:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Difai Agsu",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Sirvan",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=ZCYinF85i9g",
-            "raw_link": "https://www.youtube.com/watch?v=ZCYinF85i9g|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Zangazur – Qaradag Lokbatan",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "zangazur-qaradag-lokbatan",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 22, 2026, 04:00 PM",
-          "end_time_bst": "Dec 22, 2026, 07:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Zangazur",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Qaradag Lokbatan",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=rfSJ0avymCo",
-            "raw_link": "https://www.youtube.com/watch?v=rfSJ0avymCo|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
         "title": "Bengaluru – Punjab",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "bengaluru-punjab",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -146,14 +26,42 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=68BKuJP5UNg",
+            "raw_link": "https://www.youtube.com/watch?v=68BKuJP5UNg|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          },
+          {
+            "channel_name": "YouTube Live #2",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=Sl77Z0TRZMA",
+            "raw_link": "https://www.youtube.com/watch?v=Sl77Z0TRZMA|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          },
+          {
+            "channel_name": "YouTube Live #3",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=t2G1WWatZ2U",
+            "raw_link": "https://www.youtube.com/watch?v=t2G1WWatZ2U|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Konyaspor – Umraniyespor",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "konyaspor-umraniyespor",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -171,7 +79,52 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama268669/index.m3u8?cst=3b8d1b197c72431d1568337eb17e7c71",
+            "raw_link": "https://a123.azplay59.me/hls/streama268669/index.m3u8?cst=3b8d1b197c72431d1568337eb17e7c71|Referer=https://emb.tvp88.xyz/&Origin=https://emb.tvp88.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp88.xyz/",
+              "Origin": "https://emb.tvp88.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama270966/index.m3u8?cst=f97cf9bc796a47d0c1fa1fdf7047dad3",
+            "raw_link": "https://a123.azplay59.me/hls/streama270966/index.m3u8?cst=f97cf9bc796a47d0c1fa1fdf7047dad3|Referer=https://emb.tvp88.xyz/&Origin=https://emb.tvp88.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp88.xyz/",
+              "Origin": "https://emb.tvp88.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #3",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama271862/index.m3u8?cst=d7d31bcbb2eee1362d8ebb2ca4908a99",
+            "raw_link": "https://a123.azplay59.me/hls/streama271862/index.m3u8?cst=d7d31bcbb2eee1362d8ebb2ca4908a99|Referer=https://emb.tvp88.xyz/&Origin=https://emb.tvp88.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp88.xyz/",
+              "Origin": "https://emb.tvp88.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #4",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama272804/index.m3u8?cst=da92d8c6e45f489f89bab19c3e13368c",
+            "raw_link": "https://a123.azplay59.me/hls/streama272804/index.m3u8?cst=da92d8c6e45f489f89bab19c3e13368c|Referer=https://emb.tvp88.xyz/&Origin=https://emb.tvp88.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp88.xyz/",
+              "Origin": "https://emb.tvp88.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Kasimpasa – Malatya Belediyespor",
@@ -449,31 +402,6 @@
         "channels": []
       },
       {
-        "title": "UD Leiria – Felgueiras",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "ud-leiria-felgueiras",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 23, 2026, 12:00 AM",
-          "end_time_bst": "Dec 23, 2026, 03:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "UD Leiria",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Felgueiras",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Ghazl El Mehalla – Al Mokawloon",
         "sport": "Football",
         "sub_category": "Football",
@@ -517,6 +445,31 @@
           },
           "team_b": {
             "name": "El Qanah",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "UD Leiria – Felgueiras",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "ud-leiria-felgueiras",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 23, 2026, 12:00 AM",
+          "end_time_bst": "Dec 23, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "UD Leiria",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Felgueiras",
             "logo": null
           }
         },
@@ -4167,6 +4120,106 @@
           },
           "team_b": {
             "name": "Auckland",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Chaves – Torreense",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "chaves-torreense",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 27, 2026, 05:00 PM",
+          "end_time_bst": "Dec 27, 2026, 08:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Chaves",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Torreense",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Modena – Palermo",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "modena-palermo",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 27, 2026, 05:30 PM",
+          "end_time_bst": "Dec 27, 2026, 08:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Modena",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Palermo",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Hearts – Hibernian",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "hearts-hibernian",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 27, 2026, 06:00 PM",
+          "end_time_bst": "Dec 27, 2026, 09:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Hearts",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Hibernian",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Anderlecht – Sint-Truidense",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "anderlecht-sint-truidense",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 27, 2026, 06:30 PM",
+          "end_time_bst": "Dec 27, 2026, 09:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Anderlecht",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Sint-Truidense",
             "logo": null
           }
         },
