@@ -1,6 +1,6 @@
 {
-  "last_updated": "Dec 22, 2026, 10:48 AM",
-  "event_count": 157,
+  "last_updated": "Dec 22, 2026, 12:57 PM",
+  "event_count": 158,
   "events": {
     "events": [
       {
@@ -3922,6 +3922,31 @@
           },
           "team_b": {
             "name": "Sydney",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Adelaide United – Central Coast Mariners",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "adelaide-united-central-coast-mariners",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 27, 2026, 11:50 AM",
+          "end_time_bst": "Dec 27, 2026, 02:50 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Adelaide United",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Central Coast Mariners",
             "logo": null
           }
         },
