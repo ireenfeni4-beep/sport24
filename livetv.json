@@ -1,194 +1,14 @@
 {
-  "last_updated": "Dec 22, 2026, 04:37 AM",
+  "last_updated": "Dec 22, 2026, 06:55 AM",
   "event_count": 156,
   "events": {
     "events": [
       {
-        "title": "Famalicao – Porto",
+        "title": "CONCACAF Champions Cup Draw",
         "sport": "Football",
         "sub_category": "Football",
         "status": "LIVE",
         "is_hot": true,
-        "slug": "famalicao-porto",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 22, 2026, 02:45 AM",
-          "end_time_bst": "Dec 22, 2026, 05:45 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Famalicao",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Porto",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama270986/index.m3u8?cst=0c1ffa9a9a03fd460eafa477eb13e0ef",
-            "raw_link": "https://a123.azplay59.me/hls/streama270986/index.m3u8?cst=0c1ffa9a9a03fd460eafa477eb13e0ef|Referer=https://emb.tvp88.xyz/&Origin=https://emb.tvp88.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp88.xyz/",
-              "Origin": "https://emb.tvp88.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama268142/index.m3u8?cst=abfcbe7be7d3f68327771b7135fd72b8",
-            "raw_link": "https://a123.azplay59.me/hls/streama268142/index.m3u8?cst=abfcbe7be7d3f68327771b7135fd72b8|Referer=https://emb.tvp88.xyz/&Origin=https://emb.tvp88.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp88.xyz/",
-              "Origin": "https://emb.tvp88.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #3",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama270968/index.m3u8?cst=0e14d6aac1c4b3bf5bb8d22cc3ab0dac",
-            "raw_link": "https://a123.azplay59.me/hls/streama270968/index.m3u8?cst=0e14d6aac1c4b3bf5bb8d22cc3ab0dac|Referer=https://emb.tvp88.xyz/&Origin=https://emb.tvp88.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp88.xyz/",
-              "Origin": "https://emb.tvp88.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #4",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama270969/index.m3u8?cst=97022388eebc3d622314bba35de50969",
-            "raw_link": "https://a123.azplay59.me/hls/streama270969/index.m3u8?cst=97022388eebc3d622314bba35de50969|Referer=https://emb.tvp88.xyz/&Origin=https://emb.tvp88.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp88.xyz/",
-              "Origin": "https://emb.tvp88.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #5",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama271016/index.m3u8?cst=6084449637fb3570ad7a59980a227f4e",
-            "raw_link": "https://a123.azplay59.me/hls/streama271016/index.m3u8?cst=6084449637fb3570ad7a59980a227f4e|Referer=https://emb.tvp88.xyz/&Origin=https://emb.tvp88.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp88.xyz/",
-              "Origin": "https://emb.tvp88.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #6",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama271192/index.m3u8?cst=82ce7ed3ad52a5c6e70ae04fbee6a0c3",
-            "raw_link": "https://a123.azplay59.me/hls/streama271192/index.m3u8?cst=82ce7ed3ad52a5c6e70ae04fbee6a0c3|Referer=https://emb.tvp88.xyz/&Origin=https://emb.tvp88.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp88.xyz/",
-              "Origin": "https://emb.tvp88.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #7",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama271213/index.m3u8?cst=e0b02be70dcde894efab4b410a157be3",
-            "raw_link": "https://a123.azplay59.me/hls/streama271213/index.m3u8?cst=e0b02be70dcde894efab4b410a157be3|Referer=https://emb.tvp88.xyz/&Origin=https://emb.tvp88.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp88.xyz/",
-              "Origin": "https://emb.tvp88.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #8",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama271772/index.m3u8?cst=a4a89e7e1ed7cbe43b51a4c6221856a9",
-            "raw_link": "https://a123.azplay59.me/hls/streama271772/index.m3u8?cst=a4a89e7e1ed7cbe43b51a4c6221856a9|Referer=https://emb.tvp88.xyz/&Origin=https://emb.tvp88.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp88.xyz/",
-              "Origin": "https://emb.tvp88.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #9",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama271920/index.m3u8?cst=1b5cf6810d63e4bcfb09df26364a23ff",
-            "raw_link": "https://a123.azplay59.me/hls/streama271920/index.m3u8?cst=1b5cf6810d63e4bcfb09df26364a23ff|Referer=https://emb.tvp88.xyz/&Origin=https://emb.tvp88.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp88.xyz/",
-              "Origin": "https://emb.tvp88.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #10",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama272066/index.m3u8?cst=8243a9b73cfc92cef1009d6365ccbbde",
-            "raw_link": "https://a123.azplay59.me/hls/streama272066/index.m3u8?cst=8243a9b73cfc92cef1009d6365ccbbde|Referer=https://emb.tvp88.xyz/&Origin=https://emb.tvp88.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp88.xyz/",
-              "Origin": "https://emb.tvp88.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #11",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama272096/index.m3u8?cst=f10e5e922f5eebcb2cfebadb3ec33db4",
-            "raw_link": "https://a123.azplay59.me/hls/streama272096/index.m3u8?cst=f10e5e922f5eebcb2cfebadb3ec33db4|Referer=https://emb.tvp88.xyz/&Origin=https://emb.tvp88.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp88.xyz/",
-              "Origin": "https://emb.tvp88.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #12",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama272138/index.m3u8?cst=872d273b233e701fbcc00615ed8cc46b",
-            "raw_link": "https://a123.azplay59.me/hls/streama272138/index.m3u8?cst=872d273b233e701fbcc00615ed8cc46b|Referer=https://emb.tvp88.xyz/&Origin=https://emb.tvp88.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp88.xyz/",
-              "Origin": "https://emb.tvp88.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #13",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama272421/index.m3u8?cst=8813d132b93a8e774f89fe75ab566492",
-            "raw_link": "https://a123.azplay59.me/hls/streama272421/index.m3u8?cst=8813d132b93a8e774f89fe75ab566492|Referer=https://emb.tvp88.xyz/&Origin=https://emb.tvp88.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp88.xyz/",
-              "Origin": "https://emb.tvp88.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #14",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama272804/index.m3u8?cst=1def0d301fdd79e8dbd7490daae1c9e9",
-            "raw_link": "https://a123.azplay59.me/hls/streama272804/index.m3u8?cst=1def0d301fdd79e8dbd7490daae1c9e9|Referer=https://emb.tvp88.xyz/&Origin=https://emb.tvp88.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp88.xyz/",
-              "Origin": "https://emb.tvp88.xyz"
-            }
-          }
-        ]
-      },
-      {
-        "title": "CONCACAF Champions Cup Draw",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
         "slug": "concacaf-champions-cup-draw",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -206,7 +26,17 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=gD2jOCCtON0",
+            "raw_link": "https://www.youtube.com/watch?v=gD2jOCCtON0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Brothers Union – Fortis",
@@ -2027,6 +1857,31 @@
           },
           "team_b": {
             "name": "Sebat Genclikspor",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Bouri – Bahrain SC",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "bouri-bahrain-sc",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 24, 2026, 10:00 PM",
+          "end_time_bst": "Dec 25, 2026, 01:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Bouri",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Bahrain SC",
             "logo": null
           }
         },
