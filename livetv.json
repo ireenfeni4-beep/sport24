@@ -1,43 +1,8 @@
 {
-  "last_updated": "Dec 22, 2026, 06:55 AM",
+  "last_updated": "Dec 22, 2026, 08:49 AM",
   "event_count": 156,
   "events": {
     "events": [
-      {
-        "title": "CONCACAF Champions Cup Draw",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "concacaf-champions-cup-draw",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 22, 2026, 06:00 AM",
-          "end_time_bst": "Dec 22, 2026, 09:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "CONCACAF Champions Cup Draw",
-            "logo": null
-          },
-          "team_b": {
-            "name": "CONCACAF Champions Cup Draw",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=gD2jOCCtON0",
-            "raw_link": "https://www.youtube.com/watch?v=gD2jOCCtON0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
       {
         "title": "Brothers Union – Fortis",
         "sport": "Football",
@@ -439,56 +404,6 @@
         "channels": []
       },
       {
-        "title": "Ghazl El Mehalla – Al Mokawloon",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "ghazl-el-mehalla-al-mokawloon",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 23, 2026, 12:00 AM",
-          "end_time_bst": "Dec 23, 2026, 03:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Ghazl El Mehalla",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Al Mokawloon",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "National Bank – El Qanah",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "national-bank-el-qanah",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 23, 2026, 12:00 AM",
-          "end_time_bst": "Dec 23, 2026, 03:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "National Bank",
-            "logo": null
-          },
-          "team_b": {
-            "name": "El Qanah",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Porto B – Sporting B",
         "sport": "Football",
         "sub_category": "Football",
@@ -532,6 +447,56 @@
           },
           "team_b": {
             "name": "Felgueiras",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Ghazl El Mehalla – Al Mokawloon",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "ghazl-el-mehalla-al-mokawloon",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 23, 2026, 12:00 AM",
+          "end_time_bst": "Dec 23, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Ghazl El Mehalla",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Al Mokawloon",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "National Bank – El Qanah",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "national-bank-el-qanah",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 23, 2026, 12:00 AM",
+          "end_time_bst": "Dec 23, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "National Bank",
+            "logo": null
+          },
+          "team_b": {
+            "name": "El Qanah",
             "logo": null
           }
         },
@@ -1882,6 +1847,31 @@
           },
           "team_b": {
             "name": "Bahrain SC",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Qalali – Al-Budaiya",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "qalali-al-budaiya",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 24, 2026, 10:00 PM",
+          "end_time_bst": "Dec 25, 2026, 01:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Qalali",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Al-Budaiya",
             "logo": null
           }
         },
