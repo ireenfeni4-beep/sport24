@@ -1,14 +1,14 @@
 {
-  "last_updated": "Dec 22, 2026, 12:57 PM",
-  "event_count": 158,
+  "last_updated": "Dec 22, 2026, 02:52 PM",
+  "event_count": 161,
   "events": {
     "events": [
       {
         "title": "Brothers Union – Fortis",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "brothers-union-fortis",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -26,14 +26,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=EMhIeG6XTFs",
+            "raw_link": "https://www.youtube.com/watch?v=EMhIeG6XTFs|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Abahani – Rahmatganj",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "abahani-rahmatganj",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -51,7 +61,52 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=FHAB-fSG-II",
+            "raw_link": "https://www.youtube.com/watch?v=FHAB-fSG-II|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Fakirerpool – Chattogram",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "fakirerpool-chattogram",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 22, 2026, 02:30 PM",
+          "end_time_bst": "Dec 22, 2026, 05:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Fakirerpool",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Chattogram",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=qYxEHInx0B0",
+            "raw_link": "https://www.youtube.com/watch?v=qYxEHInx0B0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Difai Agsu – Sirvan",
@@ -1872,6 +1927,31 @@
           },
           "team_b": {
             "name": "Al-Budaiya",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Al-Ittihad – Isa Town",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "al-ittihad-isa-town",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 24, 2026, 10:00 PM",
+          "end_time_bst": "Dec 25, 2026, 01:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Al-Ittihad",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Isa Town",
             "logo": null
           }
         },
@@ -3947,6 +4027,31 @@
           },
           "team_b": {
             "name": "Central Coast Mariners",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Melbourne City – Auckland",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "melbourne-city-auckland",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 27, 2026, 01:00 PM",
+          "end_time_bst": "Dec 27, 2026, 04:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Melbourne City",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Auckland",
             "logo": null
           }
         },
