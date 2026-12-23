@@ -1,6 +1,6 @@
 {
-  "last_updated": "Dec 23, 2026, 12:57 PM",
-  "event_count": 174,
+  "last_updated": "Dec 23, 2026, 02:51 PM",
+  "event_count": 176,
   "events": {
     "events": [
       {
@@ -347,6 +347,31 @@
           },
           "team_b": {
             "name": "El Gouna",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Khankendi – Simal",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "khankendi-simal",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 23, 2026, 09:00 PM",
+          "end_time_bst": "Dec 24, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Khankendi",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Simal",
             "logo": null
           }
         },
@@ -4347,6 +4372,31 @@
           },
           "team_b": {
             "name": "Canberra United",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Sydney – Macarthur",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "sydney-macarthur",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 28, 2026, 02:00 PM",
+          "end_time_bst": "Dec 28, 2026, 05:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Sydney",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Macarthur",
             "logo": null
           }
         },
