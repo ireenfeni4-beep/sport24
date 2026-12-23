@@ -1,151 +1,8 @@
 {
-  "last_updated": "Dec 23, 2026, 06:52 PM",
-  "event_count": 183,
+  "last_updated": "Dec 23, 2026, 08:50 PM",
+  "event_count": 180,
   "events": {
     "events": [
-      {
-        "title": "Mes Shahr Babak – Esteghlal Khuzestan",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "mes-shahr-babak-esteghlal-khuzestan",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 23, 2026, 05:30 PM",
-          "end_time_bst": "Dec 23, 2026, 08:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Mes Shahr Babak",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Esteghlal Khuzestan",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=DxDO0PH7-7Y",
-            "raw_link": "https://www.youtube.com/watch?v=DxDO0PH7-7Y|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Malavan – Esteghlal Tehran",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "malavan-esteghlal-tehran",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 23, 2026, 05:45 PM",
-          "end_time_bst": "Dec 23, 2026, 08:45 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Malavan",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Esteghlal Tehran",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=oGDTAEBNRG4",
-            "raw_link": "https://www.youtube.com/watch?v=oGDTAEBNRG4|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Sivasspor – Samsunspor",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "sivasspor-samsunspor",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 23, 2026, 06:00 PM",
-          "end_time_bst": "Dec 23, 2026, 09:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Sivasspor",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Samsunspor",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama268669/index.m3u8?cst=8943004527a5edabd442521b17d0a79b",
-            "raw_link": "https://a123.azplay59.me/hls/streama268669/index.m3u8?cst=8943004527a5edabd442521b17d0a79b|Referer=https://emb.tvp74.xyz/&Origin=https://emb.tvp74.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp74.xyz/",
-              "Origin": "https://emb.tvp74.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama271862/index.m3u8?cst=50519d5652c6f617a2a1c2ce87b6a6bf",
-            "raw_link": "https://a123.azplay59.me/hls/streama271862/index.m3u8?cst=50519d5652c6f617a2a1c2ce87b6a6bf|Referer=https://emb.tvp74.xyz/&Origin=https://emb.tvp74.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp74.xyz/",
-              "Origin": "https://emb.tvp74.xyz"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Persib Bandung – Bhayangkara",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "persib-bandung-bhayangkara",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 23, 2026, 06:00 PM",
-          "end_time_bst": "Dec 23, 2026, 09:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Persib Bandung",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Bhayangkara",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
       {
         "title": "Kalba – Bani Yas",
         "sport": "Football",
@@ -169,7 +26,17 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=YLJ-Bt5rHdg",
+            "raw_link": "https://www.youtube.com/watch?v=YLJ-Bt5rHdg|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Hatta – United",
@@ -190,31 +57,6 @@
           },
           "team_b": {
             "name": "United",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Aris – Niki Volou",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "aris-niki-volou",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 23, 2026, 07:00 PM",
-          "end_time_bst": "Dec 23, 2026, 10:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Aris",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Niki Volou",
             "logo": null
           }
         },
@@ -248,8 +90,8 @@
           {
             "channel_name": "Stream #1",
             "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama268668/index.m3u8?cst=c9f5bef64874b393c204dc877e135fc1",
-            "raw_link": "https://a123.azplay59.me/hls/streama268668/index.m3u8?cst=c9f5bef64874b393c204dc877e135fc1|Referer=https://emb.tvp74.xyz/&Origin=https://emb.tvp74.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "url": "https://a123.azplay59.me/hls/streama268668/index.m3u8?cst=ff5a96d86758cc332e60c0862eaec32f",
+            "raw_link": "https://a123.azplay59.me/hls/streama268668/index.m3u8?cst=ff5a96d86758cc332e60c0862eaec32f|Referer=https://emb.tvp74.xyz/&Origin=https://emb.tvp74.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://emb.tvp74.xyz/",
@@ -259,8 +101,8 @@
           {
             "channel_name": "Stream #2",
             "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama272751/index.m3u8?cst=5163b8c46bc05e582e2d08c6bf254d02",
-            "raw_link": "https://a123.azplay59.me/hls/streama272751/index.m3u8?cst=5163b8c46bc05e582e2d08c6bf254d02|Referer=https://emb.tvp74.xyz/&Origin=https://emb.tvp74.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "url": "https://a123.azplay59.me/hls/streama272751/index.m3u8?cst=57c131d54987e2a4e65bf76fc95af35a",
+            "raw_link": "https://a123.azplay59.me/hls/streama272751/index.m3u8?cst=57c131d54987e2a4e65bf76fc95af35a|Referer=https://emb.tvp74.xyz/&Origin=https://emb.tvp74.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://emb.tvp74.xyz/",
@@ -268,6 +110,31 @@
             }
           }
         ]
+      },
+      {
+        "title": "Aris – Niki Volou",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "aris-niki-volou",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 23, 2026, 07:00 PM",
+          "end_time_bst": "Dec 23, 2026, 10:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Aris",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Niki Volou",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
       },
       {
         "title": "Al-Salt – Doqarah",
@@ -292,14 +159,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=eg_m7iU3VVg",
+            "raw_link": "https://www.youtube.com/watch?v=eg_m7iU3VVg|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Aluminium Arak – Tractor",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "aluminium-arak-tractor",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -317,14 +194,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=sXk6hBhL20c",
+            "raw_link": "https://www.youtube.com/watch?v=sXk6hBhL20c|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Fatih Karagumruk – Rizespor",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "fatih-karagumruk-rizespor",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -342,14 +229,37 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama268672/index.m3u8?cst=29f5e015890b67c59a0f475f91105bb8",
+            "raw_link": "https://a123.azplay59.me/hls/streama268672/index.m3u8?cst=29f5e015890b67c59a0f475f91105bb8|Referer=https://emb.tvp74.xyz/&Origin=https://emb.tvp74.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp74.xyz/",
+              "Origin": "https://emb.tvp74.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama271862/index.m3u8?cst=4c33eb2a88357aa00b9cf8dc11c51204",
+            "raw_link": "https://a123.azplay59.me/hls/streama271862/index.m3u8?cst=4c33eb2a88357aa00b9cf8dc11c51204|Referer=https://emb.tvp74.xyz/&Origin=https://emb.tvp74.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp74.xyz/",
+              "Origin": "https://emb.tvp74.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "OFI – Asteras",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "ofi-asteras",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -373,8 +283,8 @@
         "title": "Kifisia – Kalamata",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "kifisia-kalamata",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -398,8 +308,8 @@
         "title": "Al Masry – El Gouna",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "al-masry-el-gouna",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -423,8 +333,8 @@
         "title": "Khankendi – Simal",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "khankendi-simal",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -442,7 +352,17 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=YTHWGYVQ1yM",
+            "raw_link": "https://www.youtube.com/watch?v=YTHWGYVQ1yM|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Ajman – Al Wasl",
@@ -4638,6 +4558,31 @@
           },
           "team_b": {
             "name": "Macarthur",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "East Bengal (W) – Kickstart (W)",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "east-bengal-w-kickstart-w",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 28, 2026, 07:30 PM",
+          "end_time_bst": "Dec 28, 2026, 10:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "East Bengal (W)",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Kickstart (W)",
             "logo": null
           }
         },
