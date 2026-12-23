@@ -1,73 +1,14 @@
 {
-  "last_updated": "Dec 23, 2026, 04:46 PM",
-  "event_count": 177,
+  "last_updated": "Dec 23, 2026, 06:52 PM",
+  "event_count": 183,
   "events": {
     "events": [
-      {
-        "title": "Bandirmaspor – Genclerbirligi",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "bandirmaspor-genclerbirligi",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 23, 2026, 04:00 PM",
-          "end_time_bst": "Dec 23, 2026, 07:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Bandirmaspor",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Genclerbirligi",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama268668/index.m3u8?cst=d1eaa89e1b4de6bf8afd4265cc6e8089",
-            "raw_link": "https://a123.azplay59.me/hls/streama268668/index.m3u8?cst=d1eaa89e1b4de6bf8afd4265cc6e8089|Referer=https://emb.tvp74.xyz/&Origin=https://emb.tvp74.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp74.xyz/",
-              "Origin": "https://emb.tvp74.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama271862/index.m3u8?cst=8bd6ada12eb9dc51314382dfee53fbbe",
-            "raw_link": "https://a123.azplay59.me/hls/streama271862/index.m3u8?cst=8bd6ada12eb9dc51314382dfee53fbbe|Referer=https://emb.tvp74.xyz/&Origin=https://emb.tvp74.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp74.xyz/",
-              "Origin": "https://emb.tvp74.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #3",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama272751/index.m3u8?cst=2b001e99c06048a5ffdbf9cef75ef977",
-            "raw_link": "https://a123.azplay59.me/hls/streama272751/index.m3u8?cst=2b001e99c06048a5ffdbf9cef75ef977|Referer=https://emb.tvp74.xyz/&Origin=https://emb.tvp74.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp74.xyz/",
-              "Origin": "https://emb.tvp74.xyz"
-            }
-          }
-        ]
-      },
       {
         "title": "Mes Shahr Babak – Esteghlal Khuzestan",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "mes-shahr-babak-esteghlal-khuzestan",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -85,14 +26,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=DxDO0PH7-7Y",
+            "raw_link": "https://www.youtube.com/watch?v=DxDO0PH7-7Y|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Malavan – Esteghlal Tehran",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "malavan-esteghlal-tehran",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -110,14 +61,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=oGDTAEBNRG4",
+            "raw_link": "https://www.youtube.com/watch?v=oGDTAEBNRG4|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Sivasspor – Samsunspor",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "sivasspor-samsunspor",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -135,14 +96,62 @@
           }
         },
         "logo": null,
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama268669/index.m3u8?cst=8943004527a5edabd442521b17d0a79b",
+            "raw_link": "https://a123.azplay59.me/hls/streama268669/index.m3u8?cst=8943004527a5edabd442521b17d0a79b|Referer=https://emb.tvp74.xyz/&Origin=https://emb.tvp74.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp74.xyz/",
+              "Origin": "https://emb.tvp74.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama271862/index.m3u8?cst=50519d5652c6f617a2a1c2ce87b6a6bf",
+            "raw_link": "https://a123.azplay59.me/hls/streama271862/index.m3u8?cst=50519d5652c6f617a2a1c2ce87b6a6bf|Referer=https://emb.tvp74.xyz/&Origin=https://emb.tvp74.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp74.xyz/",
+              "Origin": "https://emb.tvp74.xyz"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Persib Bandung – Bhayangkara",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "persib-bandung-bhayangkara",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 23, 2026, 06:00 PM",
+          "end_time_bst": "Dec 23, 2026, 09:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Persib Bandung",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Bhayangkara",
+            "logo": null
+          }
+        },
+        "logo": null,
         "channels": []
       },
       {
         "title": "Kalba – Bani Yas",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "kalba-bani-yas",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -166,8 +175,8 @@
         "title": "Hatta – United",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "hatta-united",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -188,36 +197,11 @@
         "channels": []
       },
       {
-        "title": "BB Erzurumspor – Antalyaspor",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "bb-erzurumspor-antalyaspor",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 23, 2026, 07:00 PM",
-          "end_time_bst": "Dec 23, 2026, 10:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "BB Erzurumspor",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Antalyaspor",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Aris – Niki Volou",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "aris-niki-volou",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -238,11 +222,59 @@
         "channels": []
       },
       {
+        "title": "BB Erzurumspor – Antalyaspor",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "bb-erzurumspor-antalyaspor",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 23, 2026, 07:00 PM",
+          "end_time_bst": "Dec 23, 2026, 10:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "BB Erzurumspor",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Antalyaspor",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama268668/index.m3u8?cst=c9f5bef64874b393c204dc877e135fc1",
+            "raw_link": "https://a123.azplay59.me/hls/streama268668/index.m3u8?cst=c9f5bef64874b393c204dc877e135fc1|Referer=https://emb.tvp74.xyz/&Origin=https://emb.tvp74.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp74.xyz/",
+              "Origin": "https://emb.tvp74.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama272751/index.m3u8?cst=5163b8c46bc05e582e2d08c6bf254d02",
+            "raw_link": "https://a123.azplay59.me/hls/streama272751/index.m3u8?cst=5163b8c46bc05e582e2d08c6bf254d02|Referer=https://emb.tvp74.xyz/&Origin=https://emb.tvp74.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp74.xyz/",
+              "Origin": "https://emb.tvp74.xyz"
+            }
+          }
+        ]
+      },
+      {
         "title": "Al-Salt – Doqarah",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "al-salt-doqarah",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -756,6 +788,56 @@
           },
           "team_b": {
             "name": "Maghreb Tetouan",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Arbroath – Inverness",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "arbroath-inverness",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 24, 2026, 01:30 AM",
+          "end_time_bst": "Dec 24, 2026, 04:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Arbroath",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Inverness",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Ayr United – Greenock Morton",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "ayr-united-greenock-morton",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 24, 2026, 01:45 AM",
+          "end_time_bst": "Dec 24, 2026, 04:45 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Ayr United",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Greenock Morton",
             "logo": null
           }
         },
@@ -1831,6 +1913,106 @@
           },
           "team_b": {
             "name": "FUS Rabat",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Valkyrie (W) – AC Taipei (W)",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "valkyrie-w-ac-taipei-w",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 10:30 AM",
+          "end_time_bst": "Dec 26, 2026, 01:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Valkyrie (W)",
+            "logo": null
+          },
+          "team_b": {
+            "name": "AC Taipei (W)",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Hualien (W) – Kaohsiung (W)",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "hualien-w-kaohsiung-w",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 01:00 PM",
+          "end_time_bst": "Dec 26, 2026, 04:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Hualien (W)",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Kaohsiung (W)",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Taichung Sakura (W) – Taipei Bravo (W)",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "taichung-sakura-w-taipei-bravo-w",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 01:00 PM",
+          "end_time_bst": "Dec 26, 2026, 04:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Taichung Sakura (W)",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Taipei Bravo (W)",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Hang Yuan (W) – Taichung Blue (W)",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "hang-yuan-w-taichung-blue-w",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 01:30 PM",
+          "end_time_bst": "Dec 26, 2026, 04:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Hang Yuan (W)",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Taichung Blue (W)",
             "logo": null
           }
         },
