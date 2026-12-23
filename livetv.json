@@ -1,14 +1,14 @@
 {
-  "last_updated": "Dec 23, 2026, 02:51 PM",
-  "event_count": 176,
+  "last_updated": "Dec 23, 2026, 04:46 PM",
+  "event_count": 177,
   "events": {
     "events": [
       {
         "title": "Bandirmaspor – Genclerbirligi",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "bandirmaspor-genclerbirligi",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -26,7 +26,41 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama268668/index.m3u8?cst=d1eaa89e1b4de6bf8afd4265cc6e8089",
+            "raw_link": "https://a123.azplay59.me/hls/streama268668/index.m3u8?cst=d1eaa89e1b4de6bf8afd4265cc6e8089|Referer=https://emb.tvp74.xyz/&Origin=https://emb.tvp74.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp74.xyz/",
+              "Origin": "https://emb.tvp74.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama271862/index.m3u8?cst=8bd6ada12eb9dc51314382dfee53fbbe",
+            "raw_link": "https://a123.azplay59.me/hls/streama271862/index.m3u8?cst=8bd6ada12eb9dc51314382dfee53fbbe|Referer=https://emb.tvp74.xyz/&Origin=https://emb.tvp74.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp74.xyz/",
+              "Origin": "https://emb.tvp74.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #3",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama272751/index.m3u8?cst=2b001e99c06048a5ffdbf9cef75ef977",
+            "raw_link": "https://a123.azplay59.me/hls/streama272751/index.m3u8?cst=2b001e99c06048a5ffdbf9cef75ef977|Referer=https://emb.tvp74.xyz/&Origin=https://emb.tvp74.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp74.xyz/",
+              "Origin": "https://emb.tvp74.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Mes Shahr Babak – Esteghlal Khuzestan",
@@ -1372,6 +1406,31 @@
           },
           "team_b": {
             "name": "Bangladesh Police",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Mohammedan – Chattogram City",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "mohammedan-chattogram-city",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 25, 2026, 02:30 PM",
+          "end_time_bst": "Dec 25, 2026, 05:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Mohammedan",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Chattogram City",
             "logo": null
           }
         },
