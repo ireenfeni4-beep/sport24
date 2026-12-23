@@ -1,6 +1,6 @@
 {
-  "last_updated": "Dec 23, 2026, 10:50 AM",
-  "event_count": 173,
+  "last_updated": "Dec 23, 2026, 12:57 PM",
+  "event_count": 174,
   "events": {
     "events": [
       {
@@ -4322,6 +4322,31 @@
           },
           "team_b": {
             "name": "Portimonense",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Western Sydney – Canberra United",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "western-sydney-canberra-united",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 28, 2026, 12:00 PM",
+          "end_time_bst": "Dec 28, 2026, 03:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Western Sydney",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Canberra United",
             "logo": null
           }
         },
