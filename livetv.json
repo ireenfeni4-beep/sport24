@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 23, 2026, 06:55 AM",
+  "last_updated": "Dec 23, 2026, 08:46 AM",
   "event_count": 174,
   "events": {
     "events": [
@@ -7,8 +7,8 @@
         "title": "America – Monterrey",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "america-monterrey",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -26,7 +26,19 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama268972/index.m3u8?cst=4d437b0e37fa66e885fe4d6739f7c4e9",
+            "raw_link": "https://a123.azplay59.me/hls/streama268972/index.m3u8?cst=4d437b0e37fa66e885fe4d6739f7c4e9|Referer=https://emb.tvp74.xyz/&Origin=https://emb.tvp74.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp74.xyz/",
+              "Origin": "https://emb.tvp74.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Bandirmaspor – Genclerbirligi",
@@ -179,6 +191,31 @@
         "channels": []
       },
       {
+        "title": "BB Erzurumspor – Antalyaspor",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "bb-erzurumspor-antalyaspor",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 23, 2026, 07:00 PM",
+          "end_time_bst": "Dec 23, 2026, 10:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "BB Erzurumspor",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Antalyaspor",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Aris – Niki Volou",
         "sport": "Football",
         "sub_category": "Football",
@@ -222,31 +259,6 @@
           },
           "team_b": {
             "name": "Doqarah",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "BB Erzurumspor – Antalyaspor",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "bb-erzurumspor-antalyaspor",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 23, 2026, 07:00 PM",
-          "end_time_bst": "Dec 23, 2026, 10:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "BB Erzurumspor",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Antalyaspor",
             "logo": null
           }
         },
@@ -304,31 +316,6 @@
         "channels": []
       },
       {
-        "title": "OFI – Asteras",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "ofi-asteras",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 23, 2026, 09:00 PM",
-          "end_time_bst": "Dec 24, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "OFI",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Asteras",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Kifisia – Kalamata",
         "sport": "Football",
         "sub_category": "Football",
@@ -347,6 +334,31 @@
           },
           "team_b": {
             "name": "Kalamata",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "OFI – Asteras",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "ofi-asteras",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 23, 2026, 09:00 PM",
+          "end_time_bst": "Dec 24, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "OFI",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Asteras",
             "logo": null
           }
         },
@@ -404,6 +416,31 @@
         "channels": []
       },
       {
+        "title": "Alanyaspor – 1461 Trabzon",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "alanyaspor-1461-trabzon",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 23, 2026, 10:00 PM",
+          "end_time_bst": "Dec 24, 2026, 01:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Alanyaspor",
+            "logo": null
+          },
+          "team_b": {
+            "name": "1461 Trabzon",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Al-Hussein – Shabab Al-Ordon",
         "sport": "Football",
         "sub_category": "Football",
@@ -447,31 +484,6 @@
           },
           "team_b": {
             "name": "Widad Temara",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Alanyaspor – 1461 Trabzon",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "alanyaspor-1461-trabzon",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 23, 2026, 10:00 PM",
-          "end_time_bst": "Dec 24, 2026, 01:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Alanyaspor",
-            "logo": null
-          },
-          "team_b": {
-            "name": "1461 Trabzon",
             "logo": null
           }
         },
@@ -554,31 +566,6 @@
         "channels": []
       },
       {
-        "title": "Durban City – Chippa United",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "durban-city-chippa-united",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 23, 2026, 11:30 PM",
-          "end_time_bst": "Dec 24, 2026, 02:30 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Durban City",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Chippa United",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Galatasaray – Musspor",
         "sport": "Football",
         "sub_category": "Football",
@@ -604,6 +591,31 @@
         "channels": []
       },
       {
+        "title": "Durban City – Chippa United",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "durban-city-chippa-united",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 23, 2026, 11:30 PM",
+          "end_time_bst": "Dec 24, 2026, 02:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Durban City",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Chippa United",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Olympiacos – AEK",
         "sport": "Football",
         "sub_category": "Football",
@@ -622,6 +634,31 @@
           },
           "team_b": {
             "name": "AEK",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Portimonense – Lusitania",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "portimonense-lusitania",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 24, 2026, 12:00 AM",
+          "end_time_bst": "Dec 24, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Portimonense",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Lusitania",
             "logo": null
           }
         },
@@ -672,31 +709,6 @@
           },
           "team_b": {
             "name": "Pyramids",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Portimonense – Lusitania",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "portimonense-lusitania",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 24, 2026, 12:00 AM",
-          "end_time_bst": "Dec 24, 2026, 03:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Portimonense",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Lusitania",
             "logo": null
           }
         },
