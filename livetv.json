@@ -1,130 +1,8 @@
 {
-  "last_updated": "Dec 24, 2026, 02:38 AM",
-  "event_count": 162,
+  "last_updated": "Dec 24, 2026, 04:37 AM",
+  "event_count": 159,
   "events": {
     "events": [
-      {
-        "title": "Arbroath – Inverness",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "arbroath-inverness",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 24, 2026, 01:30 AM",
-          "end_time_bst": "Dec 24, 2026, 04:30 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Arbroath",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Inverness",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Ayr United – Greenock Morton",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "ayr-united-greenock-morton",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 24, 2026, 01:45 AM",
-          "end_time_bst": "Dec 24, 2026, 04:45 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Ayr United",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Greenock Morton",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "ASFAR – Amal Tiznit",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "asfar-amal-tiznit",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 24, 2026, 02:00 AM",
-          "end_time_bst": "Dec 24, 2026, 05:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "ASFAR",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Amal Tiznit",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=l-UYpWgtHOE",
-            "raw_link": "https://www.youtube.com/watch?v=l-UYpWgtHOE|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Tondela – Benfica B",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "tondela-benfica-b",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 24, 2026, 02:15 AM",
-          "end_time_bst": "Dec 24, 2026, 05:15 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Tondela",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Benfica B",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama270509/index.m3u8?cst=fc25adbfee88d1ba09bc0e2279be85f9",
-            "raw_link": "https://a123.azplay59.me/hls/streama270509/index.m3u8?cst=fc25adbfee88d1ba09bc0e2279be85f9|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp69.xyz/",
-              "Origin": "https://emb.tvp69.xyz"
-            }
-          }
-        ]
-      },
       {
         "title": "Gaziantep – Balikesirspor",
         "sport": "Football",
@@ -4069,6 +3947,31 @@
           },
           "team_b": {
             "name": "Arouca",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Porto – Nacional",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "porto-nacional",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 29, 2026, 02:45 AM",
+          "end_time_bst": "Dec 29, 2026, 05:45 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Porto",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Nacional",
             "logo": null
           }
         },
