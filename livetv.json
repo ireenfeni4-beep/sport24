@@ -1,45 +1,8 @@
 {
-  "last_updated": "Dec 23, 2026, 08:46 AM",
-  "event_count": 174,
+  "last_updated": "Dec 23, 2026, 10:50 AM",
+  "event_count": 173,
   "events": {
     "events": [
-      {
-        "title": "America – Monterrey",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "america-monterrey",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 23, 2026, 08:00 AM",
-          "end_time_bst": "Dec 23, 2026, 11:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "America",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Monterrey",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a123.azplay59.me/hls/streama268972/index.m3u8?cst=4d437b0e37fa66e885fe4d6739f7c4e9",
-            "raw_link": "https://a123.azplay59.me/hls/streama268972/index.m3u8?cst=4d437b0e37fa66e885fe4d6739f7c4e9|Referer=https://emb.tvp74.xyz/&Origin=https://emb.tvp74.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp74.xyz/",
-              "Origin": "https://emb.tvp74.xyz"
-            }
-          }
-        ]
-      },
       {
         "title": "Bandirmaspor – Genclerbirligi",
         "sport": "Football",
@@ -316,31 +279,6 @@
         "channels": []
       },
       {
-        "title": "Kifisia – Kalamata",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "kifisia-kalamata",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 23, 2026, 09:00 PM",
-          "end_time_bst": "Dec 24, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Kifisia",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Kalamata",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "OFI – Asteras",
         "sport": "Football",
         "sub_category": "Football",
@@ -359,6 +297,31 @@
           },
           "team_b": {
             "name": "Asteras",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Kifisia – Kalamata",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "kifisia-kalamata",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 23, 2026, 09:00 PM",
+          "end_time_bst": "Dec 24, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Kifisia",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Kalamata",
             "logo": null
           }
         },
