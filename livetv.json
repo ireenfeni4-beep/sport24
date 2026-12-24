@@ -1,6 +1,6 @@
 {
-  "last_updated": "Dec 24, 2026, 10:51 AM",
-  "event_count": 160,
+  "last_updated": "Dec 24, 2026, 12:57 PM",
+  "event_count": 161,
   "events": {
     "events": [
       {
@@ -3997,6 +3997,31 @@
           },
           "team_b": {
             "name": "Nacional",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Melbourne Victory – Wellington Phoenix",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "melbourne-victory-wellington-phoenix",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 29, 2026, 11:15 AM",
+          "end_time_bst": "Dec 29, 2026, 02:15 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Melbourne Victory",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Wellington Phoenix",
             "logo": null
           }
         },
