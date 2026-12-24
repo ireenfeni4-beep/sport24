@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 24, 2026, 02:53 PM",
+  "last_updated": "Dec 24, 2026, 04:51 PM",
   "event_count": 161,
   "events": {
     "events": [
@@ -7,8 +7,8 @@
         "title": "Gaziantep – Balikesirspor",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "gaziantep-balikesirspor",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -26,14 +26,48 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama268668/index.m3u8?cst=8081edc5f58d07e0318cdc361c46eb89",
+            "raw_link": "https://a123.azplay59.me/hls/streama268668/index.m3u8?cst=8081edc5f58d07e0318cdc361c46eb89|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp69.xyz/",
+              "Origin": "https://emb.tvp69.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama271862/index.m3u8?cst=b1c68c3217f4be2f161aefc553a5fafe",
+            "raw_link": "https://a123.azplay59.me/hls/streama271862/index.m3u8?cst=b1c68c3217f4be2f161aefc553a5fafe|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp69.xyz/",
+              "Origin": "https://emb.tvp69.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #3",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama272751/index.m3u8?cst=e169080a4e50cfda8d49ff9c51d26e69",
+            "raw_link": "https://a123.azplay59.me/hls/streama272751/index.m3u8?cst=e169080a4e50cfda8d49ff9c51d26e69|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp69.xyz/",
+              "Origin": "https://emb.tvp69.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Karvan – Sabail",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "karvan-sabail",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -51,7 +85,17 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=MNLqHCxQdkc",
+            "raw_link": "https://www.youtube.com/watch?v=MNLqHCxQdkc|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Zob Ahan – Kheybar Khorramabad",
@@ -1379,31 +1423,6 @@
         "channels": []
       },
       {
-        "title": "Zakho – Duhok",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "zakho-duhok",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 26, 2026, 07:00 PM",
-          "end_time_bst": "Dec 26, 2026, 10:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Zakho",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Duhok",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Khankendi – Simal",
         "sport": "Football",
         "sub_category": "Football",
@@ -2679,6 +2698,31 @@
         "channels": []
       },
       {
+        "title": "Zakho – Duhok",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "zakho-duhok",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 10:30 PM",
+          "end_time_bst": "Dec 27, 2026, 01:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Zakho",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Duhok",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Oud-Heverlee – Westerlo",
         "sport": "Football",
         "sub_category": "Football",
@@ -3279,12 +3323,12 @@
         "channels": []
       },
       {
-        "title": "Al Mokawloon – Abu Qir Fertilizers",
+        "title": "ENPPI – National Bank",
         "sport": "Football",
         "sub_category": "Football",
         "status": "UPCOMING",
         "is_hot": false,
-        "slug": "al-mokawloon-abu-qir-fertilizers",
+        "slug": "enppi-national-bank",
         "schedule": {
           "timezone": "BST (UTC+6)",
           "start_time_bst": "Dec 27, 2026, 09:00 PM",
@@ -3292,36 +3336,11 @@
         },
         "teams": {
           "team_a": {
-            "name": "Al Mokawloon",
+            "name": "ENPPI",
             "logo": null
           },
           "team_b": {
-            "name": "Abu Qir Fertilizers",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "El Gouna – Ghazl El Mehalla",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "el-gouna-ghazl-el-mehalla",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 27, 2026, 09:00 PM",
-          "end_time_bst": "Dec 28, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "El Gouna",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Ghazl El Mehalla",
+            "name": "National Bank",
             "logo": null
           }
         },
@@ -3479,31 +3498,6 @@
         "channels": []
       },
       {
-        "title": "ENPPI – National Bank",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "enppi-national-bank",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 27, 2026, 11:00 PM",
-          "end_time_bst": "Dec 28, 2026, 02:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "ENPPI",
-            "logo": null
-          },
-          "team_b": {
-            "name": "National Bank",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Gent – Antwerp",
         "sport": "Football",
         "sub_category": "Football",
@@ -3554,31 +3548,6 @@
         "channels": []
       },
       {
-        "title": "Modern Sport – Al Masry",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "modern-sport-al-masry",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 28, 2026, 12:00 AM",
-          "end_time_bst": "Dec 28, 2026, 03:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Modern Sport",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Al Masry",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Felgueiras – Academica",
         "sport": "Football",
         "sub_category": "Football",
@@ -3597,6 +3566,31 @@
           },
           "team_b": {
             "name": "Academica",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Pyramids – Zamalek",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "pyramids-zamalek",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 28, 2026, 12:00 AM",
+          "end_time_bst": "Dec 28, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Pyramids",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Zamalek",
             "logo": null
           }
         },
@@ -3854,12 +3848,12 @@
         "channels": []
       },
       {
-        "title": "ZED – Smouha",
+        "title": "Al Mokawloon – Abu Qir Fertilizers",
         "sport": "Football",
         "sub_category": "Football",
         "status": "UPCOMING",
         "is_hot": false,
-        "slug": "zed-smouha",
+        "slug": "al-mokawloon-abu-qir-fertilizers",
         "schedule": {
           "timezone": "BST (UTC+6)",
           "start_time_bst": "Dec 28, 2026, 09:00 PM",
@@ -3867,11 +3861,36 @@
         },
         "teams": {
           "team_a": {
-            "name": "ZED",
+            "name": "Al Mokawloon",
             "logo": null
           },
           "team_b": {
-            "name": "Smouha",
+            "name": "Abu Qir Fertilizers",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "El Gouna – Ghazl El Mehalla",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "el-gouna-ghazl-el-mehalla",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 28, 2026, 09:00 PM",
+          "end_time_bst": "Dec 29, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "El Gouna",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Ghazl El Mehalla",
             "logo": null
           }
         },
@@ -3904,31 +3923,6 @@
         "channels": []
       },
       {
-        "title": "Pyramids – Zamalek",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "pyramids-zamalek",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 29, 2026, 12:00 AM",
-          "end_time_bst": "Dec 29, 2026, 03:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Pyramids",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Zamalek",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Maritimo – Braga",
         "sport": "Football",
         "sub_category": "Football",
@@ -3947,6 +3941,56 @@
           },
           "team_b": {
             "name": "Braga",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "El Qanah – Petrojet",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "el-qanah-petrojet",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 29, 2026, 12:00 AM",
+          "end_time_bst": "Dec 29, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "El Qanah",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Petrojet",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Al-Ahly Cairo – Al Ittihad",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "al-ahly-cairo-al-ittihad",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 29, 2026, 12:00 AM",
+          "end_time_bst": "Dec 29, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Al-Ahly Cairo",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Al Ittihad",
             "logo": null
           }
         },
