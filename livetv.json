@@ -1,6 +1,6 @@
 {
-  "last_updated": "Dec 25, 2026, 02:38 AM",
-  "event_count": 197,
+  "last_updated": "Dec 25, 2026, 04:41 AM",
+  "event_count": 198,
   "events": {
     "events": [
       {
@@ -4922,6 +4922,31 @@
           },
           "team_b": {
             "name": "West Ham United",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Benfica – Sporting",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "benfica-sporting",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 30, 2026, 02:45 AM",
+          "end_time_bst": "Dec 30, 2026, 05:45 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Benfica",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Sporting",
             "logo": null
           }
         },
