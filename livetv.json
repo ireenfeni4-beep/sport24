@@ -1,6 +1,6 @@
 {
-  "last_updated": "Dec 24, 2026, 06:53 AM",
-  "event_count": 159,
+  "last_updated": "Dec 24, 2026, 08:48 AM",
+  "event_count": 160,
   "events": {
     "events": [
       {
@@ -22,6 +22,31 @@
           },
           "team_b": {
             "name": "Balikesirspor",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Karvan – Sabail",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "karvan-sabail",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 24, 2026, 04:00 PM",
+          "end_time_bst": "Dec 24, 2026, 07:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Karvan",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Sabail",
             "logo": null
           }
         },
@@ -79,31 +104,6 @@
         "channels": []
       },
       {
-        "title": "Al-Jazeera Amman – Al-Arabi Irbid",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "al-jazeera-amman-al-arabi-irbid",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 24, 2026, 06:00 PM",
-          "end_time_bst": "Dec 24, 2026, 09:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Al-Jazeera Amman",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Al-Arabi Irbid",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Keciorengucu – Kocaelispor",
         "sport": "Football",
         "sub_category": "Football",
@@ -122,6 +122,31 @@
           },
           "team_b": {
             "name": "Kocaelispor",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Al-Jazeera Amman – Al-Arabi Irbid",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "al-jazeera-amman-al-arabi-irbid",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 24, 2026, 06:00 PM",
+          "end_time_bst": "Dec 24, 2026, 09:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Al-Jazeera Amman",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Al-Arabi Irbid",
             "logo": null
           }
         },
