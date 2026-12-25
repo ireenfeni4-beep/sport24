@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 25, 2026, 02:51 PM",
+  "last_updated": "Dec 25, 2026, 04:42 PM",
   "event_count": 201,
   "events": {
     "events": [
@@ -26,52 +26,7 @@
           }
         },
         "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=f9Gn9r5lnjo",
-            "raw_link": "https://www.youtube.com/watch?v=f9Gn9r5lnjo|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Dhaka Wanderers Club – Bangladesh Police",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "dhaka-wanderers-club-bangladesh-police",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 25, 2026, 02:30 PM",
-          "end_time_bst": "Dec 25, 2026, 05:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Dhaka Wanderers Club",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Bangladesh Police",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=M19XLrnfgRg",
-            "raw_link": "https://www.youtube.com/watch?v=M19XLrnfgRg|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
+        "channels": []
       },
       {
         "title": "Mohammedan – Chattogram City",
@@ -96,17 +51,7 @@
           }
         },
         "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=waVe2JieWd0",
-            "raw_link": "https://www.youtube.com/watch?v=waVe2JieWd0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
+        "channels": []
       },
       {
         "title": "Ayeyawady United – Shan United",
@@ -147,8 +92,8 @@
         "title": "East Bengal (W) – Nita FA (W)",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "east-bengal-w-nita-fa-w",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -166,14 +111,33 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=ZS0sXuzSLus",
+            "raw_link": "https://www.youtube.com/watch?v=ZS0sXuzSLus|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          },
+          {
+            "channel_name": "YouTube Live #2",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=skQCoLm1q9Y",
+            "raw_link": "https://www.youtube.com/watch?v=skQCoLm1q9Y|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Zaqatala – Sahdag",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "zaqatala-sahdag",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -191,7 +155,17 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=y09d2xDEAYs",
+            "raw_link": "https://www.youtube.com/watch?v=y09d2xDEAYs|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Al-Shorta – Al-Quwa",
@@ -237,6 +211,31 @@
           },
           "team_b": {
             "name": "Sanat Naft",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Maccabi Netanya – Hapoel Kfar Saba",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "maccabi-netanya-hapoel-kfar-saba",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 25, 2026, 06:00 PM",
+          "end_time_bst": "Dec 25, 2026, 09:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Maccabi Netanya",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Hapoel Kfar Saba",
             "logo": null
           }
         },
