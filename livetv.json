@@ -1,237 +1,14 @@
 {
-  "last_updated": "Dec 25, 2026, 08:43 PM",
-  "event_count": 198,
+  "last_updated": "Dec 25, 2026, 10:40 PM",
+  "event_count": 195,
   "events": {
     "events": [
-      {
-        "title": "Ghaz Al-Shamal – Al-Naft",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "ghaz-al-shamal-al-naft",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 25, 2026, 06:30 PM",
-          "end_time_bst": "Dec 25, 2026, 09:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Ghaz Al-Shamal",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Al-Naft",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Persepolis – Chadormalu",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "persepolis-chadormalu",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 25, 2026, 06:45 PM",
-          "end_time_bst": "Dec 25, 2026, 09:45 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Persepolis",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Chadormalu",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Al Jazira – Al Dhafra",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "al-jazira-al-dhafra",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 25, 2026, 06:50 PM",
-          "end_time_bst": "Dec 25, 2026, 09:50 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Al Jazira",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Al Dhafra",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Foolad – Gol Gohar",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "foolad-gol-gohar",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 25, 2026, 07:30 PM",
-          "end_time_bst": "Dec 25, 2026, 10:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Foolad",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Gol Gohar",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Al-Zawraa – Al-Karma",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "al-zawraa-al-karma",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 25, 2026, 07:30 PM",
-          "end_time_bst": "Dec 25, 2026, 10:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Al-Zawraa",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Al-Karma",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=yjvZIEkU9g4",
-            "raw_link": "https://www.youtube.com/watch?v=yjvZIEkU9g4|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
-        "title": "HOPS (W) – Kickstart (W)",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "hops-w-kickstart-w",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 25, 2026, 07:30 PM",
-          "end_time_bst": "Dec 25, 2026, 10:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "HOPS (W)",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Kickstart (W)",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=57BX5V9BnIY",
-            "raw_link": "https://www.youtube.com/watch?v=57BX5V9BnIY|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          },
-          {
-            "channel_name": "YouTube Live #2",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=5bQofs91GU0",
-            "raw_link": "https://www.youtube.com/watch?v=5bQofs91GU0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          },
-          {
-            "channel_name": "YouTube Live #3",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=p544GRvXNLU",
-            "raw_link": "https://www.youtube.com/watch?v=p544GRvXNLU|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Al-Ramtha – Al-Wehdat",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "al-ramtha-al-wehdat",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 25, 2026, 08:00 PM",
-          "end_time_bst": "Dec 25, 2026, 11:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Al-Ramtha",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Al-Wehdat",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=TdRicMDFR3Y",
-            "raw_link": "https://www.youtube.com/watch?v=TdRicMDFR3Y|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
       {
         "title": "Manama – Al-Najma",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "manama-al-najma",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -249,14 +26,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=rMDKmc-QQ08",
+            "raw_link": "https://www.youtube.com/watch?v=rMDKmc-QQ08|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Al Ittifaq Maqaba – A`Ali",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "al-ittifaq-maqaba-a-ali",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -274,14 +61,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=dccS3SYYrLc",
+            "raw_link": "https://www.youtube.com/watch?v=dccS3SYYrLc|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Newroz – Al-Karkh",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "newroz-al-karkh",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -305,8 +102,8 @@
         "title": "Al-Minaa – Al Jolan",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "al-minaa-al-jolan",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -324,14 +121,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=Y3BvE8-uZPs",
+            "raw_link": "https://www.youtube.com/watch?v=Y3BvE8-uZPs|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Al Tadamun Buri – Al-Shabab Manama",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "al-tadamun-buri-al-shabab-manama",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -355,8 +162,8 @@
         "title": "Shabab Al Ahli – Al Wahda",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "shabab-al-ahli-al-wahda",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -380,8 +187,8 @@
         "title": "KACM – FUS Rabat",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "kacm-fus-rabat",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -399,7 +206,17 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=YNwjzZaB4AY",
+            "raw_link": "https://www.youtube.com/watch?v=YNwjzZaB4AY|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Valkyrie (W) – AC Taipei (W)",
@@ -4995,6 +4812,106 @@
           },
           "team_b": {
             "name": "Al-Shorta",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Al Jazira – Bani Yas",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "al-jazira-bani-yas",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 30, 2026, 09:45 PM",
+          "end_time_bst": "Dec 31, 2026, 12:45 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Al Jazira",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Bani Yas",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Al-Quwa – Al Jolan",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "al-quwa-al-jolan",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 30, 2026, 10:00 PM",
+          "end_time_bst": "Dec 31, 2026, 01:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Al-Quwa",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Al Jolan",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Al-Faisaly Amman – Al-Salt",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "al-faisaly-amman-al-salt",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 30, 2026, 10:00 PM",
+          "end_time_bst": "Dec 31, 2026, 01:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Al-Faisaly Amman",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Al-Salt",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Widad Temara – Raja CA",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "widad-temara-raja-ca",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 30, 2026, 10:00 PM",
+          "end_time_bst": "Dec 31, 2026, 01:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Widad Temara",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Raja CA",
             "logo": null
           }
         },
