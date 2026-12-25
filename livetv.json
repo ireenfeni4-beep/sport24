@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 25, 2026, 12:59 PM",
+  "last_updated": "Dec 25, 2026, 02:51 PM",
   "event_count": 201,
   "events": {
     "events": [
@@ -7,8 +7,8 @@
         "title": "PWD SC – Bashundhara Kings",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "pwd-sc-bashundhara-kings",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -26,14 +26,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=f9Gn9r5lnjo",
+            "raw_link": "https://www.youtube.com/watch?v=f9Gn9r5lnjo|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Dhaka Wanderers Club – Bangladesh Police",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "dhaka-wanderers-club-bangladesh-police",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -51,14 +61,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=M19XLrnfgRg",
+            "raw_link": "https://www.youtube.com/watch?v=M19XLrnfgRg|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Mohammedan – Chattogram City",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "mohammedan-chattogram-city",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -76,14 +96,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=waVe2JieWd0",
+            "raw_link": "https://www.youtube.com/watch?v=waVe2JieWd0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Ayeyawady United – Shan United",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "ayeyawady-united-shan-united",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -101,7 +131,17 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=CgKB6ZvqqSo",
+            "raw_link": "https://www.youtube.com/watch?v=CgKB6ZvqqSo|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "East Bengal (W) – Nita FA (W)",
@@ -537,8 +577,8 @@
         "slug": "kacm-fus-rabat",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 26, 2026, 02:00 AM",
-          "end_time_bst": "Dec 26, 2026, 05:00 AM"
+          "start_time_bst": "Dec 25, 2026, 10:00 PM",
+          "end_time_bst": "Dec 26, 2026, 01:00 AM"
         },
         "teams": {
           "team_a": {
