@@ -1,6 +1,6 @@
 {
-  "last_updated": "Dec 25, 2026, 08:47 AM",
-  "event_count": 199,
+  "last_updated": "Dec 25, 2026, 10:52 AM",
+  "event_count": 200,
   "events": {
     "events": [
       {
@@ -72,6 +72,31 @@
           },
           "team_b": {
             "name": "Chattogram City",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Ayeyawady United – Shan United",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "ayeyawady-united-shan-united",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 25, 2026, 03:00 PM",
+          "end_time_bst": "Dec 25, 2026, 06:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Ayeyawady United",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Shan United",
             "logo": null
           }
         },
