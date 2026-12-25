@@ -1,178 +1,14 @@
 {
-  "last_updated": "Dec 25, 2026, 04:42 PM",
-  "event_count": 201,
+  "last_updated": "Dec 25, 2026, 06:47 PM",
+  "event_count": 196,
   "events": {
     "events": [
-      {
-        "title": "PWD SC – Bashundhara Kings",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "pwd-sc-bashundhara-kings",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 25, 2026, 02:30 PM",
-          "end_time_bst": "Dec 25, 2026, 05:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "PWD SC",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Bashundhara Kings",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Mohammedan – Chattogram City",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "mohammedan-chattogram-city",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 25, 2026, 02:30 PM",
-          "end_time_bst": "Dec 25, 2026, 05:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Mohammedan",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Chattogram City",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Ayeyawady United – Shan United",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "ayeyawady-united-shan-united",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 25, 2026, 03:00 PM",
-          "end_time_bst": "Dec 25, 2026, 06:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Ayeyawady United",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Shan United",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=CgKB6ZvqqSo",
-            "raw_link": "https://www.youtube.com/watch?v=CgKB6ZvqqSo|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
-        "title": "East Bengal (W) – Nita FA (W)",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "east-bengal-w-nita-fa-w",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 25, 2026, 03:30 PM",
-          "end_time_bst": "Dec 25, 2026, 06:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "East Bengal (W)",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Nita FA (W)",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=ZS0sXuzSLus",
-            "raw_link": "https://www.youtube.com/watch?v=ZS0sXuzSLus|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          },
-          {
-            "channel_name": "YouTube Live #2",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=skQCoLm1q9Y",
-            "raw_link": "https://www.youtube.com/watch?v=skQCoLm1q9Y|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Zaqatala – Sahdag",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "zaqatala-sahdag",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 25, 2026, 04:00 PM",
-          "end_time_bst": "Dec 25, 2026, 07:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Zaqatala",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Sahdag",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=y09d2xDEAYs",
-            "raw_link": "https://www.youtube.com/watch?v=y09d2xDEAYs|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
       {
         "title": "Al-Shorta – Al-Quwa",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "al-shorta-al-quwa",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -190,14 +26,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=kwrhYuPjosY",
+            "raw_link": "https://www.youtube.com/watch?v=kwrhYuPjosY|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Nassaji – Sanat Naft",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "nassaji-sanat-naft",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -221,8 +67,8 @@
         "title": "Maccabi Netanya – Hapoel Kfar Saba",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "maccabi-netanya-hapoel-kfar-saba",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -246,8 +92,8 @@
         "title": "Ghaz Al-Shamal – Al-Naft",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "ghaz-al-shamal-al-naft",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -265,14 +111,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=shkVYgovm_Q",
+            "raw_link": "https://www.youtube.com/watch?v=shkVYgovm_Q|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Persepolis – Chadormalu",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "persepolis-chadormalu",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -296,8 +152,8 @@
         "title": "Al Jazira – Al Dhafra",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "al-jazira-al-dhafra",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -315,7 +171,30 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama270493/index.m3u8?cst=8bdc7cb54a6a915ef19d89368088d728",
+            "raw_link": "https://a123.azplay59.me/hls/streama270493/index.m3u8?cst=8bdc7cb54a6a915ef19d89368088d728|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp69.xyz/",
+              "Origin": "https://emb.tvp69.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a123.azplay59.me/hls/streama272862/index.m3u8?cst=c78caf5852ea459f7e77278c389891a8",
+            "raw_link": "https://a123.azplay59.me/hls/streama272862/index.m3u8?cst=c78caf5852ea459f7e77278c389891a8|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp69.xyz/",
+              "Origin": "https://emb.tvp69.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Foolad – Gol Gohar",

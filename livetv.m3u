@@ -1,9 +1,15 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="Football", Ayeyawady United – Shan United | YouTube Live #1
-https://www.youtube.com/watch?v=CgKB6ZvqqSo
-#EXTINF:-1 tvg-logo="" group-title="Football", East Bengal (W) – Nita FA (W) | YouTube Live #1
-https://www.youtube.com/watch?v=ZS0sXuzSLus
-#EXTINF:-1 tvg-logo="" group-title="Football", East Bengal (W) – Nita FA (W) | YouTube Live #2
-https://www.youtube.com/watch?v=skQCoLm1q9Y
-#EXTINF:-1 tvg-logo="" group-title="Football", Zaqatala – Sahdag | YouTube Live #1
-https://www.youtube.com/watch?v=y09d2xDEAYs
+#EXTINF:-1 tvg-logo="" group-title="Football", Al-Shorta – Al-Quwa | YouTube Live #1
+https://www.youtube.com/watch?v=kwrhYuPjosY
+#EXTINF:-1 tvg-logo="" group-title="Football", Ghaz Al-Shamal – Al-Naft | YouTube Live #1
+https://www.youtube.com/watch?v=shkVYgovm_Q
+#EXTINF:-1 tvg-logo="" group-title="Football", Al Jazira – Al Dhafra | Stream #1
+#EXTVLCOPT:http-referrer=https://emb.tvp69.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp69.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama270493/index.m3u8?cst=8bdc7cb54a6a915ef19d89368088d728|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Al Jazira – Al Dhafra | Stream #2
+#EXTVLCOPT:http-referrer=https://emb.tvp69.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp69.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a123.azplay59.me/hls/streama272862/index.m3u8?cst=c78caf5852ea459f7e77278c389891a8|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
