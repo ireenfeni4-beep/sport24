@@ -1,33 +1,8 @@
 {
-  "last_updated": "Dec 26, 2026, 12:43 AM",
-  "event_count": 196,
+  "last_updated": "Dec 26, 2026, 02:36 AM",
+  "event_count": 212,
   "events": {
     "events": [
-      {
-        "title": "Al Tadamun Buri – Al-Shabab Manama",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "al-tadamun-buri-al-shabab-manama",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 25, 2026, 10:30 PM",
-          "end_time_bst": "Dec 26, 2026, 01:30 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Al Tadamun Buri",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Al-Shabab Manama",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
       {
         "title": "Valkyrie (W) – AC Taipei (W)",
         "sport": "Football",
@@ -4897,6 +4872,431 @@
           },
           "team_b": {
             "name": "Hapoel Beer Sheva",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Newcastle United – Nottingham Forest",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "newcastle-united-nottingham-forest",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 31, 2026, 01:30 AM",
+          "end_time_bst": "Dec 31, 2026, 04:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Newcastle United",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Nottingham Forest",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Manchester Utd – Sunderland",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "manchester-utd-sunderland",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 31, 2026, 01:30 AM",
+          "end_time_bst": "Dec 31, 2026, 04:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Manchester Utd",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Sunderland",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Fulham – Arsenal",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "fulham-arsenal",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 31, 2026, 01:30 AM",
+          "end_time_bst": "Dec 31, 2026, 04:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Fulham",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Arsenal",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Crystal Palace – Bournemouth",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "crystal-palace-bournemouth",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 31, 2026, 01:30 AM",
+          "end_time_bst": "Dec 31, 2026, 04:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Crystal Palace",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Bournemouth",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Coventry City – Brentford",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "coventry-city-brentford",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 31, 2026, 01:30 AM",
+          "end_time_bst": "Dec 31, 2026, 04:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Coventry City",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Brentford",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "St Johnstone – Hearts",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "st-johnstone-hearts",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 31, 2026, 01:45 AM",
+          "end_time_bst": "Dec 31, 2026, 04:45 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "St Johnstone",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Hearts",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Rangers – Dundee",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "rangers-dundee",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 31, 2026, 01:45 AM",
+          "end_time_bst": "Dec 31, 2026, 04:45 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Rangers",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Dundee",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Kilmarnock – Falkirk",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "kilmarnock-falkirk",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 31, 2026, 01:45 AM",
+          "end_time_bst": "Dec 31, 2026, 04:45 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Kilmarnock",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Falkirk",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Hibernian – St Mirren",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "hibernian-st-mirren",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 31, 2026, 01:45 AM",
+          "end_time_bst": "Dec 31, 2026, 04:45 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Hibernian",
+            "logo": null
+          },
+          "team_b": {
+            "name": "St Mirren",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Dundee United – Celtic",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "dundee-united-celtic",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 31, 2026, 01:45 AM",
+          "end_time_bst": "Dec 31, 2026, 04:45 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Dundee United",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Celtic",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Aberdeen – Motherwell",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "aberdeen-motherwell",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 31, 2026, 01:45 AM",
+          "end_time_bst": "Dec 31, 2026, 04:45 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Aberdeen",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Motherwell",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "DHJ – Maghreb de Fes",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "dhj-maghreb-de-fes",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 31, 2026, 02:00 AM",
+          "end_time_bst": "Dec 31, 2026, 05:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "DHJ",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Maghreb de Fes",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "RS Berkane – FUS Rabat",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "rs-berkane-fus-rabat",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 31, 2026, 02:00 AM",
+          "end_time_bst": "Dec 31, 2026, 05:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "RS Berkane",
+            "logo": null
+          },
+          "team_b": {
+            "name": "FUS Rabat",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Ipswich Town – Chelsea",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "ipswich-town-chelsea",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 31, 2026, 02:15 AM",
+          "end_time_bst": "Dec 31, 2026, 05:15 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Ipswich Town",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Chelsea",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Aston Villa – Liverpool",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "aston-villa-liverpool",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 31, 2026, 02:15 AM",
+          "end_time_bst": "Dec 31, 2026, 05:15 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Aston Villa",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Liverpool",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Estoril Praia – Alverca",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "estoril-praia-alverca",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 31, 2026, 02:15 AM",
+          "end_time_bst": "Dec 31, 2026, 05:15 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Estoril Praia",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Alverca",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Lusitania – UD Leiria",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "lusitania-ud-leiria",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 31, 2026, 02:15 AM",
+          "end_time_bst": "Dec 31, 2026, 05:15 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Lusitania",
+            "logo": null
+          },
+          "team_b": {
+            "name": "UD Leiria",
             "logo": null
           }
         },
