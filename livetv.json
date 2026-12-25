@@ -1,6 +1,6 @@
 {
-  "last_updated": "Dec 25, 2026, 10:52 AM",
-  "event_count": 200,
+  "last_updated": "Dec 25, 2026, 12:59 PM",
+  "event_count": 201,
   "events": {
     "events": [
       {
@@ -4997,6 +4997,31 @@
           },
           "team_b": {
             "name": "Sporting",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Brisbane Roar – Perth Glory",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "brisbane-roar-perth-glory",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 30, 2026, 11:50 AM",
+          "end_time_bst": "Dec 30, 2026, 02:50 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Brisbane Roar",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Perth Glory",
             "logo": null
           }
         },
