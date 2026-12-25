@@ -1,6 +1,6 @@
 {
-  "last_updated": "Dec 25, 2026, 06:54 AM",
-  "event_count": 198,
+  "last_updated": "Dec 25, 2026, 08:47 AM",
+  "event_count": 199,
   "events": {
     "events": [
       {
@@ -97,6 +97,31 @@
           },
           "team_b": {
             "name": "Nita FA (W)",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Zaqatala – Sahdag",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "zaqatala-sahdag",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 25, 2026, 04:00 PM",
+          "end_time_bst": "Dec 25, 2026, 07:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Zaqatala",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Sahdag",
             "logo": null
           }
         },
