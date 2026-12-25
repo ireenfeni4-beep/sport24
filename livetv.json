@@ -1,138 +1,8 @@
 {
-  "last_updated": "Dec 25, 2026, 10:40 PM",
-  "event_count": 195,
+  "last_updated": "Dec 26, 2026, 12:43 AM",
+  "event_count": 196,
   "events": {
     "events": [
-      {
-        "title": "Manama – Al-Najma",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "manama-al-najma",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 25, 2026, 09:00 PM",
-          "end_time_bst": "Dec 26, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Manama",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Al-Najma",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=rMDKmc-QQ08",
-            "raw_link": "https://www.youtube.com/watch?v=rMDKmc-QQ08|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Al Ittifaq Maqaba – A`Ali",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "al-ittifaq-maqaba-a-ali",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 25, 2026, 09:00 PM",
-          "end_time_bst": "Dec 26, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Al Ittifaq Maqaba",
-            "logo": null
-          },
-          "team_b": {
-            "name": "A`Ali",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=dccS3SYYrLc",
-            "raw_link": "https://www.youtube.com/watch?v=dccS3SYYrLc|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Newroz – Al-Karkh",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "newroz-al-karkh",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 25, 2026, 09:00 PM",
-          "end_time_bst": "Dec 26, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Newroz",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Al-Karkh",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Al-Minaa – Al Jolan",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "al-minaa-al-jolan",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 25, 2026, 09:00 PM",
-          "end_time_bst": "Dec 26, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Al-Minaa",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Al Jolan",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=Y3BvE8-uZPs",
-            "raw_link": "https://www.youtube.com/watch?v=Y3BvE8-uZPs|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
       {
         "title": "Al Tadamun Buri – Al-Shabab Manama",
         "sport": "Football",
@@ -142,8 +12,8 @@
         "slug": "al-tadamun-buri-al-shabab-manama",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 25, 2026, 09:00 PM",
-          "end_time_bst": "Dec 26, 2026, 12:00 AM"
+          "start_time_bst": "Dec 25, 2026, 10:30 PM",
+          "end_time_bst": "Dec 26, 2026, 01:30 AM"
         },
         "teams": {
           "team_a": {
@@ -157,66 +27,6 @@
         },
         "logo": null,
         "channels": []
-      },
-      {
-        "title": "Shabab Al Ahli – Al Wahda",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "shabab-al-ahli-al-wahda",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 25, 2026, 09:35 PM",
-          "end_time_bst": "Dec 26, 2026, 12:35 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Shabab Al Ahli",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Al Wahda",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "KACM – FUS Rabat",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "kacm-fus-rabat",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 25, 2026, 10:00 PM",
-          "end_time_bst": "Dec 26, 2026, 01:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "KACM",
-            "logo": null
-          },
-          "team_b": {
-            "name": "FUS Rabat",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=YNwjzZaB4AY",
-            "raw_link": "https://www.youtube.com/watch?v=YNwjzZaB4AY|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
       },
       {
         "title": "Valkyrie (W) – AC Taipei (W)",
@@ -1737,6 +1547,31 @@
           },
           "team_b": {
             "name": "Motherwell",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Newroz – Al-Karkh",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "newroz-al-karkh",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 09:30 PM",
+          "end_time_bst": "Dec 27, 2026, 12:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Newroz",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Al-Karkh",
             "logo": null
           }
         },
@@ -4912,6 +4747,156 @@
           },
           "team_b": {
             "name": "Raja CA",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Hapoel Haifa – Maccabi Netanya",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "hapoel-haifa-maccabi-netanya",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 30, 2026, 11:45 PM",
+          "end_time_bst": "Dec 31, 2026, 02:45 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Hapoel Haifa",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Maccabi Netanya",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Hapoel Ramat Gan – Hapoel Tel Aviv",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "hapoel-ramat-gan-hapoel-tel-aviv",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 31, 2026, 12:00 AM",
+          "end_time_bst": "Dec 31, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Hapoel Ramat Gan",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Hapoel Tel Aviv",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "WAC – ASFAR",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "wac-asfar",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 31, 2026, 12:00 AM",
+          "end_time_bst": "Dec 31, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "WAC",
+            "logo": null
+          },
+          "team_b": {
+            "name": "ASFAR",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Feirense – Tondela",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "feirense-tondela",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 31, 2026, 12:00 AM",
+          "end_time_bst": "Dec 31, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Feirense",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Tondela",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Benfica B – Sporting B",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "benfica-b-sporting-b",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 31, 2026, 12:00 AM",
+          "end_time_bst": "Dec 31, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Benfica B",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Sporting B",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Maccabi Tel Aviv – Hapoel Beer Sheva",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "maccabi-tel-aviv-hapoel-beer-sheva",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 31, 2026, 12:30 AM",
+          "end_time_bst": "Dec 31, 2026, 03:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Maccabi Tel Aviv",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Hapoel Beer Sheva",
             "logo": null
           }
         },
