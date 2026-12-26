@@ -1,6 +1,6 @@
 {
-  "last_updated": "Dec 26, 2026, 12:49 PM",
-  "event_count": 213,
+  "last_updated": "Dec 26, 2026, 02:40 PM",
+  "event_count": 228,
   "events": {
     "events": [
       {
@@ -77,8 +77,8 @@
         "title": "Hang Yuan (W) – Taichung Blue (W)",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "hang-yuan-w-taichung-blue-w",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -96,14 +96,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=7lM0jezgamg",
+            "raw_link": "https://www.youtube.com/watch?v=7lM0jezgamg|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "City Club – Abahani",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "city-club-abahani",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -121,14 +131,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=bUjFZ5Qu5d0",
+            "raw_link": "https://www.youtube.com/watch?v=bUjFZ5Qu5d0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Rahmatganj – Fortis",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "rahmatganj-fortis",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -146,14 +166,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=t83Peg0suEc",
+            "raw_link": "https://www.youtube.com/watch?v=t83Peg0suEc|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Fakirerpool – Brothers Union",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "fakirerpool-brothers-union",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -171,14 +201,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=fYg8omVTL74",
+            "raw_link": "https://www.youtube.com/watch?v=fYg8omVTL74|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Western Sydney – Newcastle Jets",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "western-sydney-newcastle-jets",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -196,7 +236,30 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a25.azplay59.me/hls/streama269484/index.m3u8?cst=7f531347dbe8e814ccebc1993598bd64",
+            "raw_link": "https://a25.azplay59.me/hls/streama269484/index.m3u8?cst=7f531347dbe8e814ccebc1993598bd64|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp69.xyz/",
+              "Origin": "https://emb.tvp69.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a85.azplay59.me/hls/streama272109/index.m3u8?cst=c14e1db4b9ef2676b4d89d94caaa6c57",
+            "raw_link": "https://a85.azplay59.me/hls/streama272109/index.m3u8?cst=c14e1db4b9ef2676b4d89d94caaa6c57|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp69.xyz/",
+              "Origin": "https://emb.tvp69.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Aston Villa – Leeds Utd",
@@ -217,31 +280,6 @@
           },
           "team_b": {
             "name": "Leeds Utd",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Bolton Wanderers – Burnley",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "bolton-wanderers-burnley",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 26, 2026, 06:30 PM",
-          "end_time_bst": "Dec 26, 2026, 09:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Bolton Wanderers",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Burnley",
             "logo": null
           }
         },
@@ -274,6 +312,31 @@
         "channels": []
       },
       {
+        "title": "Bolton Wanderers – Burnley",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "bolton-wanderers-burnley",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 06:30 PM",
+          "end_time_bst": "Dec 26, 2026, 09:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Bolton Wanderers",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Burnley",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Brugge – Charleroi",
         "sport": "Football",
         "sub_category": "Football",
@@ -292,6 +355,56 @@
           },
           "team_b": {
             "name": "Charleroi",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Eastleigh – Worthing",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "eastleigh-worthing",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 06:30 PM",
+          "end_time_bst": "Dec 26, 2026, 09:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Eastleigh",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Worthing",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Aldershot Town – Woking",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "aldershot-town-woking",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 06:30 PM",
+          "end_time_bst": "Dec 26, 2026, 09:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Aldershot Town",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Woking",
             "logo": null
           }
         },
@@ -342,6 +455,31 @@
           },
           "team_b": {
             "name": "Simal",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Bnei Sakhnin – Hapoel Beer Sheva",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "bnei-sakhnin-hapoel-beer-sheva",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 07:00 PM",
+          "end_time_bst": "Dec 26, 2026, 10:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Bnei Sakhnin",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Hapoel Beer Sheva",
             "logo": null
           }
         },
@@ -499,31 +637,6 @@
         "channels": []
       },
       {
-        "title": "Lincoln City – West Bromwich Albion",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "lincoln-city-west-bromwich-albion",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 26, 2026, 09:00 PM",
-          "end_time_bst": "Dec 27, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Lincoln City",
-            "logo": null
-          },
-          "team_b": {
-            "name": "West Bromwich Albion",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Cardiff City – Millwall",
         "sport": "Football",
         "sub_category": "Football",
@@ -542,6 +655,31 @@
           },
           "team_b": {
             "name": "Millwall",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Blackburn – Birmingham City",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "blackburn-birmingham-city",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 09:00 PM",
+          "end_time_bst": "Dec 27, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Blackburn",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Birmingham City",
             "logo": null
           }
         },
@@ -1299,6 +1437,31 @@
         "channels": []
       },
       {
+        "title": "Lincoln City – West Bromwich Albion",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "lincoln-city-west-bromwich-albion",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 09:00 PM",
+          "end_time_bst": "Dec 27, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Lincoln City",
+            "logo": null
+          },
+          "team_b": {
+            "name": "West Bromwich Albion",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Charlton Athletic – Southampton",
         "sport": "Football",
         "sub_category": "Football",
@@ -1317,31 +1480,6 @@
           },
           "team_b": {
             "name": "Southampton",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Blackburn – Birmingham City",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "blackburn-birmingham-city",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 26, 2026, 09:00 PM",
-          "end_time_bst": "Dec 27, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Blackburn",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Birmingham City",
             "logo": null
           }
         },
@@ -1549,6 +1687,256 @@
         "channels": []
       },
       {
+        "title": "Yeovil Town – Sutton United",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "yeovil-town-sutton-united",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 09:00 PM",
+          "end_time_bst": "Dec 27, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Yeovil Town",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Sutton United",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Southend United – Hornchurch",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "southend-united-hornchurch",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 09:00 PM",
+          "end_time_bst": "Dec 27, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Southend United",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Hornchurch",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Solihull Moors – Tamworth",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "solihull-moors-tamworth",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 09:00 PM",
+          "end_time_bst": "Dec 27, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Solihull Moors",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Tamworth",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Scunthorpe Utd – Altrincham",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "scunthorpe-utd-altrincham",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 09:00 PM",
+          "end_time_bst": "Dec 27, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Scunthorpe Utd",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Altrincham",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Kidderminster – Forest Green Rovers",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "kidderminster-forest-green-rovers",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 09:00 PM",
+          "end_time_bst": "Dec 27, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Kidderminster",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Forest Green Rovers",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Hartlepool Utd – Boston Utd",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "hartlepool-utd-boston-utd",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 09:00 PM",
+          "end_time_bst": "Dec 27, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Hartlepool Utd",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Boston Utd",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Harrogate Town – Halifax Town",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "harrogate-town-halifax-town",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 09:00 PM",
+          "end_time_bst": "Dec 27, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Harrogate Town",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Halifax Town",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Gateshead – Carlisle Utd",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "gateshead-carlisle-utd",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 09:00 PM",
+          "end_time_bst": "Dec 27, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Gateshead",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Carlisle Utd",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Boreham Wood – Wealdstone",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "boreham-wood-wealdstone",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 09:00 PM",
+          "end_time_bst": "Dec 27, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Boreham Wood",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Wealdstone",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Barrow – AFC Fylde",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "barrow-afc-fylde",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 09:00 PM",
+          "end_time_bst": "Dec 27, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Barrow",
+            "logo": null
+          },
+          "team_b": {
+            "name": "AFC Fylde",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Newroz – Al-Karkh",
         "sport": "Football",
         "sub_category": "Football",
@@ -1567,6 +1955,31 @@
           },
           "team_b": {
             "name": "Al-Karkh",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Maccabi Haifa – Hapoel Raanana",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "maccabi-haifa-hapoel-raanana",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 09:30 PM",
+          "end_time_bst": "Dec 27, 2026, 12:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Maccabi Haifa",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Hapoel Raanana",
             "logo": null
           }
         },
@@ -1742,6 +2155,31 @@
           },
           "team_b": {
             "name": "ASFAR",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Beitar Jerusalem – Ashdod",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "beitar-jerusalem-ashdod",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 27, 2026, 12:00 AM",
+          "end_time_bst": "Dec 27, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Beitar Jerusalem",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Ashdod",
             "logo": null
           }
         },
@@ -3049,31 +3487,6 @@
         "channels": []
       },
       {
-        "title": "Mes Shahr Babak – Tractor",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "mes-shahr-babak-tractor",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 29, 2026, 06:45 PM",
-          "end_time_bst": "Dec 29, 2026, 09:45 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Mes Shahr Babak",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Tractor",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Sharjah – Al Nasr Dubai",
         "sport": "Football",
         "sub_category": "Football",
@@ -3167,6 +3580,31 @@
           },
           "team_b": {
             "name": "Gokulam (W)",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Mes Shahr Babak – Tractor",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "mes-shahr-babak-tractor",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 29, 2026, 07:45 PM",
+          "end_time_bst": "Dec 29, 2026, 10:45 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Mes Shahr Babak",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Tractor",
             "logo": null
           }
         },
