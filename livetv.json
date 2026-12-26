@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 26, 2026, 08:44 AM",
+  "last_updated": "Dec 26, 2026, 10:43 AM",
   "event_count": 212,
   "events": {
     "events": [
@@ -7,8 +7,8 @@
         "title": "Valkyrie (W) – AC Taipei (W)",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "valkyrie-w-ac-taipei-w",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -26,7 +26,17 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=ogEeRV4CkEg",
+            "raw_link": "https://www.youtube.com/watch?v=ogEeRV4CkEg|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Hualien (W) – Kaohsiung (W)",
