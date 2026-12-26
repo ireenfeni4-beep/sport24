@@ -1,49 +1,14 @@
 {
-  "last_updated": "Dec 26, 2026, 10:43 AM",
-  "event_count": 212,
+  "last_updated": "Dec 26, 2026, 12:49 PM",
+  "event_count": 213,
   "events": {
     "events": [
-      {
-        "title": "Valkyrie (W) – AC Taipei (W)",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "valkyrie-w-ac-taipei-w",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 26, 2026, 10:30 AM",
-          "end_time_bst": "Dec 26, 2026, 01:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Valkyrie (W)",
-            "logo": null
-          },
-          "team_b": {
-            "name": "AC Taipei (W)",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=ogEeRV4CkEg",
-            "raw_link": "https://www.youtube.com/watch?v=ogEeRV4CkEg|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
       {
         "title": "Hualien (W) – Kaohsiung (W)",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "hualien-w-kaohsiung-w",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -61,14 +26,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=n7AlF6advm8",
+            "raw_link": "https://www.youtube.com/watch?v=n7AlF6advm8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Taichung Sakura (W) – Taipei Bravo (W)",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "taichung-sakura-w-taipei-bravo-w",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -86,7 +61,17 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=WJCqeUwQWwQ",
+            "raw_link": "https://www.youtube.com/watch?v=WJCqeUwQWwQ|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Hang Yuan (W) – Taichung Blue (W)",
@@ -157,6 +142,31 @@
           },
           "team_b": {
             "name": "Fortis",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Fakirerpool – Brothers Union",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "fakirerpool-brothers-union",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 02:30 PM",
+          "end_time_bst": "Dec 26, 2026, 05:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Fakirerpool",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Brothers Union",
             "logo": null
           }
         },
@@ -5307,6 +5317,31 @@
           },
           "team_b": {
             "name": "UD Leiria",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Central Coast Mariners – Melbourne City",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "central-coast-mariners-melbourne-city",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 31, 2026, 11:15 AM",
+          "end_time_bst": "Dec 31, 2026, 02:15 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Central Coast Mariners",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Melbourne City",
             "logo": null
           }
         },
