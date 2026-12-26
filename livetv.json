@@ -1,113 +1,8 @@
 {
-  "last_updated": "Dec 26, 2026, 02:40 PM",
-  "event_count": 228,
+  "last_updated": "Dec 26, 2026, 04:32 PM",
+  "event_count": 225,
   "events": {
     "events": [
-      {
-        "title": "Hualien (W) – Kaohsiung (W)",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "hualien-w-kaohsiung-w",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 26, 2026, 01:00 PM",
-          "end_time_bst": "Dec 26, 2026, 04:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Hualien (W)",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Kaohsiung (W)",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=n7AlF6advm8",
-            "raw_link": "https://www.youtube.com/watch?v=n7AlF6advm8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Taichung Sakura (W) – Taipei Bravo (W)",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "taichung-sakura-w-taipei-bravo-w",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 26, 2026, 01:00 PM",
-          "end_time_bst": "Dec 26, 2026, 04:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Taichung Sakura (W)",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Taipei Bravo (W)",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=WJCqeUwQWwQ",
-            "raw_link": "https://www.youtube.com/watch?v=WJCqeUwQWwQ|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Hang Yuan (W) – Taichung Blue (W)",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "hang-yuan-w-taichung-blue-w",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 26, 2026, 01:30 PM",
-          "end_time_bst": "Dec 26, 2026, 04:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Hang Yuan (W)",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Taichung Blue (W)",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=7lM0jezgamg",
-            "raw_link": "https://www.youtube.com/watch?v=7lM0jezgamg|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
       {
         "title": "City Club – Abahani",
         "sport": "Football",
@@ -131,17 +26,7 @@
           }
         },
         "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=bUjFZ5Qu5d0",
-            "raw_link": "https://www.youtube.com/watch?v=bUjFZ5Qu5d0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
+        "channels": []
       },
       {
         "title": "Rahmatganj – Fortis",
@@ -166,17 +51,7 @@
           }
         },
         "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=t83Peg0suEc",
-            "raw_link": "https://www.youtube.com/watch?v=t83Peg0suEc|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
+        "channels": []
       },
       {
         "title": "Fakirerpool – Brothers Union",
@@ -201,17 +76,7 @@
           }
         },
         "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=fYg8omVTL74",
-            "raw_link": "https://www.youtube.com/watch?v=fYg8omVTL74|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
+        "channels": []
       },
       {
         "title": "Western Sydney – Newcastle Jets",
@@ -240,8 +105,8 @@
           {
             "channel_name": "Stream #1",
             "stream_type": "HLS",
-            "url": "https://a25.azplay59.me/hls/streama269484/index.m3u8?cst=7f531347dbe8e814ccebc1993598bd64",
-            "raw_link": "https://a25.azplay59.me/hls/streama269484/index.m3u8?cst=7f531347dbe8e814ccebc1993598bd64|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "url": "https://a25.azplay59.me/hls/streama269484/index.m3u8?cst=7223eb12542d475c2b3cb581ff075a40",
+            "raw_link": "https://a25.azplay59.me/hls/streama269484/index.m3u8?cst=7223eb12542d475c2b3cb581ff075a40|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://emb.tvp69.xyz/",
@@ -251,8 +116,8 @@
           {
             "channel_name": "Stream #2",
             "stream_type": "HLS",
-            "url": "https://a85.azplay59.me/hls/streama272109/index.m3u8?cst=c14e1db4b9ef2676b4d89d94caaa6c57",
-            "raw_link": "https://a85.azplay59.me/hls/streama272109/index.m3u8?cst=c14e1db4b9ef2676b4d89d94caaa6c57|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "url": "https://a123.azplay59.me/hls/streama272109/index.m3u8?cst=c234df9b00389f68690f9959c2dd055b",
+            "raw_link": "https://a123.azplay59.me/hls/streama272109/index.m3u8?cst=c234df9b00389f68690f9959c2dd055b|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://emb.tvp69.xyz/",
