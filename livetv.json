@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 26, 2026, 06:53 AM",
+  "last_updated": "Dec 26, 2026, 08:44 AM",
   "event_count": 212,
   "events": {
     "events": [
@@ -204,31 +204,6 @@
         "channels": []
       },
       {
-        "title": "Sheffield Utd – Middlesbrough",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "sheffield-utd-middlesbrough",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 26, 2026, 06:30 PM",
-          "end_time_bst": "Dec 26, 2026, 09:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Sheffield Utd",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Middlesbrough",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Bolton Wanderers – Burnley",
         "sport": "Football",
         "sub_category": "Football",
@@ -247,6 +222,31 @@
           },
           "team_b": {
             "name": "Burnley",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Sheffield Utd – Middlesbrough",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "sheffield-utd-middlesbrough",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 06:30 PM",
+          "end_time_bst": "Dec 26, 2026, 09:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Sheffield Utd",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Middlesbrough",
             "logo": null
           }
         },
@@ -372,6 +372,156 @@
           },
           "team_b": {
             "name": "Al-Gharraf",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Tottenham – Bournemouth",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "tottenham-bournemouth",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 09:00 PM",
+          "end_time_bst": "Dec 27, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Tottenham",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Bournemouth",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Ipswich Town – Brentford",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "ipswich-town-brentford",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 09:00 PM",
+          "end_time_bst": "Dec 27, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Ipswich Town",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Brentford",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Fulham – Brighton",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "fulham-brighton",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 09:00 PM",
+          "end_time_bst": "Dec 27, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Fulham",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Brighton",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Everton – Sunderland",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "everton-sunderland",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 09:00 PM",
+          "end_time_bst": "Dec 27, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Everton",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Sunderland",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Lincoln City – West Bromwich Albion",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "lincoln-city-west-bromwich-albion",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 09:00 PM",
+          "end_time_bst": "Dec 27, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Lincoln City",
+            "logo": null
+          },
+          "team_b": {
+            "name": "West Bromwich Albion",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Cardiff City – Millwall",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "cardiff-city-millwall",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 26, 2026, 09:00 PM",
+          "end_time_bst": "Dec 27, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Cardiff City",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Millwall",
             "logo": null
           }
         },
@@ -979,106 +1129,6 @@
         "channels": []
       },
       {
-        "title": "Tottenham – Bournemouth",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "tottenham-bournemouth",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 26, 2026, 09:00 PM",
-          "end_time_bst": "Dec 27, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Tottenham",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Bournemouth",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Ipswich Town – Brentford",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "ipswich-town-brentford",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 26, 2026, 09:00 PM",
-          "end_time_bst": "Dec 27, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Ipswich Town",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Brentford",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Fulham – Brighton",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "fulham-brighton",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 26, 2026, 09:00 PM",
-          "end_time_bst": "Dec 27, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Fulham",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Brighton",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Everton – Sunderland",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "everton-sunderland",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 26, 2026, 09:00 PM",
-          "end_time_bst": "Dec 27, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Everton",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Sunderland",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Wolverhampton – Swansea City",
         "sport": "Football",
         "sub_category": "Football",
@@ -1229,31 +1279,6 @@
         "channels": []
       },
       {
-        "title": "Lincoln City – West Bromwich Albion",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "lincoln-city-west-bromwich-albion",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 26, 2026, 09:00 PM",
-          "end_time_bst": "Dec 27, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Lincoln City",
-            "logo": null
-          },
-          "team_b": {
-            "name": "West Bromwich Albion",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Charlton Athletic – Southampton",
         "sport": "Football",
         "sub_category": "Football",
@@ -1272,31 +1297,6 @@
           },
           "team_b": {
             "name": "Southampton",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Cardiff City – Millwall",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "cardiff-city-millwall",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 26, 2026, 09:00 PM",
-          "end_time_bst": "Dec 27, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Cardiff City",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Millwall",
             "logo": null
           }
         },
