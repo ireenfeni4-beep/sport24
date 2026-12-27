@@ -1,11 +1,8 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="Football", Melbourne City – Auckland | Stream #1
+#EXTINF:-1 tvg-logo="" group-title="Football", Adelaide United – Central Coast Mariners | Stream #1
 #EXTVLCOPT:http-referrer=https://emb.tvp69.xyz/
 #EXTVLCOPT:http-origin=https://emb.tvp69.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a118.azplay59.me/hls/streama272109/index.m3u8?cst=27fec78bb1a65fff2ebd062bcb64919a|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Melbourne City – Auckland | Stream #2
-#EXTVLCOPT:http-referrer=https://emb.tvp69.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp69.xyz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a122.azplay59.me/hls/streama272617/index.m3u8?cst=f9a07a6000ddc2e4410422aa08fe712b|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a114.azplay59.me/hls/streama269484/index.m3u8?cst=33050533e31c60d31ce437fd2ded6f5b|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Red Star – Renown | YouTube Live #1
+https://www.youtube.com/watch?v=evzq8IZ3fkQ

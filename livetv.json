@@ -1,87 +1,14 @@
 {
-  "last_updated": "Dec 27, 2026, 02:41 PM",
+  "last_updated": "Dec 27, 2026, 04:31 PM",
   "event_count": 156,
   "events": {
     "events": [
       {
-        "title": "Melbourne City – Auckland",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "melbourne-city-auckland",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 27, 2026, 01:00 PM",
-          "end_time_bst": "Dec 27, 2026, 04:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Melbourne City",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Auckland",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a118.azplay59.me/hls/streama272109/index.m3u8?cst=27fec78bb1a65fff2ebd062bcb64919a",
-            "raw_link": "https://a118.azplay59.me/hls/streama272109/index.m3u8?cst=27fec78bb1a65fff2ebd062bcb64919a|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp69.xyz/",
-              "Origin": "https://emb.tvp69.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a122.azplay59.me/hls/streama272617/index.m3u8?cst=f9a07a6000ddc2e4410422aa08fe712b",
-            "raw_link": "https://a122.azplay59.me/hls/streama272617/index.m3u8?cst=f9a07a6000ddc2e4410422aa08fe712b|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp69.xyz/",
-              "Origin": "https://emb.tvp69.xyz"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Bhayangkara – Persik Kediri",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "bhayangkara-persik-kediri",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 27, 2026, 02:30 PM",
-          "end_time_bst": "Dec 27, 2026, 05:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Bhayangkara",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Persik Kediri",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Adelaide United – Central Coast Mariners",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "adelaide-united-central-coast-mariners",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -99,7 +26,79 @@
           }
         },
         "logo": null,
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a114.azplay59.me/hls/streama269484/index.m3u8?cst=33050533e31c60d31ce437fd2ded6f5b",
+            "raw_link": "https://a114.azplay59.me/hls/streama269484/index.m3u8?cst=33050533e31c60d31ce437fd2ded6f5b|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp69.xyz/",
+              "Origin": "https://emb.tvp69.xyz"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Bhayangkara – Persik Kediri",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "bhayangkara-persik-kediri",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 27, 2026, 03:15 PM",
+          "end_time_bst": "Dec 27, 2026, 06:15 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Bhayangkara",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Persik Kediri",
+            "logo": null
+          }
+        },
+        "logo": null,
         "channels": []
+      },
+      {
+        "title": "Red Star – Renown",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "red-star-renown",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 27, 2026, 03:30 PM",
+          "end_time_bst": "Dec 27, 2026, 06:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Red Star",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Renown",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=evzq8IZ3fkQ",
+            "raw_link": "https://www.youtube.com/watch?v=evzq8IZ3fkQ|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Chaves – Torreense",
