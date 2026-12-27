@@ -1,73 +1,14 @@
 {
-  "last_updated": "Dec 27, 2026, 10:47 AM",
+  "last_updated": "Dec 27, 2026, 12:49 PM",
   "event_count": 151,
   "events": {
     "events": [
       {
-        "title": "Melbourne City – Sydney",
+        "title": "Adelaide United – Central Coast Mariners",
         "sport": "Football",
         "sub_category": "Football",
         "status": "LIVE",
         "is_hot": true,
-        "slug": "melbourne-city-sydney",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 27, 2026, 10:15 AM",
-          "end_time_bst": "Dec 27, 2026, 01:15 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Melbourne City",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Sydney",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a93.azplay59.me/hls/streama272109/index.m3u8?cst=61094228b32c82c54ded9eb902090b41",
-            "raw_link": "https://a93.azplay59.me/hls/streama272109/index.m3u8?cst=61094228b32c82c54ded9eb902090b41|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp69.xyz/",
-              "Origin": "https://emb.tvp69.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a50.azplay59.me/hls/streama272616/index.m3u8?cst=b406789bbb98daf6b721a5c7eb0db436",
-            "raw_link": "https://a50.azplay59.me/hls/streama272616/index.m3u8?cst=b406789bbb98daf6b721a5c7eb0db436|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp69.xyz/",
-              "Origin": "https://emb.tvp69.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #3",
-            "stream_type": "HLS",
-            "url": "https://a52.azplay59.me/hls/streama272617/index.m3u8?cst=65ac60e6de332e84a7895b584174bbad",
-            "raw_link": "https://a52.azplay59.me/hls/streama272617/index.m3u8?cst=65ac60e6de332e84a7895b584174bbad|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp69.xyz/",
-              "Origin": "https://emb.tvp69.xyz"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Adelaide United – Central Coast Mariners",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
         "slug": "adelaide-united-central-coast-mariners",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -85,14 +26,26 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a114.azplay59.me/hls/streama268834/index.m3u8?cst=9d28cd78e7123d1e8dd65b8ede1ce238",
+            "raw_link": "https://a114.azplay59.me/hls/streama268834/index.m3u8?cst=9d28cd78e7123d1e8dd65b8ede1ce238|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp69.xyz/",
+              "Origin": "https://emb.tvp69.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Melbourne City – Auckland",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "melbourne-city-auckland",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -110,7 +63,41 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a115.azplay59.me/hls/streama272109/index.m3u8?cst=e439e57e98d624c78eda067a33a9011f",
+            "raw_link": "https://a115.azplay59.me/hls/streama272109/index.m3u8?cst=e439e57e98d624c78eda067a33a9011f|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp69.xyz/",
+              "Origin": "https://emb.tvp69.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a25.azplay59.me/hls/streama272616/index.m3u8?cst=1aec6eb1468829b86778d6fa58df960e",
+            "raw_link": "https://a25.azplay59.me/hls/streama272616/index.m3u8?cst=1aec6eb1468829b86778d6fa58df960e|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp69.xyz/",
+              "Origin": "https://emb.tvp69.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #3",
+            "stream_type": "HLS",
+            "url": "https://a120.azplay59.me/hls/streama272617/index.m3u8?cst=b0fb6b70fc8172bc17bb80ed9604a9c3",
+            "raw_link": "https://a120.azplay59.me/hls/streama272617/index.m3u8?cst=b0fb6b70fc8172bc17bb80ed9604a9c3|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp69.xyz/",
+              "Origin": "https://emb.tvp69.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Chaves – Torreense",
@@ -3806,6 +3793,31 @@
           },
           "team_b": {
             "name": "Adelaide United",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Newcastle Jets – Wellington Phoenix",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "newcastle-jets-wellington-phoenix",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 01, 2026, 12:00 PM",
+          "end_time_bst": "Jan 01, 2026, 03:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Newcastle Jets",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Wellington Phoenix",
             "logo": null
           }
         },
