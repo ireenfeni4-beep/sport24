@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 27, 2026, 06:51 AM",
+  "last_updated": "Dec 27, 2026, 08:46 AM",
   "event_count": 151,
   "events": {
     "events": [
@@ -7,8 +7,8 @@
         "title": "Cartagines – Alajuelense",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "cartagines-alajuelense",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -479,6 +479,31 @@
         "channels": []
       },
       {
+        "title": "Al Nassr – Al Wasl",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "al-nassr-al-wasl",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 27, 2026, 10:00 PM",
+          "end_time_bst": "Dec 28, 2026, 01:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Al Nassr",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Al Wasl",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Al-Muharraq – Al-Hidd",
         "sport": "Football",
         "sub_category": "Football",
@@ -547,31 +572,6 @@
           },
           "team_b": {
             "name": "Raja CA",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Al Nassr – Al Wasl",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "al-nassr-al-wasl",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 27, 2026, 10:00 PM",
-          "end_time_bst": "Dec 28, 2026, 01:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Al Nassr",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Al Wasl",
             "logo": null
           }
         },
@@ -654,31 +654,6 @@
         "channels": []
       },
       {
-        "title": "Al Sharkeyah-ENPPI – National Bank",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "al-sharkeyah-enppi-national-bank",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 28, 2026, 12:00 AM",
-          "end_time_bst": "Dec 28, 2026, 03:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Al Sharkeyah-ENPPI",
-            "logo": null
-          },
-          "team_b": {
-            "name": "National Bank",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Felgueiras – Academica",
         "sport": "Football",
         "sub_category": "Football",
@@ -697,6 +672,31 @@
           },
           "team_b": {
             "name": "Academica",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Al Sharkeyah-ENPPI – National Bank",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "al-sharkeyah-enppi-national-bank",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 28, 2026, 12:00 AM",
+          "end_time_bst": "Dec 28, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Al Sharkeyah-ENPPI",
+            "logo": null
+          },
+          "team_b": {
+            "name": "National Bank",
             "logo": null
           }
         },
