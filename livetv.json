@@ -1,51 +1,14 @@
 {
-  "last_updated": "Dec 28, 2026, 01:19 PM",
+  "last_updated": "Dec 28, 2026, 02:58 PM",
   "event_count": 170,
   "events": {
     "events": [
       {
-        "title": "Western Sydney – Canberra United",
+        "title": "Sydney – Macarthur",
         "sport": "Football",
         "sub_category": "Football",
         "status": "LIVE",
         "is_hot": true,
-        "slug": "western-sydney-canberra-united",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 28, 2026, 12:00 PM",
-          "end_time_bst": "Dec 28, 2026, 03:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Western Sydney",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Canberra United",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a51.azplay59.me/hls/streama270114/index.m3u8?cst=e87b1cdb4962395ab34f224a851f063c",
-            "raw_link": "https://a51.azplay59.me/hls/streama270114/index.m3u8?cst=e87b1cdb4962395ab34f224a851f063c|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp69.xyz/",
-              "Origin": "https://emb.tvp69.xyz"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Sydney – Macarthur",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
         "slug": "sydney-macarthur",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -63,7 +26,30 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a121.azplay59.me/hls/streama272109/index.m3u8?cst=317f0b7cc46e67e93467e8e12d884c0b",
+            "raw_link": "https://a121.azplay59.me/hls/streama272109/index.m3u8?cst=317f0b7cc46e67e93467e8e12d884c0b|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp69.xyz/",
+              "Origin": "https://emb.tvp69.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a52.azplay59.me/hls/streama272804/index.m3u8?cst=65df5d546623e1eee30de242b0b877e6",
+            "raw_link": "https://a52.azplay59.me/hls/streama272804/index.m3u8?cst=65df5d546623e1eee30de242b0b877e6|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp69.xyz/",
+              "Origin": "https://emb.tvp69.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "East Bengal (W) – Kickstart (W)",
@@ -1834,6 +1820,31 @@
           },
           "team_b": {
             "name": "Perth Glory",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Jordan – Lebanon",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "jordan-lebanon",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 30, 2026, 03:00 PM",
+          "end_time_bst": "Dec 30, 2026, 06:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Jordan",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Lebanon",
             "logo": null
           }
         },
