@@ -1,39 +1,14 @@
 {
-  "last_updated": "Dec 28, 2026, 06:54 PM",
-  "event_count": 188,
+  "last_updated": "Dec 28, 2026, 08:51 PM",
+  "event_count": 201,
   "events": {
     "events": [
-      {
-        "title": "Borneo – Madura United",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "borneo-madura-united",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 28, 2026, 06:00 PM",
-          "end_time_bst": "Dec 28, 2026, 09:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Borneo",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Madura United",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
       {
         "title": "East Bengal (W) – Kickstart (W)",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "east-bengal-w-kickstart-w",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -51,14 +26,42 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=wtDPWjOlnjo",
+            "raw_link": "https://www.youtube.com/watch?v=wtDPWjOlnjo|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          },
+          {
+            "channel_name": "YouTube Live #2",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=XMBJICdUYmw",
+            "raw_link": "https://www.youtube.com/watch?v=XMBJICdUYmw|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          },
+          {
+            "channel_name": "YouTube Live #3",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=TRXV6gsxhqc",
+            "raw_link": "https://www.youtube.com/watch?v=TRXV6gsxhqc|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Tamworth – Kidderminster",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "tamworth-kidderminster",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -82,8 +85,8 @@
         "title": "Sutton United – Southend United",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "sutton-united-southend-united",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -107,8 +110,8 @@
         "title": "Hornchurch – Boreham Wood",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "hornchurch-boreham-wood",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -132,8 +135,8 @@
         "title": "Halifax Town – Scunthorpe Utd",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "halifax-town-scunthorpe-utd",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -157,8 +160,8 @@
         "title": "Carlisle Utd – Hartlepool Utd",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "carlisle-utd-hartlepool-utd",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -182,8 +185,8 @@
         "title": "Altrincham – Barrow",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "altrincham-barrow",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -207,8 +210,8 @@
         "title": "AFC Fylde – Gateshead",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "afc-fylde-gateshead",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -232,8 +235,8 @@
         "title": "Al Mokawloon – Abu Qir Fertilizers",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "al-mokawloon-abu-qir-fertilizers",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -257,8 +260,8 @@
         "title": "El Gouna – Ghazl El Mehalla",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "el-gouna-ghazl-el-mehalla",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -282,8 +285,8 @@
         "title": "Newroz – Erbil",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "newroz-erbil",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -307,8 +310,8 @@
         "title": "Globe Soccer Awards",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "globe-soccer-awards",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -326,14 +329,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=waI1T8YME0M",
+            "raw_link": "https://www.youtube.com/watch?v=waI1T8YME0M|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Worthing – Aldershot Town",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "worthing-aldershot-town",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -357,8 +370,8 @@
         "title": "Woking – Yeovil Town",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "woking-yeovil-town",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -382,8 +395,8 @@
         "title": "Southport – Chester",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "southport-chester",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -407,8 +420,8 @@
         "title": "Merthyr Town – Brackley Town",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "merthyr-town-brackley-town",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -432,8 +445,8 @@
         "title": "Dag & Red – Maidstone Utd",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "dag-red-maidstone-utd",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -457,8 +470,8 @@
         "title": "Weston Super Mare – Truro City",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "weston-super-mare-truro-city",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -679,6 +692,31 @@
         "channels": []
       },
       {
+        "title": "Mes Shahr Babak – Tractor",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "mes-shahr-babak-tractor",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 29, 2026, 06:45 PM",
+          "end_time_bst": "Dec 29, 2026, 09:45 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Mes Shahr Babak",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Tractor",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Sharjah – Al Nasr Dubai",
         "sport": "Football",
         "sub_category": "Football",
@@ -772,31 +810,6 @@
           },
           "team_b": {
             "name": "Gokulam (W)",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Mes Shahr Babak – Tractor",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "mes-shahr-babak-tractor",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 29, 2026, 07:45 PM",
-          "end_time_bst": "Dec 29, 2026, 10:45 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Mes Shahr Babak",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Tractor",
             "logo": null
           }
         },
@@ -4697,6 +4710,356 @@
           },
           "team_b": {
             "name": "Dundee United",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "United – Al Ain",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "united-al-ain",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2026, 06:55 PM",
+          "end_time_bst": "Jan 02, 2026, 09:55 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "United",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Al Ain",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Al Dhafra – Ajman",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "al-dhafra-ajman",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2026, 06:55 PM",
+          "end_time_bst": "Jan 02, 2026, 09:55 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Al Dhafra",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Ajman",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Maccabi Haifa – Kiryat Shmona",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "maccabi-haifa-kiryat-shmona",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2026, 07:00 PM",
+          "end_time_bst": "Jan 02, 2026, 10:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Maccabi Haifa",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Kiryat Shmona",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Rayo Vallecano – Atletico Madrid",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "rayo-vallecano-atletico-madrid",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2026, 07:00 PM",
+          "end_time_bst": "Jan 02, 2026, 10:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Rayo Vallecano",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Atletico Madrid",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Eibar – Real Sociedad B",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "eibar-real-sociedad-b",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2026, 07:00 PM",
+          "end_time_bst": "Jan 02, 2026, 10:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Eibar",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Real Sociedad B",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Novara – Juventus NG",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "novara-juventus-ng",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2026, 07:30 PM",
+          "end_time_bst": "Jan 02, 2026, 10:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Novara",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Juventus NG",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Torres – Livorno",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "torres-livorno",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2026, 07:30 PM",
+          "end_time_bst": "Jan 02, 2026, 10:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Torres",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Livorno",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Spezia – Grosseto",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "spezia-grosseto",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2026, 07:30 PM",
+          "end_time_bst": "Jan 02, 2026, 10:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Spezia",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Grosseto",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Pianese – Campobasso",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "pianese-campobasso",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2026, 07:30 PM",
+          "end_time_bst": "Jan 02, 2026, 10:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Pianese",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Campobasso",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Forli – Sambenedettese",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "forli-sambenedettese",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2026, 07:30 PM",
+          "end_time_bst": "Jan 02, 2026, 10:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Forli",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Sambenedettese",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Sorrento – Salernitana",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "sorrento-salernitana",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2026, 07:30 PM",
+          "end_time_bst": "Jan 02, 2026, 10:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Sorrento",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Salernitana",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Al Faisaly – Al-Riyadh",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "al-faisaly-al-riyadh",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2026, 07:30 PM",
+          "end_time_bst": "Jan 02, 2026, 10:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Al Faisaly",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Al-Riyadh",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Torino – Venezia",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "torino-venezia",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2026, 08:00 PM",
+          "end_time_bst": "Jan 02, 2026, 11:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Torino",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Venezia",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Fiorentina – Lazio",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "fiorentina-lazio",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2026, 08:00 PM",
+          "end_time_bst": "Jan 02, 2026, 11:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Fiorentina",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Lazio",
             "logo": null
           }
         },
