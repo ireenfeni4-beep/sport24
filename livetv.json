@@ -1,55 +1,67 @@
 {
-  "last_updated": "Dec 28, 2026, 02:58 PM",
-  "event_count": 170,
+  "last_updated": "Dec 28, 2026, 04:51 PM",
+  "event_count": 184,
   "events": {
     "events": [
       {
-        "title": "Sydney – Macarthur",
+        "title": "Colombo – Sea Hawks",
         "sport": "Football",
         "sub_category": "Football",
         "status": "LIVE",
         "is_hot": true,
-        "slug": "sydney-macarthur",
+        "slug": "colombo-sea-hawks",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 28, 2026, 02:00 PM",
-          "end_time_bst": "Dec 28, 2026, 05:00 PM"
+          "start_time_bst": "Dec 28, 2026, 03:30 PM",
+          "end_time_bst": "Dec 28, 2026, 06:30 PM"
         },
         "teams": {
           "team_a": {
-            "name": "Sydney",
+            "name": "Colombo",
             "logo": null
           },
           "team_b": {
-            "name": "Macarthur",
+            "name": "Sea Hawks",
             "logo": null
           }
         },
         "logo": null,
         "channels": [
           {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a121.azplay59.me/hls/streama272109/index.m3u8?cst=317f0b7cc46e67e93467e8e12d884c0b",
-            "raw_link": "https://a121.azplay59.me/hls/streama272109/index.m3u8?cst=317f0b7cc46e67e93467e8e12d884c0b|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=uAYncxVoUcI",
+            "raw_link": "https://www.youtube.com/watch?v=uAYncxVoUcI|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp69.xyz/",
-              "Origin": "https://emb.tvp69.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a52.azplay59.me/hls/streama272804/index.m3u8?cst=65df5d546623e1eee30de242b0b877e6",
-            "raw_link": "https://a52.azplay59.me/hls/streama272804/index.m3u8?cst=65df5d546623e1eee30de242b0b877e6|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp69.xyz/",
-              "Origin": "https://emb.tvp69.xyz"
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
             }
           }
         ]
+      },
+      {
+        "title": "Borneo – Madura United",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "borneo-madura-united",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 28, 2026, 06:00 PM",
+          "end_time_bst": "Dec 28, 2026, 09:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Borneo",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Madura United",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
       },
       {
         "title": "East Bengal (W) – Kickstart (W)",
@@ -70,6 +82,181 @@
           },
           "team_b": {
             "name": "Kickstart (W)",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Tamworth – Kidderminster",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "tamworth-kidderminster",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 28, 2026, 09:00 PM",
+          "end_time_bst": "Dec 29, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Tamworth",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Kidderminster",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Sutton United – Southend United",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "sutton-united-southend-united",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 28, 2026, 09:00 PM",
+          "end_time_bst": "Dec 29, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Sutton United",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Southend United",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Hornchurch – Boreham Wood",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "hornchurch-boreham-wood",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 28, 2026, 09:00 PM",
+          "end_time_bst": "Dec 29, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Hornchurch",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Boreham Wood",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Halifax Town – Scunthorpe Utd",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "halifax-town-scunthorpe-utd",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 28, 2026, 09:00 PM",
+          "end_time_bst": "Dec 29, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Halifax Town",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Scunthorpe Utd",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Carlisle Utd – Hartlepool Utd",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "carlisle-utd-hartlepool-utd",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 28, 2026, 09:00 PM",
+          "end_time_bst": "Dec 29, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Carlisle Utd",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Hartlepool Utd",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Altrincham – Barrow",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "altrincham-barrow",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 28, 2026, 09:00 PM",
+          "end_time_bst": "Dec 29, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Altrincham",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Barrow",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "AFC Fylde – Gateshead",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "afc-fylde-gateshead",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 28, 2026, 09:00 PM",
+          "end_time_bst": "Dec 29, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "AFC Fylde",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Gateshead",
             "logo": null
           }
         },
@@ -170,6 +357,156 @@
           },
           "team_b": {
             "name": "Globe Soccer Awards",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Worthing – Aldershot Town",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "worthing-aldershot-town",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 28, 2026, 09:00 PM",
+          "end_time_bst": "Dec 29, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Worthing",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Aldershot Town",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Woking – Yeovil Town",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "woking-yeovil-town",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 28, 2026, 09:00 PM",
+          "end_time_bst": "Dec 29, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Woking",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Yeovil Town",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Southport – Chester",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "southport-chester",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 28, 2026, 09:00 PM",
+          "end_time_bst": "Dec 29, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Southport",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Chester",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Merthyr Town – Brackley Town",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "merthyr-town-brackley-town",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 28, 2026, 09:00 PM",
+          "end_time_bst": "Dec 29, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Merthyr Town",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Brackley Town",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Dag & Red – Maidstone Utd",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "dag-red-maidstone-utd",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 28, 2026, 09:00 PM",
+          "end_time_bst": "Dec 29, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Dag & Red",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Maidstone Utd",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Weston Super Mare – Truro City",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "weston-super-mare-truro-city",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 28, 2026, 09:00 PM",
+          "end_time_bst": "Dec 29, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Weston Super Mare",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Truro City",
             "logo": null
           }
         },
