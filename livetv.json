@@ -1,33 +1,8 @@
 {
-  "last_updated": "Dec 28, 2026, 04:34 AM",
-  "event_count": 167,
+  "last_updated": "Dec 28, 2026, 06:56 AM",
+  "event_count": 166,
   "events": {
     "events": [
-      {
-        "title": "Farense – Portimonense",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "farense-portimonense",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 28, 2026, 02:30 AM",
-          "end_time_bst": "Dec 28, 2026, 05:30 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Farense",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Portimonense",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
       {
         "title": "Western Sydney – Canberra United",
         "sport": "Football",
