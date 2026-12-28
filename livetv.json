@@ -1,49 +1,14 @@
 {
-  "last_updated": "Dec 28, 2026, 04:51 PM",
-  "event_count": 184,
+  "last_updated": "Dec 28, 2026, 06:54 PM",
+  "event_count": 188,
   "events": {
     "events": [
-      {
-        "title": "Colombo – Sea Hawks",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "colombo-sea-hawks",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 28, 2026, 03:30 PM",
-          "end_time_bst": "Dec 28, 2026, 06:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Colombo",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Sea Hawks",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=uAYncxVoUcI",
-            "raw_link": "https://www.youtube.com/watch?v=uAYncxVoUcI|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
       {
         "title": "Borneo – Madura United",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "borneo-madura-united",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -657,6 +622,31 @@
           },
           "team_b": {
             "name": "Wellington Phoenix",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Bashundhara Kings – PWD SC",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "bashundhara-kings-pwd-sc",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 29, 2026, 02:30 PM",
+          "end_time_bst": "Dec 29, 2026, 05:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Bashundhara Kings",
+            "logo": null
+          },
+          "team_b": {
+            "name": "PWD SC",
             "logo": null
           }
         },
@@ -4464,6 +4454,31 @@
         "channels": []
       },
       {
+        "title": "Colwyn Bay – Caernarfon Town",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "colwyn-bay-caernarfon-town",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 01, 2026, 11:15 PM",
+          "end_time_bst": "Jan 02, 2026, 02:15 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Colwyn Bay",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Caernarfon Town",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Burnley – Sheffield Utd",
         "sport": "Football",
         "sub_category": "Football",
@@ -4607,6 +4622,81 @@
           },
           "team_b": {
             "name": "Adelaide United",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Cagliari – Genoa",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "cagliari-genoa",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2026, 05:30 PM",
+          "end_time_bst": "Jan 02, 2026, 08:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Cagliari",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Genoa",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Brighton – Manchester Utd",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "brighton-manchester-utd",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2026, 06:30 PM",
+          "end_time_bst": "Jan 02, 2026, 09:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Brighton",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Manchester Utd",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Dundee – Dundee United",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "dundee-dundee-united",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2026, 06:30 PM",
+          "end_time_bst": "Jan 02, 2026, 09:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Dundee",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Dundee United",
             "logo": null
           }
         },
