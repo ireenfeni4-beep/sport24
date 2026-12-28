@@ -1,449 +1,14 @@
 {
-  "last_updated": "Dec 28, 2026, 10:49 PM",
-  "event_count": 228,
+  "last_updated": "Dec 29, 2026, 12:46 AM",
+  "event_count": 226,
   "events": {
     "events": [
-      {
-        "title": "Tamworth – Kidderminster",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "tamworth-kidderminster",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 28, 2026, 09:00 PM",
-          "end_time_bst": "Dec 29, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Tamworth",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Kidderminster",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Sutton United – Southend United",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "sutton-united-southend-united",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 28, 2026, 09:00 PM",
-          "end_time_bst": "Dec 29, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Sutton United",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Southend United",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Hornchurch – Boreham Wood",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "hornchurch-boreham-wood",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 28, 2026, 09:00 PM",
-          "end_time_bst": "Dec 29, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Hornchurch",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Boreham Wood",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Halifax Town – Scunthorpe Utd",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "halifax-town-scunthorpe-utd",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 28, 2026, 09:00 PM",
-          "end_time_bst": "Dec 29, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Halifax Town",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Scunthorpe Utd",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Carlisle Utd – Hartlepool Utd",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "carlisle-utd-hartlepool-utd",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 28, 2026, 09:00 PM",
-          "end_time_bst": "Dec 29, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Carlisle Utd",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Hartlepool Utd",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Altrincham – Barrow",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "altrincham-barrow",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 28, 2026, 09:00 PM",
-          "end_time_bst": "Dec 29, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Altrincham",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Barrow",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "AFC Fylde – Gateshead",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "afc-fylde-gateshead",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 28, 2026, 09:00 PM",
-          "end_time_bst": "Dec 29, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "AFC Fylde",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Gateshead",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Al Mokawloon – Abu Qir Fertilizers",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "al-mokawloon-abu-qir-fertilizers",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 28, 2026, 09:00 PM",
-          "end_time_bst": "Dec 29, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Al Mokawloon",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Abu Qir Fertilizers",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "El Gouna – Ghazl El Mehalla",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "el-gouna-ghazl-el-mehalla",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 28, 2026, 09:00 PM",
-          "end_time_bst": "Dec 29, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "El Gouna",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Ghazl El Mehalla",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Newroz – Erbil",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "newroz-erbil",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 28, 2026, 09:00 PM",
-          "end_time_bst": "Dec 29, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Newroz",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Erbil",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Globe Soccer Awards",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "globe-soccer-awards",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 28, 2026, 09:00 PM",
-          "end_time_bst": "Dec 29, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Globe Soccer Awards",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Globe Soccer Awards",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=waI1T8YME0M",
-            "raw_link": "https://www.youtube.com/watch?v=waI1T8YME0M|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Worthing – Aldershot Town",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "worthing-aldershot-town",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 28, 2026, 09:00 PM",
-          "end_time_bst": "Dec 29, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Worthing",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Aldershot Town",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Woking – Yeovil Town",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "woking-yeovil-town",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 28, 2026, 09:00 PM",
-          "end_time_bst": "Dec 29, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Woking",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Yeovil Town",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Southport – Chester",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "southport-chester",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 28, 2026, 09:00 PM",
-          "end_time_bst": "Dec 29, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Southport",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Chester",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Merthyr Town – Brackley Town",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "merthyr-town-brackley-town",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 28, 2026, 09:00 PM",
-          "end_time_bst": "Dec 29, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Merthyr Town",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Brackley Town",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Dag & Red – Maidstone Utd",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "dag-red-maidstone-utd",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 28, 2026, 09:00 PM",
-          "end_time_bst": "Dec 29, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Dag & Red",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Maidstone Utd",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Weston Super Mare – Truro City",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "weston-super-mare-truro-city",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 28, 2026, 09:00 PM",
-          "end_time_bst": "Dec 29, 2026, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Weston Super Mare",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Truro City",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
       {
         "title": "Maritimo – Braga",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "maritimo-braga",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -461,14 +26,59 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a49.azplay59.me/hls/streama268995/index.m3u8?cst=89569000d0642468ef786660030ab1ee",
+            "raw_link": "https://a49.azplay59.me/hls/streama268995/index.m3u8?cst=89569000d0642468ef786660030ab1ee|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp69.xyz/",
+              "Origin": "https://emb.tvp69.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a94.azplay59.me/hls/streama271192/index.m3u8?cst=cb4e11828bcdf461a8a663790b7478d6",
+            "raw_link": "https://a94.azplay59.me/hls/streama271192/index.m3u8?cst=cb4e11828bcdf461a8a663790b7478d6|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp69.xyz/",
+              "Origin": "https://emb.tvp69.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #3",
+            "stream_type": "HLS",
+            "url": "https://a85.azplay59.me/hls/streama272096/index.m3u8?cst=c892a781cfd8cfc61b768337b1bb8321",
+            "raw_link": "https://a85.azplay59.me/hls/streama272096/index.m3u8?cst=c892a781cfd8cfc61b768337b1bb8321|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp69.xyz/",
+              "Origin": "https://emb.tvp69.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #4",
+            "stream_type": "HLS",
+            "url": "https://a118.azplay59.me/hls/streama272804/index.m3u8?cst=56eb0dae75e236c17bc8830ee7f0d41b",
+            "raw_link": "https://a118.azplay59.me/hls/streama272804/index.m3u8?cst=56eb0dae75e236c17bc8830ee7f0d41b|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp69.xyz/",
+              "Origin": "https://emb.tvp69.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "El Qanah – Petrojet",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "el-qanah-petrojet",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -492,8 +102,8 @@
         "title": "Al-Ahly Cairo – Al Ittihad",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "al-ahly-cairo-al-ittihad",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -517,8 +127,8 @@
         "title": "Gil Vicente – Arouca",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "gil-vicente-arouca",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -536,7 +146,19 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a93.azplay59.me/hls/streama269441/index.m3u8?cst=d26b0a8d08484b8c8140f6736ee8a0dc",
+            "raw_link": "https://a93.azplay59.me/hls/streama269441/index.m3u8?cst=d26b0a8d08484b8c8140f6736ee8a0dc|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp69.xyz/",
+              "Origin": "https://emb.tvp69.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Porto – Nacional",
@@ -2289,6 +1911,31 @@
         "channels": []
       },
       {
+        "title": "Newroz – Erbil",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "newroz-erbil",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 30, 2026, 10:00 PM",
+          "end_time_bst": "Dec 31, 2026, 01:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Newroz",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Erbil",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Al-Quwa – Al Jolan",
         "sport": "Football",
         "sub_category": "Football",
@@ -2932,6 +2579,31 @@
           },
           "team_b": {
             "name": "UD Leiria",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Cartagines – Deportivo Saprissa",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "cartagines-deportivo-saprissa",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 31, 2026, 08:00 AM",
+          "end_time_bst": "Dec 31, 2026, 11:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Cartagines",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Deportivo Saprissa",
             "logo": null
           }
         },
@@ -5707,6 +5379,331 @@
           },
           "team_b": {
             "name": "Al-Khaleej",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Roma – Frosinone",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "roma-frosinone",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2026, 11:00 PM",
+          "end_time_bst": "Jan 03, 2026, 02:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Roma",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Frosinone",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Nea Salamina – AEL Limassol",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "nea-salamina-ael-limassol",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2026, 11:00 PM",
+          "end_time_bst": "Jan 03, 2026, 02:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Nea Salamina",
+            "logo": null
+          },
+          "team_b": {
+            "name": "AEL Limassol",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Bournemouth – Aston Villa",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "bournemouth-aston-villa",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2026, 11:30 PM",
+          "end_time_bst": "Jan 03, 2026, 02:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Bournemouth",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Aston Villa",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Maccabi Petah Tikva – Beitar Jerusalem",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "maccabi-petah-tikva-beitar-jerusalem",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2026, 11:30 PM",
+          "end_time_bst": "Jan 03, 2026, 02:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Maccabi Petah Tikva",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Beitar Jerusalem",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Real Sociedad – Osasuna",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "real-sociedad-osasuna",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2026, 11:30 PM",
+          "end_time_bst": "Jan 03, 2026, 02:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Real Sociedad",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Osasuna",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Real Valladolid – Burgos",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "real-valladolid-burgos",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2026, 11:30 PM",
+          "end_time_bst": "Jan 03, 2026, 02:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Real Valladolid",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Burgos",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Clermont – Pau",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "clermont-pau",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 12:00 AM",
+          "end_time_bst": "Jan 03, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Clermont",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Pau",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Rodez – Red Star",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "rodez-red-star",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 12:00 AM",
+          "end_time_bst": "Jan 03, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Rodez",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Red Star",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Montpellier – Guingamp",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "montpellier-guingamp",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 12:00 AM",
+          "end_time_bst": "Jan 03, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Montpellier",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Guingamp",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Grenoble – Sochaux",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "grenoble-sochaux",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 12:00 AM",
+          "end_time_bst": "Jan 03, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Grenoble",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Sochaux",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Dunkerque – Boulogne",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "dunkerque-boulogne",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 12:00 AM",
+          "end_time_bst": "Jan 03, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Dunkerque",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Boulogne",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Dijon – Nantes",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "dijon-nantes",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 12:00 AM",
+          "end_time_bst": "Jan 03, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Dijon",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Nantes",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Globe Soccer Awards",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "globe-soccer-awards",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 28, 2026, 09:00 PM",
+          "end_time_bst": "Dec 29, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Globe Soccer Awards",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Globe Soccer Awards",
             "logo": null
           }
         },
