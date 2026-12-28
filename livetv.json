@@ -1,6 +1,6 @@
 {
-  "last_updated": "Dec 28, 2026, 08:50 AM",
-  "event_count": 166,
+  "last_updated": "Dec 28, 2026, 11:03 AM",
+  "event_count": 167,
   "events": {
     "events": [
       {
@@ -4147,6 +4147,31 @@
           },
           "team_b": {
             "name": "Everton",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Wellington Phoenix – Newcastle Jets",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "wellington-phoenix-newcastle-jets",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2026, 10:00 AM",
+          "end_time_bst": "Jan 02, 2026, 01:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Wellington Phoenix",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Newcastle Jets",
             "logo": null
           }
         },
