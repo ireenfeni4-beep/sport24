@@ -1,114 +1,14 @@
 {
-  "last_updated": "Dec 29, 2026, 04:49 PM",
-  "event_count": 233,
+  "last_updated": "Dec 29, 2026, 06:52 PM",
+  "event_count": 237,
   "events": {
     "events": [
-      {
-        "title": "Bashundhara Kings – PWD SC",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "bashundhara-kings-pwd-sc",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 29, 2026, 02:30 PM",
-          "end_time_bst": "Dec 29, 2026, 05:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Bashundhara Kings",
-            "logo": null
-          },
-          "team_b": {
-            "name": "PWD SC",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "City Club – Dhaka Wanderers Club",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "city-club-dhaka-wanderers-club",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 29, 2026, 02:30 PM",
-          "end_time_bst": "Dec 29, 2026, 05:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "City Club",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Dhaka Wanderers Club",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Melbourne Victory – Wellington Phoenix",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "melbourne-victory-wellington-phoenix",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 29, 2026, 02:45 PM",
-          "end_time_bst": "Dec 29, 2026, 05:45 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Melbourne Victory",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Wellington Phoenix",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Up Country Lions – Blue Star",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "up-country-lions-blue-star",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 29, 2026, 03:30 PM",
-          "end_time_bst": "Dec 29, 2026, 06:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Up Country Lions",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Blue Star",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
       {
         "title": "Kheybar Khorramabad – Esteghlal Tehran",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "kheybar-khorramabad-esteghlal-tehran",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -126,14 +26,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=7U4XYOOoj-0",
+            "raw_link": "https://www.youtube.com/watch?v=7U4XYOOoj-0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Mes Shahr Babak – Tractor",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "mes-shahr-babak-tractor",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -151,14 +61,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=RsMHSd0YZFk",
+            "raw_link": "https://www.youtube.com/watch?v=RsMHSd0YZFk|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Sharjah – Al Nasr Dubai",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "sharjah-al-nasr-dubai",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -182,8 +102,8 @@
         "title": "United – Khor Fakkan",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "united-khor-fakkan",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -207,8 +127,8 @@
         "title": "Al-Arabi Irbid – Al-Hussein",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "al-arabi-irbid-al-hussein",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -454,6 +374,31 @@
         "channels": []
       },
       {
+        "title": "Wrexham – Blackburn",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "wrexham-blackburn",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 30, 2026, 12:00 AM",
+          "end_time_bst": "Dec 30, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Wrexham",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Blackburn",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Modern Sport – Al Masry",
         "sport": "Football",
         "sub_category": "Football",
@@ -497,31 +442,6 @@
           },
           "team_b": {
             "name": "Smouha",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Wrexham – Blackburn",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "wrexham-blackburn",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 30, 2026, 12:00 AM",
-          "end_time_bst": "Dec 30, 2026, 03:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Wrexham",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Blackburn",
             "logo": null
           }
         },
@@ -747,31 +667,6 @@
           },
           "team_b": {
             "name": "Charlton Athletic",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Millwall – Portsmouth",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "millwall-portsmouth",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 30, 2026, 01:45 AM",
-          "end_time_bst": "Dec 30, 2026, 04:45 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Millwall",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Portsmouth",
             "logo": null
           }
         },
@@ -1397,6 +1292,31 @@
           },
           "team_b": {
             "name": "Shrewsbury Town",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Millwall – Portsmouth",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "millwall-portsmouth",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 30, 2026, 01:45 AM",
+          "end_time_bst": "Dec 30, 2026, 04:45 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Millwall",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Portsmouth",
             "logo": null
           }
         },
@@ -2822,6 +2742,56 @@
           },
           "team_b": {
             "name": "Macarthur",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Bangladesh Police – Bashundhara Kings",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "bangladesh-police-bashundhara-kings",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 01, 2026, 02:00 PM",
+          "end_time_bst": "Jan 01, 2026, 05:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Bangladesh Police",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Bashundhara Kings",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Mohammedan – Brothers Union",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "mohammedan-brothers-union",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 01, 2026, 02:30 PM",
+          "end_time_bst": "Jan 01, 2026, 05:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Mohammedan",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Brothers Union",
             "logo": null
           }
         },
@@ -5822,6 +5792,156 @@
           },
           "team_b": {
             "name": "Perth Glory",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "East Bengal – Odisha",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "east-bengal-odisha",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 05:30 PM",
+          "end_time_bst": "Jan 03, 2026, 08:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "East Bengal",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Odisha",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Inter – Sassuolo",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "inter-sassuolo",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 05:30 PM",
+          "end_time_bst": "Jan 03, 2026, 08:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Inter",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Sassuolo",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Lumezzane – Ospitaletto",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "lumezzane-ospitaletto",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 05:30 PM",
+          "end_time_bst": "Jan 03, 2026, 08:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Lumezzane",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Ospitaletto",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Foggia – Crotone",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "foggia-crotone",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 05:30 PM",
+          "end_time_bst": "Jan 03, 2026, 08:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Foggia",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Crotone",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Cavese – Bari",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "cavese-bari",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 05:30 PM",
+          "end_time_bst": "Jan 03, 2026, 08:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Cavese",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Bari",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Rangers – Celtic",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "rangers-celtic",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 06:00 PM",
+          "end_time_bst": "Jan 03, 2026, 09:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Rangers",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Celtic",
             "logo": null
           }
         },
