@@ -1,171 +1,8 @@
 {
-  "last_updated": "Dec 29, 2026, 08:46 PM",
-  "event_count": 253,
+  "last_updated": "Dec 29, 2026, 10:46 PM",
+  "event_count": 270,
   "events": {
     "events": [
-      {
-        "title": "Mes Shahr Babak – Tractor",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "mes-shahr-babak-tractor",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 29, 2026, 06:45 PM",
-          "end_time_bst": "Dec 29, 2026, 09:45 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Mes Shahr Babak",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Tractor",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Sharjah – Al Nasr Dubai",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "sharjah-al-nasr-dubai",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 29, 2026, 06:55 PM",
-          "end_time_bst": "Dec 29, 2026, 09:55 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Sharjah",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Al Nasr Dubai",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "United – Khor Fakkan",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "united-khor-fakkan",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 29, 2026, 06:55 PM",
-          "end_time_bst": "Dec 29, 2026, 09:55 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "United",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Khor Fakkan",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Al-Arabi Irbid – Al-Hussein",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "al-arabi-irbid-al-hussein",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 29, 2026, 07:00 PM",
-          "end_time_bst": "Dec 29, 2026, 10:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Al-Arabi Irbid",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Al-Hussein",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=w0FWcREFlsE",
-            "raw_link": "https://www.youtube.com/watch?v=w0FWcREFlsE|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Garhwal United (W) – Gokulam (W)",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "garhwal-united-w-gokulam-w",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 29, 2026, 07:30 PM",
-          "end_time_bst": "Dec 29, 2026, 10:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Garhwal United (W)",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Gokulam (W)",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=Smt1yJt_-YU",
-            "raw_link": "https://www.youtube.com/watch?v=Smt1yJt_-YU|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          },
-          {
-            "channel_name": "YouTube Live #2",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=Z90Z0oAYqpc",
-            "raw_link": "https://www.youtube.com/watch?v=Z90Z0oAYqpc|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          },
-          {
-            "channel_name": "YouTube Live #3",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=Fe22HgEFXws",
-            "raw_link": "https://www.youtube.com/watch?v=Fe22HgEFXws|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
       {
         "title": "Al-Talaba – Al-Mosul",
         "sport": "Football",
@@ -189,7 +26,26 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=-CkzcBdNUwM",
+            "raw_link": "https://www.youtube.com/watch?v=-CkzcBdNUwM|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          },
+          {
+            "channel_name": "YouTube Live #2",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=KGUgpOel7F4",
+            "raw_link": "https://www.youtube.com/watch?v=KGUgpOel7F4|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Wadi Degla – Asyut Petroleum",
@@ -242,11 +98,36 @@
         "channels": []
       },
       {
+        "title": "Al-Wehda Mecca – Jeddah Club",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "al-wehda-mecca-jeddah-club",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 29, 2026, 09:25 PM",
+          "end_time_bst": "Dec 30, 2026, 12:25 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Al-Wehda Mecca",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Jeddah Club",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Al Ain – Ajman",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "al-ain-ajman",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -270,8 +151,8 @@
         "title": "Al-Wehdat – Al-Jazeera Amman",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "al-wehdat-al-jazeera-amman",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -289,7 +170,17 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=OSxnpcYa4PQ",
+            "raw_link": "https://www.youtube.com/watch?v=OSxnpcYa4PQ|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Kiryat Shmona – Hapoel Jerusalem",
@@ -2417,6 +2308,31 @@
         "channels": []
       },
       {
+        "title": "Duhok – Al-Kahrabaa",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "duhok-al-kahrabaa",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 31, 2026, 05:15 PM",
+          "end_time_bst": "Dec 31, 2026, 08:15 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Duhok",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Al-Kahrabaa",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Al-Karkh – Zakho",
         "sport": "Football",
         "sub_category": "Football",
@@ -2560,31 +2476,6 @@
           },
           "team_b": {
             "name": "Al-Karma",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Duhok – Al-Kahrabaa",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "duhok-al-kahrabaa",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 31, 2026, 08:00 PM",
-          "end_time_bst": "Dec 31, 2026, 11:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Duhok",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Al-Kahrabaa",
             "logo": null
           }
         },
@@ -5092,6 +4983,31 @@
         "channels": []
       },
       {
+        "title": "HUSA – Amal Tiznit",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "husa-amal-tiznit",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2026, 10:00 PM",
+          "end_time_bst": "Jan 03, 2026, 01:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "HUSA",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Amal Tiznit",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Pineto – Latina",
         "sport": "Football",
         "sub_category": "Football",
@@ -5517,6 +5433,56 @@
         "channels": []
       },
       {
+        "title": "Widad Temara – DHJ",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "widad-temara-dhj",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 12:00 AM",
+          "end_time_bst": "Jan 03, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Widad Temara",
+            "logo": null
+          },
+          "team_b": {
+            "name": "DHJ",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "RS Zemamra – Maghreb Tetouan",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "rs-zemamra-maghreb-tetouan",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 12:00 AM",
+          "end_time_bst": "Jan 03, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "RS Zemamra",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Maghreb Tetouan",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Sport Recife – Decisao",
         "sport": "Football",
         "sub_category": "Football",
@@ -5710,6 +5676,31 @@
           },
           "team_b": {
             "name": "Auxerre",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Ittihad Tanger – CODM Meknes",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "ittihad-tanger-codm-meknes",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 02:00 AM",
+          "end_time_bst": "Jan 03, 2026, 05:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Ittihad Tanger",
+            "logo": null
+          },
+          "team_b": {
+            "name": "CODM Meknes",
             "logo": null
           }
         },
@@ -6360,6 +6351,431 @@
           },
           "team_b": {
             "name": "Aberdeen",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "ALS Omonia – Olympiakos Nicosia",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "als-omonia-olympiakos-nicosia",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 09:00 PM",
+          "end_time_bst": "Jan 04, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "ALS Omonia",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Olympiakos Nicosia",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Real Madrid RM – Getafe",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "real-madrid-rm-getafe",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 09:15 PM",
+          "end_time_bst": "Jan 04, 2026, 12:15 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Real Madrid RM",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Getafe",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Cadiz – Albacete",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "cadiz-albacete",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 09:15 PM",
+          "end_time_bst": "Jan 04, 2026, 12:15 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Cadiz",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Albacete",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Porto B – Torreense",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "porto-b-torreense",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 09:30 PM",
+          "end_time_bst": "Jan 04, 2026, 12:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Porto B",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Torreense",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Al Wahda – Al Jazira",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "al-wahda-al-jazira",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 10:00 PM",
+          "end_time_bst": "Jan 04, 2026, 01:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Al Wahda",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Al Jazira",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Hatta – Shabab Al Ahli",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "hatta-shabab-al-ahli",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 10:00 PM",
+          "end_time_bst": "Jan 04, 2026, 01:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Hatta",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Shabab Al Ahli",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Maghreb de Fes – Union Touarga",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "maghreb-de-fes-union-touarga",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 10:00 PM",
+          "end_time_bst": "Jan 04, 2026, 01:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Maghreb de Fes",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Union Touarga",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "RS Berkane – WAC",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "rs-berkane-wac",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 10:00 PM",
+          "end_time_bst": "Jan 04, 2026, 01:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "RS Berkane",
+            "logo": null
+          },
+          "team_b": {
+            "name": "WAC",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Lille – Strasbourg",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "lille-strasbourg",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 10:15 PM",
+          "end_time_bst": "Jan 04, 2026, 01:15 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Lille",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Strasbourg",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Paris – Le Havre",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "paris-le-havre",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 10:15 PM",
+          "end_time_bst": "Jan 04, 2026, 01:15 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Paris",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Le Havre",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Manchester City – Tottenham",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "manchester-city-tottenham",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 10:30 PM",
+          "end_time_bst": "Jan 04, 2026, 01:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Manchester City",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Tottenham",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Treviso – Trento",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "treviso-trento",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 10:30 PM",
+          "end_time_bst": "Jan 04, 2026, 01:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Treviso",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Trento",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Renate – Alcione",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "renate-alcione",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 10:30 PM",
+          "end_time_bst": "Jan 04, 2026, 01:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Renate",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Alcione",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Pergolettese – Cittadella",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "pergolettese-cittadella",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 10:30 PM",
+          "end_time_bst": "Jan 04, 2026, 01:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Pergolettese",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Cittadella",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Desenzano Calvina – Pro Vercelli",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "desenzano-calvina-pro-vercelli",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 10:30 PM",
+          "end_time_bst": "Jan 04, 2026, 01:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Desenzano Calvina",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Pro Vercelli",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Carpi – Union Brescia",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "carpi-union-brescia",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 10:30 PM",
+          "end_time_bst": "Jan 04, 2026, 01:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Carpi",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Union Brescia",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Ravenna – Reggiana",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "ravenna-reggiana",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 10:30 PM",
+          "end_time_bst": "Jan 04, 2026, 01:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Ravenna",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Reggiana",
             "logo": null
           }
         },
