@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 29, 2026, 02:53 PM",
+  "last_updated": "Dec 29, 2026, 04:49 PM",
   "event_count": 233,
   "events": {
     "events": [
@@ -22,41 +22,6 @@
           },
           "team_b": {
             "name": "PWD SC",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=zjx0clEriBQ",
-            "raw_link": "https://www.youtube.com/watch?v=zjx0clEriBQ|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Bangladesh Police – Arambagh",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "bangladesh-police-arambagh",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 29, 2026, 02:30 PM",
-          "end_time_bst": "Dec 29, 2026, 05:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Bangladesh Police",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Arambagh",
             "logo": null
           }
         },
@@ -111,41 +76,32 @@
           }
         },
         "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a122.azplay59.me/hls/streama268834/index.m3u8?cst=86ce15efc4370c7dcf4635a0e852a46f",
-            "raw_link": "https://a122.azplay59.me/hls/streama268834/index.m3u8?cst=86ce15efc4370c7dcf4635a0e852a46f|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp69.xyz/",
-              "Origin": "https://emb.tvp69.xyz"
-            }
+        "channels": []
+      },
+      {
+        "title": "Up Country Lions – Blue Star",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "up-country-lions-blue-star",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 29, 2026, 03:30 PM",
+          "end_time_bst": "Dec 29, 2026, 06:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Up Country Lions",
+            "logo": null
           },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a118.azplay59.me/hls/streama272109/index.m3u8?cst=8253a857fb0a9520505d0f4b5075196c",
-            "raw_link": "https://a118.azplay59.me/hls/streama272109/index.m3u8?cst=8253a857fb0a9520505d0f4b5075196c|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp69.xyz/",
-              "Origin": "https://emb.tvp69.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #3",
-            "stream_type": "HLS",
-            "url": "https://a94.azplay59.me/hls/streama271192/index.m3u8?cst=5bb4517cf60f5bf83a735e18f887f538",
-            "raw_link": "https://a94.azplay59.me/hls/streama271192/index.m3u8?cst=5bb4517cf60f5bf83a735e18f887f538|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp69.xyz/",
-              "Origin": "https://emb.tvp69.xyz"
-            }
+          "team_b": {
+            "name": "Blue Star",
+            "logo": null
           }
-        ]
+        },
+        "logo": null,
+        "channels": []
       },
       {
         "title": "Kheybar Khorramabad – Esteghlal Tehran",
@@ -498,31 +454,6 @@
         "channels": []
       },
       {
-        "title": "Wrexham – Blackburn",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "wrexham-blackburn",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 30, 2026, 12:00 AM",
-          "end_time_bst": "Dec 30, 2026, 03:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Wrexham",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Blackburn",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Modern Sport – Al Masry",
         "sport": "Football",
         "sub_category": "Football",
@@ -566,6 +497,31 @@
           },
           "team_b": {
             "name": "Smouha",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Wrexham – Blackburn",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "wrexham-blackburn",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 30, 2026, 12:00 AM",
+          "end_time_bst": "Dec 30, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Wrexham",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Blackburn",
             "logo": null
           }
         },
@@ -816,6 +772,31 @@
           },
           "team_b": {
             "name": "Portsmouth",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Middlesbrough – Bolton Wanderers",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "middlesbrough-bolton-wanderers",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 30, 2026, 01:45 AM",
+          "end_time_bst": "Dec 30, 2026, 04:45 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Middlesbrough",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Bolton Wanderers",
             "logo": null
           }
         },
@@ -1416,31 +1397,6 @@
           },
           "team_b": {
             "name": "Shrewsbury Town",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Middlesbrough – Bolton Wanderers",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "middlesbrough-bolton-wanderers",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 30, 2026, 01:45 AM",
-          "end_time_bst": "Dec 30, 2026, 04:45 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Middlesbrough",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Bolton Wanderers",
             "logo": null
           }
         },
