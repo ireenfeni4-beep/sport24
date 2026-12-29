@@ -1,133 +1,8 @@
 {
-  "last_updated": "Dec 29, 2026, 04:40 AM",
-  "event_count": 231,
+  "last_updated": "Dec 29, 2026, 07:40 AM",
+  "event_count": 230,
   "events": {
     "events": [
-      {
-        "title": "Porto – Nacional",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "porto-nacional",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 29, 2026, 02:45 AM",
-          "end_time_bst": "Dec 29, 2026, 05:45 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Porto",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Nacional",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a116.azplay59.me/hls/streama267935/index.m3u8?cst=bc11f5dca04d7342f9c58d01259efc5a",
-            "raw_link": "https://a116.azplay59.me/hls/streama267935/index.m3u8?cst=bc11f5dca04d7342f9c58d01259efc5a|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp69.xyz/",
-              "Origin": "https://emb.tvp69.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a115.azplay59.me/hls/streama270509/index.m3u8?cst=68e13dc52e94706c34b9e2639e932871",
-            "raw_link": "https://a115.azplay59.me/hls/streama270509/index.m3u8?cst=68e13dc52e94706c34b9e2639e932871|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp69.xyz/",
-              "Origin": "https://emb.tvp69.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #3",
-            "stream_type": "HLS",
-            "url": "https://a116.azplay59.me/hls/streama271016/index.m3u8?cst=11d74c84101ed88b7537475472bd9bc9",
-            "raw_link": "https://a116.azplay59.me/hls/streama271016/index.m3u8?cst=11d74c84101ed88b7537475472bd9bc9|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp69.xyz/",
-              "Origin": "https://emb.tvp69.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #4",
-            "stream_type": "HLS",
-            "url": "https://a27.azplay59.me/hls/streama271192/index.m3u8?cst=e5bb15449f82e6e0b9f91b069d56e0aa",
-            "raw_link": "https://a27.azplay59.me/hls/streama271192/index.m3u8?cst=e5bb15449f82e6e0b9f91b069d56e0aa|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp69.xyz/",
-              "Origin": "https://emb.tvp69.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #5",
-            "stream_type": "HLS",
-            "url": "https://a90.azplay59.me/hls/streama271930/index.m3u8?cst=0fd2771855e9058dfc3e8f112f1b2462",
-            "raw_link": "https://a90.azplay59.me/hls/streama271930/index.m3u8?cst=0fd2771855e9058dfc3e8f112f1b2462|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp69.xyz/",
-              "Origin": "https://emb.tvp69.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #6",
-            "stream_type": "HLS",
-            "url": "https://a121.azplay59.me/hls/streama272064/index.m3u8?cst=5d4ff525b32beac7f2d30def65aac00a",
-            "raw_link": "https://a121.azplay59.me/hls/streama272064/index.m3u8?cst=5d4ff525b32beac7f2d30def65aac00a|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp69.xyz/",
-              "Origin": "https://emb.tvp69.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #7",
-            "stream_type": "HLS",
-            "url": "https://a80.azplay59.me/hls/streama272096/index.m3u8?cst=486f8bec20fca47d00a2b00d483d8a50",
-            "raw_link": "https://a80.azplay59.me/hls/streama272096/index.m3u8?cst=486f8bec20fca47d00a2b00d483d8a50|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp69.xyz/",
-              "Origin": "https://emb.tvp69.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #8",
-            "stream_type": "HLS",
-            "url": "https://a90.azplay59.me/hls/streama272421/index.m3u8?cst=de86468ed09336cd92ea1a313aa000f3",
-            "raw_link": "https://a90.azplay59.me/hls/streama272421/index.m3u8?cst=de86468ed09336cd92ea1a313aa000f3|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp69.xyz/",
-              "Origin": "https://emb.tvp69.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #9",
-            "stream_type": "HLS",
-            "url": "https://a121.azplay59.me/hls/streama272804/index.m3u8?cst=61cd461ec774387318b9c5af5c2bc3f9",
-            "raw_link": "https://a121.azplay59.me/hls/streama272804/index.m3u8?cst=61cd461ec774387318b9c5af5c2bc3f9|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp69.xyz/",
-              "Origin": "https://emb.tvp69.xyz"
-            }
-          }
-        ]
-      },
       {
         "title": "Melbourne Victory – Wellington Phoenix",
         "sport": "Football",
@@ -529,6 +404,31 @@
         "channels": []
       },
       {
+        "title": "Wrexham – Blackburn",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "wrexham-blackburn",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 30, 2026, 12:00 AM",
+          "end_time_bst": "Dec 30, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Wrexham",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Blackburn",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Modern Sport – Al Masry",
         "sport": "Football",
         "sub_category": "Football",
@@ -572,31 +472,6 @@
           },
           "team_b": {
             "name": "Smouha",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Wrexham – Blackburn",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "wrexham-blackburn",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 30, 2026, 12:00 AM",
-          "end_time_bst": "Dec 30, 2026, 03:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Wrexham",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Blackburn",
             "logo": null
           }
         },
@@ -722,6 +597,156 @@
           },
           "team_b": {
             "name": "Leeds Utd",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "West Bromwich Albion – Preston",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "west-bromwich-albion-preston",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 30, 2026, 01:45 AM",
+          "end_time_bst": "Dec 30, 2026, 04:45 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "West Bromwich Albion",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Preston",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Watford – Wolverhampton",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "watford-wolverhampton",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 30, 2026, 01:45 AM",
+          "end_time_bst": "Dec 30, 2026, 04:45 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Watford",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Wolverhampton",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Swansea City – Queens Park Rangers",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "swansea-city-queens-park-rangers",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 30, 2026, 01:45 AM",
+          "end_time_bst": "Dec 30, 2026, 04:45 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Swansea City",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Queens Park Rangers",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Norwich City – Charlton Athletic",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "norwich-city-charlton-athletic",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 30, 2026, 01:45 AM",
+          "end_time_bst": "Dec 30, 2026, 04:45 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Norwich City",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Charlton Athletic",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Millwall – Portsmouth",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "millwall-portsmouth",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 30, 2026, 01:45 AM",
+          "end_time_bst": "Dec 30, 2026, 04:45 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Millwall",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Portsmouth",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Derby County – Sheffield Utd",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "derby-county-sheffield-utd",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 30, 2026, 01:45 AM",
+          "end_time_bst": "Dec 30, 2026, 04:45 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Derby County",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Sheffield Utd",
             "logo": null
           }
         },
@@ -1304,131 +1329,6 @@
         "channels": []
       },
       {
-        "title": "West Bromwich Albion – Preston",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "west-bromwich-albion-preston",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 30, 2026, 01:45 AM",
-          "end_time_bst": "Dec 30, 2026, 04:45 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "West Bromwich Albion",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Preston",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Watford – Wolverhampton",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "watford-wolverhampton",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 30, 2026, 01:45 AM",
-          "end_time_bst": "Dec 30, 2026, 04:45 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Watford",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Wolverhampton",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Swansea City – Queens Park Rangers",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "swansea-city-queens-park-rangers",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 30, 2026, 01:45 AM",
-          "end_time_bst": "Dec 30, 2026, 04:45 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Swansea City",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Queens Park Rangers",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Norwich City – Charlton Athletic",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "norwich-city-charlton-athletic",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 30, 2026, 01:45 AM",
-          "end_time_bst": "Dec 30, 2026, 04:45 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Norwich City",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Charlton Athletic",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Millwall – Portsmouth",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "millwall-portsmouth",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 30, 2026, 01:45 AM",
-          "end_time_bst": "Dec 30, 2026, 04:45 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Millwall",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Portsmouth",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Middlesbrough – Bolton Wanderers",
         "sport": "Football",
         "sub_category": "Football",
@@ -1447,31 +1347,6 @@
           },
           "team_b": {
             "name": "Bolton Wanderers",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Derby County – Sheffield Utd",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "derby-county-sheffield-utd",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 30, 2026, 01:45 AM",
-          "end_time_bst": "Dec 30, 2026, 04:45 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Derby County",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Sheffield Utd",
             "logo": null
           }
         },
