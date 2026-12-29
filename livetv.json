@@ -1,39 +1,14 @@
 {
-  "last_updated": "Dec 29, 2026, 01:13 PM",
-  "event_count": 231,
+  "last_updated": "Dec 29, 2026, 02:53 PM",
+  "event_count": 233,
   "events": {
     "events": [
-      {
-        "title": "Melbourne Victory – Wellington Phoenix",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "melbourne-victory-wellington-phoenix",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 29, 2026, 11:15 AM",
-          "end_time_bst": "Dec 29, 2026, 02:15 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Melbourne Victory",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Wellington Phoenix",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
       {
         "title": "Bashundhara Kings – PWD SC",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "bashundhara-kings-pwd-sc",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -51,7 +26,126 @@
           }
         },
         "logo": null,
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=zjx0clEriBQ",
+            "raw_link": "https://www.youtube.com/watch?v=zjx0clEriBQ|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Bangladesh Police – Arambagh",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "bangladesh-police-arambagh",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 29, 2026, 02:30 PM",
+          "end_time_bst": "Dec 29, 2026, 05:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Bangladesh Police",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Arambagh",
+            "logo": null
+          }
+        },
+        "logo": null,
         "channels": []
+      },
+      {
+        "title": "City Club – Dhaka Wanderers Club",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "city-club-dhaka-wanderers-club",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 29, 2026, 02:30 PM",
+          "end_time_bst": "Dec 29, 2026, 05:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "City Club",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Dhaka Wanderers Club",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Melbourne Victory – Wellington Phoenix",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "melbourne-victory-wellington-phoenix",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 29, 2026, 02:45 PM",
+          "end_time_bst": "Dec 29, 2026, 05:45 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Melbourne Victory",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Wellington Phoenix",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a122.azplay59.me/hls/streama268834/index.m3u8?cst=86ce15efc4370c7dcf4635a0e852a46f",
+            "raw_link": "https://a122.azplay59.me/hls/streama268834/index.m3u8?cst=86ce15efc4370c7dcf4635a0e852a46f|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp69.xyz/",
+              "Origin": "https://emb.tvp69.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a118.azplay59.me/hls/streama272109/index.m3u8?cst=8253a857fb0a9520505d0f4b5075196c",
+            "raw_link": "https://a118.azplay59.me/hls/streama272109/index.m3u8?cst=8253a857fb0a9520505d0f4b5075196c|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp69.xyz/",
+              "Origin": "https://emb.tvp69.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #3",
+            "stream_type": "HLS",
+            "url": "https://a94.azplay59.me/hls/streama271192/index.m3u8?cst=5bb4517cf60f5bf83a735e18f887f538",
+            "raw_link": "https://a94.azplay59.me/hls/streama271192/index.m3u8?cst=5bb4517cf60f5bf83a735e18f887f538|Referer=https://emb.tvp69.xyz/&Origin=https://emb.tvp69.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp69.xyz/",
+              "Origin": "https://emb.tvp69.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Kheybar Khorramabad – Esteghlal Tehran",
