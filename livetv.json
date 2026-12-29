@@ -1,14 +1,14 @@
 {
-  "last_updated": "Dec 29, 2026, 10:00 AM",
-  "event_count": 230,
+  "last_updated": "Dec 29, 2026, 01:13 PM",
+  "event_count": 231,
   "events": {
     "events": [
       {
         "title": "Melbourne Victory – Wellington Phoenix",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "melbourne-victory-wellington-phoenix",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -5747,6 +5747,31 @@
           },
           "team_b": {
             "name": "Maguary PE",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Melbourne Victory – Perth Glory",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "melbourne-victory-perth-glory",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 12:00 PM",
+          "end_time_bst": "Jan 03, 2026, 03:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Melbourne Victory",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Perth Glory",
             "logo": null
           }
         },
