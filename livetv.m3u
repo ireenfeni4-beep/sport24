@@ -1,7 +1,33 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="Football", Al-Baqa`a – Shabab Al-Ordon | YouTube Live #1
-https://www.youtube.com/watch?v=AyOeh5RKlOE
-#EXTINF:-1 tvg-logo="" group-title="Football", Al-Naft – Al-Zawraa | YouTube Live #1
-https://www.youtube.com/watch?v=sv-qxvLHOpA
-#EXTINF:-1 tvg-logo="" group-title="Football", Al-Minaa – Al-Shorta | YouTube Live #1
-https://www.youtube.com/watch?v=4H9WM32pKAc
+#EXTINF:-1 tvg-logo="" group-title="Football", Feirense – Tondela | Stream #1
+#EXTVLCOPT:http-referrer=https://emb.tvp90.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp90.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a85.azplay59.me/hls/streama272012/index.m3u8?cst=d6f0d404990d21d37b897116f2929f34|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Feirense – Tondela | Stream #2
+#EXTVLCOPT:http-referrer=https://emb.tvp90.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp90.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a120.azplay59.me/hls/streama269895/index.m3u8?cst=2f18fed070451f0f889a0dbc93c6e705|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Hapoel Ramat Gan – Hapoel Tel Aviv | Stream #1
+#EXTVLCOPT:http-referrer=https://emb.tvp90.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp90.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a25.azplay59.me/hls/streama270459/index.m3u8?cst=541609e887138b850277efdc4eee75c0|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", WAC – ASFAR | YouTube Live #1
+https://www.youtube.com/watch?v=0H0BltkY6Kw
+#EXTINF:-1 tvg-logo="" group-title="Football", Benfica B – Sporting B | Stream #1
+#EXTVLCOPT:http-referrer=https://emb.tvp90.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp90.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a116.azplay59.me/hls/streama270058/index.m3u8?cst=7cdcd9c2a2193c63932c4baf021fe439|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Benfica B – Sporting B | Stream #2
+#EXTVLCOPT:http-referrer=https://emb.tvp90.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp90.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a49.azplay59.me/hls/streama270984/index.m3u8?cst=ef15bc0d76022953e6cb285916f4b5b8|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Maccabi Tel Aviv – Hapoel Beer Sheva | Stream #1
+#EXTVLCOPT:http-referrer=https://emb.tvp90.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp90.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a119.azplay59.me/hls/streama270504/index.m3u8?cst=b12297020b1ce7b5a008ff185515beae|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
