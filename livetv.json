@@ -1,97 +1,27 @@
 {
-  "last_updated": "Dec 30, 2026, 04:44 PM",
-  "event_count": 243,
+  "last_updated": "Dec 30, 2026, 06:50 PM",
+  "event_count": 244,
   "events": {
     "events": [
       {
-        "title": "Brisbane Roar – Perth Glory",
+        "title": "Al-Saqer – Hajer",
         "sport": "Football",
         "sub_category": "Football",
         "status": "LIVE",
         "is_hot": true,
-        "slug": "brisbane-roar-perth-glory",
+        "slug": "al-saqer-hajer",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 30, 2026, 02:40 PM",
-          "end_time_bst": "Dec 30, 2026, 05:40 PM"
+          "start_time_bst": "Dec 30, 2026, 06:20 PM",
+          "end_time_bst": "Dec 30, 2026, 09:20 PM"
         },
         "teams": {
           "team_a": {
-            "name": "Brisbane Roar",
+            "name": "Al-Saqer",
             "logo": null
           },
           "team_b": {
-            "name": "Perth Glory",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a73.azplay59.me/hls/streama272109/index.m3u8?cst=2b33dd92b0c29cc08726f6adb9327d7b",
-            "raw_link": "https://a73.azplay59.me/hls/streama272109/index.m3u8?cst=2b33dd92b0c29cc08726f6adb9327d7b|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp90.xyz/",
-              "Origin": "https://emb.tvp90.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a119.azplay59.me/hls/streama272616/index.m3u8?cst=2e6bf814db9373c200af96c8b8a92f4a",
-            "raw_link": "https://a119.azplay59.me/hls/streama272616/index.m3u8?cst=2e6bf814db9373c200af96c8b8a92f4a|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp90.xyz/",
-              "Origin": "https://emb.tvp90.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #3",
-            "stream_type": "HLS",
-            "url": "https://a118.azplay59.me/hls/streama272617/index.m3u8?cst=0a7b68d7ba99d870fc43d4297276672b",
-            "raw_link": "https://a118.azplay59.me/hls/streama272617/index.m3u8?cst=0a7b68d7ba99d870fc43d4297276672b|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp90.xyz/",
-              "Origin": "https://emb.tvp90.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #4",
-            "stream_type": "HLS",
-            "url": "https://a118.azplay59.me/hls/streama271192/index.m3u8?cst=891be50bf9134f83f2346e188f18f981",
-            "raw_link": "https://a118.azplay59.me/hls/streama271192/index.m3u8?cst=891be50bf9134f83f2346e188f18f981|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp90.xyz/",
-              "Origin": "https://emb.tvp90.xyz"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Jordan – Lebanon",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "jordan-lebanon",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 30, 2026, 03:00 PM",
-          "end_time_bst": "Dec 30, 2026, 06:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Jordan",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Lebanon",
+            "name": "Hajer",
             "logo": null
           }
         },
@@ -102,8 +32,8 @@
         "title": "Al Wahda – Hatta",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "al-wahda-hatta",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -127,8 +57,8 @@
         "title": "Shabab Al Ahli – Kalba",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "shabab-al-ahli-kalba",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -152,8 +82,8 @@
         "title": "Al-Baqa`a – Shabab Al-Ordon",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "al-baqa-a-shabab-al-ordon",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -167,6 +97,31 @@
           },
           "team_b": {
             "name": "Shabab Al-Ordon",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Singida FG – Geita Gold",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "singida-fg-geita-gold",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 30, 2026, 07:00 PM",
+          "end_time_bst": "Dec 30, 2026, 10:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Singida FG",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Geita Gold",
             "logo": null
           }
         },
@@ -217,6 +172,31 @@
           },
           "team_b": {
             "name": "Al-Shorta",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Al-Adalah – Al-Zulfi",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "al-adalah-al-zulfi",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 30, 2026, 08:40 PM",
+          "end_time_bst": "Dec 30, 2026, 11:40 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Al-Adalah",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Al-Zulfi",
             "logo": null
           }
         },
@@ -374,31 +354,6 @@
         "channels": []
       },
       {
-        "title": "Feirense – Tondela",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "feirense-tondela",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 31, 2026, 12:00 AM",
-          "end_time_bst": "Dec 31, 2026, 03:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Feirense",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Tondela",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Benfica B – Sporting B",
         "sport": "Football",
         "sub_category": "Football",
@@ -467,6 +422,31 @@
           },
           "team_b": {
             "name": "ASFAR",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Feirense – Tondela",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "feirense-tondela",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 31, 2026, 12:00 AM",
+          "end_time_bst": "Dec 31, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Feirense",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Tondela",
             "logo": null
           }
         },
