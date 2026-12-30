@@ -1,33 +1,8 @@
 {
-  "last_updated": "Dec 30, 2026, 06:50 PM",
-  "event_count": 244,
+  "last_updated": "Dec 30, 2026, 08:50 PM",
+  "event_count": 241,
   "events": {
     "events": [
-      {
-        "title": "Al-Saqer – Hajer",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "al-saqer-hajer",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 30, 2026, 06:20 PM",
-          "end_time_bst": "Dec 30, 2026, 09:20 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Al-Saqer",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Hajer",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
       {
         "title": "Al Wahda – Hatta",
         "sport": "Football",
@@ -101,7 +76,17 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=AyOeh5RKlOE",
+            "raw_link": "https://www.youtube.com/watch?v=AyOeh5RKlOE|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Singida FG – Geita Gold",
@@ -132,8 +117,8 @@
         "title": "Al-Naft – Al-Zawraa",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "al-naft-al-zawraa",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -151,14 +136,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=sv-qxvLHOpA",
+            "raw_link": "https://www.youtube.com/watch?v=sv-qxvLHOpA|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Al-Minaa – Al-Shorta",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "al-minaa-al-shorta",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -176,14 +171,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=4H9WM32pKAc",
+            "raw_link": "https://www.youtube.com/watch?v=4H9WM32pKAc|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Al-Adalah – Al-Zulfi",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "al-adalah-al-zulfi",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -354,6 +359,31 @@
         "channels": []
       },
       {
+        "title": "Feirense – Tondela",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "feirense-tondela",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 31, 2026, 12:00 AM",
+          "end_time_bst": "Dec 31, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Feirense",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Tondela",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Benfica B – Sporting B",
         "sport": "Football",
         "sub_category": "Football",
@@ -422,31 +452,6 @@
           },
           "team_b": {
             "name": "ASFAR",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Feirense – Tondela",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "feirense-tondela",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 31, 2026, 12:00 AM",
-          "end_time_bst": "Dec 31, 2026, 03:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Feirense",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Tondela",
             "logo": null
           }
         },
@@ -5622,56 +5627,6 @@
           },
           "team_b": {
             "name": "Hapoel Petah Tikva",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Tadhamon – Kazma",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "ENDED",
-        "is_hot": false,
-        "slug": "tadhamon-kazma",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 04, 2026, 12:45 AM",
-          "end_time_bst": "Jan 04, 2026, 03:45 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Tadhamon",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Kazma",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Al-Nasr SC – Salmiya",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "ENDED",
-        "is_hot": false,
-        "slug": "al-nasr-sc-salmiya",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 04, 2026, 12:45 AM",
-          "end_time_bst": "Jan 04, 2026, 03:45 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Al-Nasr SC",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Salmiya",
             "logo": null
           }
         },
