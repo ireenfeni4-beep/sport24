@@ -1,201 +1,8 @@
 {
-  "last_updated": "Dec 31, 2026, 12:45 AM",
-  "event_count": 237,
+  "last_updated": "Dec 31, 2026, 02:41 AM",
+  "event_count": 244,
   "events": {
     "events": [
-      {
-        "title": "Hapoel Haifa – Maccabi Netanya",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "hapoel-haifa-maccabi-netanya",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 30, 2026, 11:45 PM",
-          "end_time_bst": "Dec 31, 2026, 02:45 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Hapoel Haifa",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Maccabi Netanya",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Feirense – Tondela",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "feirense-tondela",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 31, 2026, 12:00 AM",
-          "end_time_bst": "Dec 31, 2026, 03:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Feirense",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Tondela",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a52.azplay59.me/hls/streama272012/index.m3u8?cst=57f628e7586651dc7df2f8e2c5c77e4f",
-            "raw_link": "https://a52.azplay59.me/hls/streama272012/index.m3u8?cst=57f628e7586651dc7df2f8e2c5c77e4f|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp90.xyz/",
-              "Origin": "https://emb.tvp90.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a90.azplay59.me/hls/streama269895/index.m3u8?cst=9f1f44ab9b03ef6f246d85f51d14b086",
-            "raw_link": "https://a90.azplay59.me/hls/streama269895/index.m3u8?cst=9f1f44ab9b03ef6f246d85f51d14b086|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp90.xyz/",
-              "Origin": "https://emb.tvp90.xyz"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Hapoel Ramat Gan – Hapoel Tel Aviv",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "hapoel-ramat-gan-hapoel-tel-aviv",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 31, 2026, 12:00 AM",
-          "end_time_bst": "Dec 31, 2026, 03:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Hapoel Ramat Gan",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Hapoel Tel Aviv",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a115.azplay59.me/hls/streama270459/index.m3u8?cst=b96349eb63625c0cde569be4bd1d7bdc",
-            "raw_link": "https://a115.azplay59.me/hls/streama270459/index.m3u8?cst=b96349eb63625c0cde569be4bd1d7bdc|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp90.xyz/",
-              "Origin": "https://emb.tvp90.xyz"
-            }
-          }
-        ]
-      },
-      {
-        "title": "WAC – ASFAR",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "wac-asfar",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 31, 2026, 12:00 AM",
-          "end_time_bst": "Dec 31, 2026, 03:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "WAC",
-            "logo": null
-          },
-          "team_b": {
-            "name": "ASFAR",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=0H0BltkY6Kw",
-            "raw_link": "https://www.youtube.com/watch?v=0H0BltkY6Kw|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Benfica B – Sporting B",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "benfica-b-sporting-b",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 31, 2026, 12:00 AM",
-          "end_time_bst": "Dec 31, 2026, 03:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Benfica B",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Sporting B",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a25.azplay59.me/hls/streama270058/index.m3u8?cst=99a90389f3d0a154fe82c34455d21fa0",
-            "raw_link": "https://a25.azplay59.me/hls/streama270058/index.m3u8?cst=99a90389f3d0a154fe82c34455d21fa0|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp90.xyz/",
-              "Origin": "https://emb.tvp90.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a94.azplay59.me/hls/streama270984/index.m3u8?cst=a316e05126e5904129878286d03b6a51",
-            "raw_link": "https://a94.azplay59.me/hls/streama270984/index.m3u8?cst=a316e05126e5904129878286d03b6a51|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp90.xyz/",
-              "Origin": "https://emb.tvp90.xyz"
-            }
-          }
-        ]
-      },
       {
         "title": "Maccabi Tel Aviv – Hapoel Beer Sheva",
         "sport": "Football",
@@ -219,26 +26,14 @@
           }
         },
         "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a49.azplay59.me/hls/streama270504/index.m3u8?cst=8d632259a9d2fc49d22ab406d3d8de0c",
-            "raw_link": "https://a49.azplay59.me/hls/streama270504/index.m3u8?cst=8d632259a9d2fc49d22ab406d3d8de0c|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp90.xyz/",
-              "Origin": "https://emb.tvp90.xyz"
-            }
-          }
-        ]
+        "channels": []
       },
       {
         "title": "Newcastle United – Nottingham Forest",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "newcastle-united-nottingham-forest",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -256,14 +51,81 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a78.azplay59.me/hls/streama266079/index.m3u8?cst=9c8ee9fd80dea06e5ffb7ae7fe14f38b",
+            "raw_link": "https://a78.azplay59.me/hls/streama266079/index.m3u8?cst=9c8ee9fd80dea06e5ffb7ae7fe14f38b|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a50.azplay59.me/hls/streama268643/index.m3u8?cst=08bfbe323080b89492f895c266c9ac9e",
+            "raw_link": "https://a50.azplay59.me/hls/streama268643/index.m3u8?cst=08bfbe323080b89492f895c266c9ac9e|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #3",
+            "stream_type": "HLS",
+            "url": "https://a50.azplay59.me/hls/streama269939/index.m3u8?cst=10de82b3880c73af59d85c88ae2874e5",
+            "raw_link": "https://a50.azplay59.me/hls/streama269939/index.m3u8?cst=10de82b3880c73af59d85c88ae2874e5|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #4",
+            "stream_type": "HLS",
+            "url": "https://a85.azplay59.me/hls/streama270118/index.m3u8?cst=a8b4f0ea91782efe826973d75e5e1be2",
+            "raw_link": "https://a85.azplay59.me/hls/streama270118/index.m3u8?cst=a8b4f0ea91782efe826973d75e5e1be2|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #5",
+            "stream_type": "HLS",
+            "url": "https://a121.azplay59.me/hls/streama270253/index.m3u8?cst=19116e99d7316b0739726a1d5a7531d2",
+            "raw_link": "https://a121.azplay59.me/hls/streama270253/index.m3u8?cst=19116e99d7316b0739726a1d5a7531d2|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #6",
+            "stream_type": "HLS",
+            "url": "https://a119.azplay59.me/hls/streama271782/index.m3u8?cst=c6c2ed261b70cff94b4f97e3439339d9",
+            "raw_link": "https://a119.azplay59.me/hls/streama271782/index.m3u8?cst=c6c2ed261b70cff94b4f97e3439339d9|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Manchester Utd – Sunderland",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "manchester-utd-sunderland",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -281,14 +143,125 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a85.azplay59.me/hls/streama269469/index.m3u8?cst=c61f54f245b2bb5eea7810815cb14cfa",
+            "raw_link": "https://a85.azplay59.me/hls/streama269469/index.m3u8?cst=c61f54f245b2bb5eea7810815cb14cfa|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a25.azplay59.me/hls/streama268642/index.m3u8?cst=762a4aa7f38a06fedb56539a999a8945",
+            "raw_link": "https://a25.azplay59.me/hls/streama268642/index.m3u8?cst=762a4aa7f38a06fedb56539a999a8945|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #3",
+            "stream_type": "HLS",
+            "url": "https://a75.azplay59.me/hls/streama268645/index.m3u8?cst=5618de69c2e5350f117bb0b3ecd1988b",
+            "raw_link": "https://a75.azplay59.me/hls/streama268645/index.m3u8?cst=5618de69c2e5350f117bb0b3ecd1988b|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #4",
+            "stream_type": "HLS",
+            "url": "https://a59.azplay59.me/hls/streama270618/index.m3u8?cst=018a313b841bb66986f767d8a683d6fb",
+            "raw_link": "https://a59.azplay59.me/hls/streama270618/index.m3u8?cst=018a313b841bb66986f767d8a683d6fb|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #5",
+            "stream_type": "HLS",
+            "url": "https://a80.azplay59.me/hls/streama270621/index.m3u8?cst=cc0453550581538ad682386c620ad4fe",
+            "raw_link": "https://a80.azplay59.me/hls/streama270621/index.m3u8?cst=cc0453550581538ad682386c620ad4fe|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #6",
+            "stream_type": "HLS",
+            "url": "https://a78.azplay59.me/hls/streama270962/index.m3u8?cst=e8ebf57ad2cf7e0d381fa2ae73fffc01",
+            "raw_link": "https://a78.azplay59.me/hls/streama270962/index.m3u8?cst=e8ebf57ad2cf7e0d381fa2ae73fffc01|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #7",
+            "stream_type": "HLS",
+            "url": "https://a49.azplay59.me/hls/streama271206/index.m3u8?cst=0ae8f0e570792eeb8ecaf52a6cf0d257",
+            "raw_link": "https://a49.azplay59.me/hls/streama271206/index.m3u8?cst=0ae8f0e570792eeb8ecaf52a6cf0d257|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #8",
+            "stream_type": "HLS",
+            "url": "https://a27.azplay59.me/hls/streama271557/index.m3u8?cst=df0f4de9aba68eff88127bbc3bf069af",
+            "raw_link": "https://a27.azplay59.me/hls/streama271557/index.m3u8?cst=df0f4de9aba68eff88127bbc3bf069af|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #9",
+            "stream_type": "HLS",
+            "url": "https://a80.azplay59.me/hls/streama271920/index.m3u8?cst=15dcf96b53c23a72104530b179c07bd5",
+            "raw_link": "https://a80.azplay59.me/hls/streama271920/index.m3u8?cst=15dcf96b53c23a72104530b179c07bd5|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #10",
+            "stream_type": "HLS",
+            "url": "https://a116.azplay59.me/hls/streama272567/index.m3u8?cst=d1c99a307f8c4dedceff223249e23856",
+            "raw_link": "https://a116.azplay59.me/hls/streama272567/index.m3u8?cst=d1c99a307f8c4dedceff223249e23856|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Fulham – Arsenal",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "fulham-arsenal",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -306,14 +279,169 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a85.azplay59.me/hls/streama271809/index.m3u8?cst=e3637d77190da6ce41f6b25ae90a2a09",
+            "raw_link": "https://a85.azplay59.me/hls/streama271809/index.m3u8?cst=e3637d77190da6ce41f6b25ae90a2a09|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a27.azplay59.me/hls/streama272109/index.m3u8?cst=0d3da37e2251dfde0ddaecd44933b328",
+            "raw_link": "https://a27.azplay59.me/hls/streama272109/index.m3u8?cst=0d3da37e2251dfde0ddaecd44933b328|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #3",
+            "stream_type": "HLS",
+            "url": "https://a115.azplay59.me/hls/streama271463/index.m3u8?cst=21ae90965e1f7f9f587604619dfdf297",
+            "raw_link": "https://a115.azplay59.me/hls/streama271463/index.m3u8?cst=21ae90965e1f7f9f587604619dfdf297|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #4",
+            "stream_type": "HLS",
+            "url": "https://a27.azplay59.me/hls/streama268641/index.m3u8?cst=d6fc4c3dacb7143643c972b84a8a8fc0",
+            "raw_link": "https://a27.azplay59.me/hls/streama268641/index.m3u8?cst=d6fc4c3dacb7143643c972b84a8a8fc0|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #5",
+            "stream_type": "HLS",
+            "url": "https://a114.azplay59.me/hls/streama269087/index.m3u8?cst=c72c4fe63c224fbdd9d72383a5182346",
+            "raw_link": "https://a114.azplay59.me/hls/streama269087/index.m3u8?cst=c72c4fe63c224fbdd9d72383a5182346|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #6",
+            "stream_type": "HLS",
+            "url": "https://a118.azplay59.me/hls/streama269489/index.m3u8?cst=669d4ba788eb80c19a9c09c8645da4ae",
+            "raw_link": "https://a118.azplay59.me/hls/streama269489/index.m3u8?cst=669d4ba788eb80c19a9c09c8645da4ae|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #7",
+            "stream_type": "HLS",
+            "url": "https://a116.azplay59.me/hls/streama270620/index.m3u8?cst=b509563e1e2dc1d635dfa95aaf6fb6ba",
+            "raw_link": "https://a116.azplay59.me/hls/streama270620/index.m3u8?cst=b509563e1e2dc1d635dfa95aaf6fb6ba|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #8",
+            "stream_type": "HLS",
+            "url": "https://a116.azplay59.me/hls/streama270624/index.m3u8?cst=93976e917bc7817e4a8f7cc48997bb62",
+            "raw_link": "https://a116.azplay59.me/hls/streama270624/index.m3u8?cst=93976e917bc7817e4a8f7cc48997bb62|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #9",
+            "stream_type": "HLS",
+            "url": "https://a116.azplay59.me/hls/streama270703/index.m3u8?cst=4f986c9ff9f5fb49fb7ce1a15aa884a6",
+            "raw_link": "https://a116.azplay59.me/hls/streama270703/index.m3u8?cst=4f986c9ff9f5fb49fb7ce1a15aa884a6|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #10",
+            "stream_type": "HLS",
+            "url": "https://a49.azplay59.me/hls/streama270963/index.m3u8?cst=2342ddaca0b9a8e0625d0dae4cfb7d86",
+            "raw_link": "https://a49.azplay59.me/hls/streama270963/index.m3u8?cst=2342ddaca0b9a8e0625d0dae4cfb7d86|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #11",
+            "stream_type": "HLS",
+            "url": "https://a119.azplay59.me/hls/streama271029/index.m3u8?cst=35531d71a309512953f18f9f969f0c53",
+            "raw_link": "https://a119.azplay59.me/hls/streama271029/index.m3u8?cst=35531d71a309512953f18f9f969f0c53|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #12",
+            "stream_type": "HLS",
+            "url": "https://a85.azplay59.me/hls/streama271158/index.m3u8?cst=8ca60a5bf3e4967badf65e67376b1e20",
+            "raw_link": "https://a85.azplay59.me/hls/streama271158/index.m3u8?cst=8ca60a5bf3e4967badf65e67376b1e20|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #13",
+            "stream_type": "HLS",
+            "url": "https://a114.azplay59.me/hls/streama271873/index.m3u8?cst=e5af852b1245ec2d63f16e3e3b4d78ee",
+            "raw_link": "https://a114.azplay59.me/hls/streama271873/index.m3u8?cst=e5af852b1245ec2d63f16e3e3b4d78ee|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #14",
+            "stream_type": "HLS",
+            "url": "https://a85.azplay59.me/hls/streama272226/index.m3u8?cst=0c632f596d74592f131abeb481366509",
+            "raw_link": "https://a85.azplay59.me/hls/streama272226/index.m3u8?cst=0c632f596d74592f131abeb481366509|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Crystal Palace – Bournemouth",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "crystal-palace-bournemouth",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -331,14 +459,70 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a27.azplay59.me/hls/streama268820/index.m3u8?cst=3199d2fce0382496acf49348bf401ec8",
+            "raw_link": "https://a27.azplay59.me/hls/streama268820/index.m3u8?cst=3199d2fce0382496acf49348bf401ec8|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a117.azplay59.me/hls/streama269774/index.m3u8?cst=2821238feaf5c7e3add5d674bc9bed0b",
+            "raw_link": "https://a117.azplay59.me/hls/streama269774/index.m3u8?cst=2821238feaf5c7e3add5d674bc9bed0b|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #3",
+            "stream_type": "HLS",
+            "url": "https://a94.azplay59.me/hls/streama269869/index.m3u8?cst=9ac6601bee4652866b9b1c78febd9b2e",
+            "raw_link": "https://a94.azplay59.me/hls/streama269869/index.m3u8?cst=9ac6601bee4652866b9b1c78febd9b2e|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #4",
+            "stream_type": "HLS",
+            "url": "https://a27.azplay59.me/hls/streama271217/index.m3u8?cst=60733f179ff868382a979e99c005e7be",
+            "raw_link": "https://a27.azplay59.me/hls/streama271217/index.m3u8?cst=60733f179ff868382a979e99c005e7be|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #5",
+            "stream_type": "HLS",
+            "url": "https://a120.azplay59.me/hls/streama271776/index.m3u8?cst=e239e1d989b1c3e09da8cd3cdcf5d73d",
+            "raw_link": "https://a120.azplay59.me/hls/streama271776/index.m3u8?cst=e239e1d989b1c3e09da8cd3cdcf5d73d|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Coventry City – Brentford",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "coventry-city-brentford",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -356,14 +540,74 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a93.azplay59.me/hls/streama271218/index.m3u8?cst=a11b068bcea26bcc06a2631beec006aa",
+            "raw_link": "https://a93.azplay59.me/hls/streama271218/index.m3u8?cst=a11b068bcea26bcc06a2631beec006aa|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Simulcast",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "simulcast",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 31, 2026, 01:30 AM",
+          "end_time_bst": "Dec 31, 2026, 04:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Simulcast",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Simulcast",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a25.azplay59.me/hls/streama272622/index.m3u8?cst=12c131ed6a39e0c7742dc052d6169b35",
+            "raw_link": "https://a25.azplay59.me/hls/streama272622/index.m3u8?cst=12c131ed6a39e0c7742dc052d6169b35|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a117.azplay59.me/hls/streama271385/index.m3u8?cst=764d91549166c184d233404c48f73650",
+            "raw_link": "https://a117.azplay59.me/hls/streama271385/index.m3u8?cst=764d91549166c184d233404c48f73650|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "St Johnstone – Hearts",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "st-johnstone-hearts",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -381,14 +625,26 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a49.azplay59.me/hls/streama271869/index.m3u8?cst=736faec5ffc81e85966a337b03b63429",
+            "raw_link": "https://a49.azplay59.me/hls/streama271869/index.m3u8?cst=736faec5ffc81e85966a337b03b63429|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Rangers – Dundee",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "rangers-dundee",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -412,8 +668,8 @@
         "title": "Kilmarnock – Falkirk",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "kilmarnock-falkirk",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -437,8 +693,8 @@
         "title": "Hibernian – St Mirren",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "hibernian-st-mirren",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -462,8 +718,8 @@
         "title": "Dundee United – Celtic",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "dundee-united-celtic",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -481,14 +737,59 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a119.azplay59.me/hls/streama268822/index.m3u8?cst=e016bce5ca272dd35a98447fb0ad7d12",
+            "raw_link": "https://a119.azplay59.me/hls/streama268822/index.m3u8?cst=e016bce5ca272dd35a98447fb0ad7d12|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a78.azplay59.me/hls/streama268948/index.m3u8?cst=ee4bcfa57101c88f772f97f7b74504d4",
+            "raw_link": "https://a78.azplay59.me/hls/streama268948/index.m3u8?cst=ee4bcfa57101c88f772f97f7b74504d4|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #3",
+            "stream_type": "HLS",
+            "url": "https://a51.azplay59.me/hls/streama269125/index.m3u8?cst=480b7da263298d9ccdbdc9529204dd22",
+            "raw_link": "https://a51.azplay59.me/hls/streama269125/index.m3u8?cst=480b7da263298d9ccdbdc9529204dd22|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #4",
+            "stream_type": "HLS",
+            "url": "https://a94.azplay59.me/hls/streama271219/index.m3u8?cst=298a7fce032971810270e3347853367b",
+            "raw_link": "https://a94.azplay59.me/hls/streama271219/index.m3u8?cst=298a7fce032971810270e3347853367b|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Aberdeen – Motherwell",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "aberdeen-motherwell",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -512,8 +813,8 @@
         "title": "DHJ – Maghreb de Fes",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "dhj-maghreb-de-fes",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -531,14 +832,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=7u3Gi6UkssQ",
+            "raw_link": "https://www.youtube.com/watch?v=7u3Gi6UkssQ|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "RS Berkane – FUS Rabat",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "rs-berkane-fus-rabat",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -562,8 +873,8 @@
         "title": "Ipswich Town – Chelsea",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "ipswich-town-chelsea",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -581,14 +892,48 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a94.azplay59.me/hls/streama269351/index.m3u8?cst=9c7040f080872d8c7a677c42b46e6e1e",
+            "raw_link": "https://a94.azplay59.me/hls/streama269351/index.m3u8?cst=9c7040f080872d8c7a677c42b46e6e1e|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a90.azplay59.me/hls/streama271211/index.m3u8?cst=573fec685a29f99cb2eecc2ee130cbc6",
+            "raw_link": "https://a90.azplay59.me/hls/streama271211/index.m3u8?cst=573fec685a29f99cb2eecc2ee130cbc6|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #3",
+            "stream_type": "HLS",
+            "url": "https://a120.azplay59.me/hls/streama271216/index.m3u8?cst=44c543ac2abf20a9c2c3a95252259ec7",
+            "raw_link": "https://a120.azplay59.me/hls/streama271216/index.m3u8?cst=44c543ac2abf20a9c2c3a95252259ec7|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Aston Villa – Liverpool",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "aston-villa-liverpool",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -606,14 +951,103 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a25.azplay59.me/hls/streama271105/index.m3u8?cst=38fd55ab8b4037fdf7dfd324ee2cad23",
+            "raw_link": "https://a25.azplay59.me/hls/streama271105/index.m3u8?cst=38fd55ab8b4037fdf7dfd324ee2cad23|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a120.azplay59.me/hls/streama271143/index.m3u8?cst=cc31cc7ea3a5869586c9aeff80bcfa68",
+            "raw_link": "https://a120.azplay59.me/hls/streama271143/index.m3u8?cst=cc31cc7ea3a5869586c9aeff80bcfa68|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #3",
+            "stream_type": "HLS",
+            "url": "https://a120.azplay59.me/hls/streama268644/index.m3u8?cst=3ae0bc92dc1032b81496c9c1f381f555",
+            "raw_link": "https://a120.azplay59.me/hls/streama268644/index.m3u8?cst=3ae0bc92dc1032b81496c9c1f381f555|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #4",
+            "stream_type": "HLS",
+            "url": "https://a93.azplay59.me/hls/streama270459/index.m3u8?cst=fb497f796451671fdda506259b753bab",
+            "raw_link": "https://a93.azplay59.me/hls/streama270459/index.m3u8?cst=fb497f796451671fdda506259b753bab|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #5",
+            "stream_type": "HLS",
+            "url": "https://a121.azplay59.me/hls/streama270960/index.m3u8?cst=06e33c43052dd2e683d519106b5a6de0",
+            "raw_link": "https://a121.azplay59.me/hls/streama270960/index.m3u8?cst=06e33c43052dd2e683d519106b5a6de0|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #6",
+            "stream_type": "HLS",
+            "url": "https://a59.azplay59.me/hls/streama270961/index.m3u8?cst=482f7386f85f3e3195280587260f0bf4",
+            "raw_link": "https://a59.azplay59.me/hls/streama270961/index.m3u8?cst=482f7386f85f3e3195280587260f0bf4|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #7",
+            "stream_type": "HLS",
+            "url": "https://a117.azplay59.me/hls/streama270965/index.m3u8?cst=21a3ebb2ca779e50339a677e6d41fc40",
+            "raw_link": "https://a117.azplay59.me/hls/streama270965/index.m3u8?cst=21a3ebb2ca779e50339a677e6d41fc40|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #8",
+            "stream_type": "HLS",
+            "url": "https://a78.azplay59.me/hls/streama271763/index.m3u8?cst=bb7c7b3af7045f91b1d55d1c0163cb84",
+            "raw_link": "https://a78.azplay59.me/hls/streama271763/index.m3u8?cst=bb7c7b3af7045f91b1d55d1c0163cb84|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Estoril Praia – Alverca",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "estoril-praia-alverca",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -631,14 +1065,26 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a85.azplay59.me/hls/streama270509/index.m3u8?cst=363a96140b0da51a6be82e0b6c1c2fea",
+            "raw_link": "https://a85.azplay59.me/hls/streama270509/index.m3u8?cst=363a96140b0da51a6be82e0b6c1c2fea|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Lusitania – UD Leiria",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "lusitania-ud-leiria",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -6002,6 +6448,281 @@
           },
           "team_b": {
             "name": "Maccabi Tel Aviv",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Vis Pesaro – Pescara",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "vis-pesaro-pescara",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 05, 2026, 01:30 AM",
+          "end_time_bst": "Jan 05, 2026, 04:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Vis Pesaro",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Pescara",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Ostiamare – Perugia",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "ostiamare-perugia",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 05, 2026, 01:30 AM",
+          "end_time_bst": "Jan 05, 2026, 04:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Ostiamare",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Perugia",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Scafatese – Giugliano",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "scafatese-giugliano",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 05, 2026, 01:30 AM",
+          "end_time_bst": "Jan 05, 2026, 04:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Scafatese",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Giugliano",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Casarano – Potenza",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "casarano-potenza",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 05, 2026, 01:30 AM",
+          "end_time_bst": "Jan 05, 2026, 04:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Casarano",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Potenza",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Barletta – Casertana",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "barletta-casertana",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 05, 2026, 01:30 AM",
+          "end_time_bst": "Jan 05, 2026, 04:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Barletta",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Casertana",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Reims – Laval",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "reims-laval",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 05, 2026, 01:45 AM",
+          "end_time_bst": "Jan 05, 2026, 04:45 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Reims",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Laval",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Metz – Nancy",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "metz-nancy",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 05, 2026, 01:45 AM",
+          "end_time_bst": "Jan 05, 2026, 04:45 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Metz",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Nancy",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Annecy – Saint-Etienne",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "annecy-saint-etienne",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 05, 2026, 01:45 AM",
+          "end_time_bst": "Jan 05, 2026, 04:45 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Annecy",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Saint-Etienne",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Real Betis – Alaves",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "real-betis-alaves",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 05, 2026, 02:00 AM",
+          "end_time_bst": "Jan 05, 2026, 05:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Real Betis",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Alaves",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Eldense – Ceuta",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "eldense-ceuta",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 05, 2026, 02:00 AM",
+          "end_time_bst": "Jan 05, 2026, 05:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Eldense",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Ceuta",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Estoril Praia – Maritimo",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "estoril-praia-maritimo",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 05, 2026, 02:15 AM",
+          "end_time_bst": "Jan 05, 2026, 05:15 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Estoril Praia",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Maritimo",
             "logo": null
           }
         },
