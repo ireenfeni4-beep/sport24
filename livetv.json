@@ -1,144 +1,8 @@
 {
-  "last_updated": "Dec 30, 2026, 04:33 AM",
-  "event_count": 237,
+  "last_updated": "Dec 30, 2026, 06:52 AM",
+  "event_count": 243,
   "events": {
     "events": [
-      {
-        "title": "Benfica – Sporting",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "benfica-sporting",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 30, 2026, 02:45 AM",
-          "end_time_bst": "Dec 30, 2026, 05:45 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Benfica",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Sporting",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a50.azplay59.me/hls/streama271231/index.m3u8?cst=1c56ab6274fd3e40e92e0979906ea1d7",
-            "raw_link": "https://a50.azplay59.me/hls/streama271231/index.m3u8?cst=1c56ab6274fd3e40e92e0979906ea1d7|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp90.xyz/",
-              "Origin": "https://emb.tvp90.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a116.azplay59.me/hls/streama267935/index.m3u8?cst=ea495c4435b3bbac25895e69fbaad9f3",
-            "raw_link": "https://a116.azplay59.me/hls/streama267935/index.m3u8?cst=ea495c4435b3bbac25895e69fbaad9f3|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp90.xyz/",
-              "Origin": "https://emb.tvp90.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #3",
-            "stream_type": "HLS",
-            "url": "https://a50.azplay59.me/hls/streama268891/index.m3u8?cst=33fb7a21166a288ef6b25032819ac5a1",
-            "raw_link": "https://a50.azplay59.me/hls/streama268891/index.m3u8?cst=33fb7a21166a288ef6b25032819ac5a1|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp90.xyz/",
-              "Origin": "https://emb.tvp90.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #4",
-            "stream_type": "HLS",
-            "url": "https://a59.azplay59.me/hls/streama270058/index.m3u8?cst=38d3e8a23f2f1a87a4b49ab132943402",
-            "raw_link": "https://a59.azplay59.me/hls/streama270058/index.m3u8?cst=38d3e8a23f2f1a87a4b49ab132943402|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp90.xyz/",
-              "Origin": "https://emb.tvp90.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #5",
-            "stream_type": "HLS",
-            "url": "https://a27.azplay59.me/hls/streama270984/index.m3u8?cst=c927fbcc4f062dae03a427c6f21b0ce9",
-            "raw_link": "https://a27.azplay59.me/hls/streama270984/index.m3u8?cst=c927fbcc4f062dae03a427c6f21b0ce9|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp90.xyz/",
-              "Origin": "https://emb.tvp90.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #6",
-            "stream_type": "HLS",
-            "url": "https://a114.azplay59.me/hls/streama271192/index.m3u8?cst=92694f5ad9a26ea8755b2ff1e92f5019",
-            "raw_link": "https://a114.azplay59.me/hls/streama271192/index.m3u8?cst=92694f5ad9a26ea8755b2ff1e92f5019|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp90.xyz/",
-              "Origin": "https://emb.tvp90.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #7",
-            "stream_type": "HLS",
-            "url": "https://a122.azplay59.me/hls/streama271867/index.m3u8?cst=4dc41ec1934776ababfbfb4621ad2a85",
-            "raw_link": "https://a122.azplay59.me/hls/streama271867/index.m3u8?cst=4dc41ec1934776ababfbfb4621ad2a85|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp90.xyz/",
-              "Origin": "https://emb.tvp90.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #8",
-            "stream_type": "HLS",
-            "url": "https://a75.azplay59.me/hls/streama272064/index.m3u8?cst=7ff1a0372dab34df0140edd3782c726d",
-            "raw_link": "https://a75.azplay59.me/hls/streama272064/index.m3u8?cst=7ff1a0372dab34df0140edd3782c726d|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp90.xyz/",
-              "Origin": "https://emb.tvp90.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #9",
-            "stream_type": "HLS",
-            "url": "https://a49.azplay59.me/hls/streama272096/index.m3u8?cst=f60fea1c32d735397a6defeca52f4eb1",
-            "raw_link": "https://a49.azplay59.me/hls/streama272096/index.m3u8?cst=f60fea1c32d735397a6defeca52f4eb1|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp90.xyz/",
-              "Origin": "https://emb.tvp90.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #10",
-            "stream_type": "HLS",
-            "url": "https://a78.azplay59.me/hls/streama272421/index.m3u8?cst=99cbd22ab8fa31afd5d5db192e68e5ad",
-            "raw_link": "https://a78.azplay59.me/hls/streama272421/index.m3u8?cst=99cbd22ab8fa31afd5d5db192e68e5ad|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp90.xyz/",
-              "Origin": "https://emb.tvp90.xyz"
-            }
-          }
-        ]
-      },
       {
         "title": "Brisbane Roar – Perth Glory",
         "sport": "Football",
@@ -6033,6 +5897,181 @@
           },
           "team_b": {
             "name": "Cartagines",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Athletico-PR – Azuriz",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "athletico-pr-azuriz",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 04, 2026, 05:00 AM",
+          "end_time_bst": "Jan 04, 2026, 08:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Athletico-PR",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Azuriz",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Parana – Paranavai",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "parana-paranavai",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 04, 2026, 05:00 AM",
+          "end_time_bst": "Jan 04, 2026, 08:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Parana",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Paranavai",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Sao Joseense – Cascavel",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "sao-joseense-cascavel",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 04, 2026, 05:00 AM",
+          "end_time_bst": "Jan 04, 2026, 08:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Sao Joseense",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Cascavel",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Foz do Iguacu – Londrina",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "foz-do-iguacu-londrina",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 04, 2026, 05:00 AM",
+          "end_time_bst": "Jan 04, 2026, 08:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Foz do Iguacu",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Londrina",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Operario FEC – Maringa",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "operario-fec-maringa",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 04, 2026, 05:00 AM",
+          "end_time_bst": "Jan 04, 2026, 08:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Operario FEC",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Maringa",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Coritiba – Cianorte",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "coritiba-cianorte",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 04, 2026, 05:00 AM",
+          "end_time_bst": "Jan 04, 2026, 08:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Coritiba",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Cianorte",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Retro – Academica Vitoria",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "retro-academica-vitoria",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 04, 2026, 05:30 AM",
+          "end_time_bst": "Jan 04, 2026, 08:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Retro",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Academica Vitoria",
             "logo": null
           }
         },
