@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 30, 2026, 12:59 PM",
+  "last_updated": "Dec 30, 2026, 02:51 PM",
   "event_count": 243,
   "events": {
     "events": [
@@ -12,8 +12,8 @@
         "slug": "brisbane-roar-perth-glory",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 30, 2026, 11:50 AM",
-          "end_time_bst": "Dec 30, 2026, 02:50 PM"
+          "start_time_bst": "Dec 30, 2026, 02:40 PM",
+          "end_time_bst": "Dec 30, 2026, 05:40 PM"
         },
         "teams": {
           "team_a": {
@@ -30,8 +30,8 @@
           {
             "channel_name": "Stream #1",
             "stream_type": "HLS",
-            "url": "https://a51.azplay59.me/hls/streama272109/index.m3u8?cst=64a7500f70bed766501566e6ee7cae3c",
-            "raw_link": "https://a51.azplay59.me/hls/streama272109/index.m3u8?cst=64a7500f70bed766501566e6ee7cae3c|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "url": "https://a25.azplay59.me/hls/streama272109/index.m3u8?cst=488f23c3c0f51c1bf635ae103140e4bd",
+            "raw_link": "https://a25.azplay59.me/hls/streama272109/index.m3u8?cst=488f23c3c0f51c1bf635ae103140e4bd|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://emb.tvp90.xyz/",
@@ -41,8 +41,8 @@
           {
             "channel_name": "Stream #2",
             "stream_type": "HLS",
-            "url": "https://a94.azplay59.me/hls/streama272616/index.m3u8?cst=c17b7581cb4415647cd978fb88536a30",
-            "raw_link": "https://a94.azplay59.me/hls/streama272616/index.m3u8?cst=c17b7581cb4415647cd978fb88536a30|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "url": "https://a114.azplay59.me/hls/streama272616/index.m3u8?cst=588f02860243e093313807738f1d7f4e",
+            "raw_link": "https://a114.azplay59.me/hls/streama272616/index.m3u8?cst=588f02860243e093313807738f1d7f4e|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://emb.tvp90.xyz/",
@@ -52,8 +52,19 @@
           {
             "channel_name": "Stream #3",
             "stream_type": "HLS",
-            "url": "https://a116.azplay59.me/hls/streama272617/index.m3u8?cst=16f9e2cb9d176c6ff20188a0b6379988",
-            "raw_link": "https://a116.azplay59.me/hls/streama272617/index.m3u8?cst=16f9e2cb9d176c6ff20188a0b6379988|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "url": "https://a85.azplay59.me/hls/streama272617/index.m3u8?cst=004784e540ec6ce8acfdc2f97dcda959",
+            "raw_link": "https://a85.azplay59.me/hls/streama272617/index.m3u8?cst=004784e540ec6ce8acfdc2f97dcda959|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp90.xyz/",
+              "Origin": "https://emb.tvp90.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #4",
+            "stream_type": "HLS",
+            "url": "https://a93.azplay59.me/hls/streama271192/index.m3u8?cst=c060d0365f59cfd78c64770b2ce0321f",
+            "raw_link": "https://a93.azplay59.me/hls/streama271192/index.m3u8?cst=c060d0365f59cfd78c64770b2ce0321f|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://emb.tvp90.xyz/",
@@ -66,8 +77,8 @@
         "title": "Jordan – Lebanon",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "jordan-lebanon",
         "schedule": {
           "timezone": "BST (UTC+6)",
