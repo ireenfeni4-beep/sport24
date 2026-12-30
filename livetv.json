@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 31, 2026, 12:32 AM",
+  "last_updated": "Dec 31, 2026, 12:45 AM",
   "event_count": 237,
   "events": {
     "events": [
@@ -55,8 +55,8 @@
           {
             "channel_name": "Stream #1",
             "stream_type": "HLS",
-            "url": "https://a85.azplay59.me/hls/streama272012/index.m3u8?cst=d6f0d404990d21d37b897116f2929f34",
-            "raw_link": "https://a85.azplay59.me/hls/streama272012/index.m3u8?cst=d6f0d404990d21d37b897116f2929f34|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "url": "https://a52.azplay59.me/hls/streama272012/index.m3u8?cst=57f628e7586651dc7df2f8e2c5c77e4f",
+            "raw_link": "https://a52.azplay59.me/hls/streama272012/index.m3u8?cst=57f628e7586651dc7df2f8e2c5c77e4f|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://emb.tvp90.xyz/",
@@ -66,8 +66,8 @@
           {
             "channel_name": "Stream #2",
             "stream_type": "HLS",
-            "url": "https://a120.azplay59.me/hls/streama269895/index.m3u8?cst=2f18fed070451f0f889a0dbc93c6e705",
-            "raw_link": "https://a120.azplay59.me/hls/streama269895/index.m3u8?cst=2f18fed070451f0f889a0dbc93c6e705|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "url": "https://a90.azplay59.me/hls/streama269895/index.m3u8?cst=9f1f44ab9b03ef6f246d85f51d14b086",
+            "raw_link": "https://a90.azplay59.me/hls/streama269895/index.m3u8?cst=9f1f44ab9b03ef6f246d85f51d14b086|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://emb.tvp90.xyz/",
@@ -103,8 +103,8 @@
           {
             "channel_name": "Stream #1",
             "stream_type": "HLS",
-            "url": "https://a25.azplay59.me/hls/streama270459/index.m3u8?cst=541609e887138b850277efdc4eee75c0",
-            "raw_link": "https://a25.azplay59.me/hls/streama270459/index.m3u8?cst=541609e887138b850277efdc4eee75c0|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "url": "https://a115.azplay59.me/hls/streama270459/index.m3u8?cst=b96349eb63625c0cde569be4bd1d7bdc",
+            "raw_link": "https://a115.azplay59.me/hls/streama270459/index.m3u8?cst=b96349eb63625c0cde569be4bd1d7bdc|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://emb.tvp90.xyz/",
@@ -175,8 +175,8 @@
           {
             "channel_name": "Stream #1",
             "stream_type": "HLS",
-            "url": "https://a116.azplay59.me/hls/streama270058/index.m3u8?cst=7cdcd9c2a2193c63932c4baf021fe439",
-            "raw_link": "https://a116.azplay59.me/hls/streama270058/index.m3u8?cst=7cdcd9c2a2193c63932c4baf021fe439|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "url": "https://a25.azplay59.me/hls/streama270058/index.m3u8?cst=99a90389f3d0a154fe82c34455d21fa0",
+            "raw_link": "https://a25.azplay59.me/hls/streama270058/index.m3u8?cst=99a90389f3d0a154fe82c34455d21fa0|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://emb.tvp90.xyz/",
@@ -186,8 +186,8 @@
           {
             "channel_name": "Stream #2",
             "stream_type": "HLS",
-            "url": "https://a49.azplay59.me/hls/streama270984/index.m3u8?cst=ef15bc0d76022953e6cb285916f4b5b8",
-            "raw_link": "https://a49.azplay59.me/hls/streama270984/index.m3u8?cst=ef15bc0d76022953e6cb285916f4b5b8|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "url": "https://a94.azplay59.me/hls/streama270984/index.m3u8?cst=a316e05126e5904129878286d03b6a51",
+            "raw_link": "https://a94.azplay59.me/hls/streama270984/index.m3u8?cst=a316e05126e5904129878286d03b6a51|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://emb.tvp90.xyz/",
@@ -223,8 +223,8 @@
           {
             "channel_name": "Stream #1",
             "stream_type": "HLS",
-            "url": "https://a119.azplay59.me/hls/streama270504/index.m3u8?cst=b12297020b1ce7b5a008ff185515beae",
-            "raw_link": "https://a119.azplay59.me/hls/streama270504/index.m3u8?cst=b12297020b1ce7b5a008ff185515beae|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "url": "https://a49.azplay59.me/hls/streama270504/index.m3u8?cst=8d632259a9d2fc49d22ab406d3d8de0c",
+            "raw_link": "https://a49.azplay59.me/hls/streama270504/index.m3u8?cst=8d632259a9d2fc49d22ab406d3d8de0c|Referer=https://emb.tvp90.xyz/&Origin=https://emb.tvp90.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://emb.tvp90.xyz/",
