@@ -1,122 +1,8 @@
 {
-  "last_updated": "Jan 01, 2027, 12:42 AM",
-  "event_count": 228,
+  "last_updated": "Jan 01, 2027, 02:37 AM",
+  "event_count": 239,
   "events": {
     "events": [
-      {
-        "title": "Al-Ittihad Jeddah – Al-Taawoun",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "al-ittihad-jeddah-al-taawoun",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 31, 2026, 11:00 PM",
-          "end_time_bst": "Jan 01, 2027, 02:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Al-Ittihad Jeddah",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Al-Taawoun",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a52.azplay59.me/hls/streama265374/index.m3u8?cst=e68c172c2b11b962a76c745a1910ceae",
-            "raw_link": "https://a52.azplay59.me/hls/streama265374/index.m3u8?cst=e68c172c2b11b962a76c745a1910ceae|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp81.xyz/",
-              "Origin": "https://emb.tvp81.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a80.azplay59.me/hls/streama271064/index.m3u8?cst=14fc2a6d2f252e5536a4b040a96ce472",
-            "raw_link": "https://a80.azplay59.me/hls/streama271064/index.m3u8?cst=14fc2a6d2f252e5536a4b040a96ce472|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp81.xyz/",
-              "Origin": "https://emb.tvp81.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #3",
-            "stream_type": "HLS",
-            "url": "https://a73.azplay59.me/hls/streama271372/index.m3u8?cst=175a280b96fa55175716d56829b37f77",
-            "raw_link": "https://a73.azplay59.me/hls/streama271372/index.m3u8?cst=175a280b96fa55175716d56829b37f77|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp81.xyz/",
-              "Origin": "https://emb.tvp81.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #4",
-            "stream_type": "HLS",
-            "url": "https://a115.azplay59.me/hls/streama268668/index.m3u8?cst=1788eea00fd9bece5a4dd92d2a7f5e56",
-            "raw_link": "https://a115.azplay59.me/hls/streama268668/index.m3u8?cst=1788eea00fd9bece5a4dd92d2a7f5e56|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp81.xyz/",
-              "Origin": "https://emb.tvp81.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #5",
-            "stream_type": "HLS",
-            "url": "https://a75.azplay59.me/hls/streama270509/index.m3u8?cst=add5e0039a9826ffd088c5da0b8d8d9f",
-            "raw_link": "https://a75.azplay59.me/hls/streama270509/index.m3u8?cst=add5e0039a9826ffd088c5da0b8d8d9f|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp81.xyz/",
-              "Origin": "https://emb.tvp81.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #6",
-            "stream_type": "HLS",
-            "url": "https://a122.azplay59.me/hls/streama270576/index.m3u8?cst=400316bbbda3d3a355ce58b4dd22b06d",
-            "raw_link": "https://a122.azplay59.me/hls/streama270576/index.m3u8?cst=400316bbbda3d3a355ce58b4dd22b06d|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp81.xyz/",
-              "Origin": "https://emb.tvp81.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #7",
-            "stream_type": "HLS",
-            "url": "https://a121.azplay59.me/hls/streama271169/index.m3u8?cst=6e08502d50834c529e2f00df0d5c62ac",
-            "raw_link": "https://a121.azplay59.me/hls/streama271169/index.m3u8?cst=6e08502d50834c529e2f00df0d5c62ac|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp81.xyz/",
-              "Origin": "https://emb.tvp81.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #8",
-            "stream_type": "HLS",
-            "url": "https://a117.azplay59.me/hls/streama271797/index.m3u8?cst=32948b3d68b1a172a442e6acb7fb1e80",
-            "raw_link": "https://a117.azplay59.me/hls/streama271797/index.m3u8?cst=32948b3d68b1a172a442e6acb7fb1e80|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp81.xyz/",
-              "Origin": "https://emb.tvp81.xyz"
-            }
-          }
-        ]
-      },
       {
         "title": "Auckland – Adelaide United",
         "sport": "Football",
@@ -311,6 +197,81 @@
           },
           "team_b": {
             "name": "Al-Fateh",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Maccabi Ahi Nazareth – Maccabi Jaffa",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "maccabi-ahi-nazareth-maccabi-jaffa",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 01, 2026, 07:00 PM",
+          "end_time_bst": "Jan 01, 2026, 10:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Maccabi Ahi Nazareth",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Maccabi Jaffa",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Maccabi Kiryat Gat – Ironi Modiin",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "maccabi-kiryat-gat-ironi-modiin",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 01, 2026, 07:00 PM",
+          "end_time_bst": "Jan 01, 2026, 10:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Maccabi Kiryat Gat",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Ironi Modiin",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Hapoel Kfar Saba – Maccabi Herzliya",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "hapoel-kfar-saba-maccabi-herzliya",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 01, 2026, 07:00 PM",
+          "end_time_bst": "Jan 01, 2026, 10:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Hapoel Kfar Saba",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Maccabi Herzliya",
             "logo": null
           }
         },
@@ -5786,6 +5747,231 @@
           },
           "team_b": {
             "name": "ZED",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Nottingham Forest – Hull City",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "nottingham-forest-hull-city",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 06, 2026, 01:30 AM",
+          "end_time_bst": "Jan 06, 2026, 04:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Nottingham Forest",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Hull City",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Everton – Aston Villa",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "everton-aston-villa",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 06, 2026, 01:30 AM",
+          "end_time_bst": "Jan 06, 2026, 04:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Everton",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Aston Villa",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Brighton – Bournemouth",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "brighton-bournemouth",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 06, 2026, 01:30 AM",
+          "end_time_bst": "Jan 06, 2026, 04:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Brighton",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Bournemouth",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Arsenal – Brentford",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "arsenal-brentford",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 06, 2026, 01:30 AM",
+          "end_time_bst": "Jan 06, 2026, 04:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Arsenal",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Brentford",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Fleetwood Town – Sheffield Wednesday",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "fleetwood-town-sheffield-wednesday",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 06, 2026, 01:45 AM",
+          "end_time_bst": "Jan 06, 2026, 04:45 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Fleetwood Town",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Sheffield Wednesday",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Milan – Fiorentina",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "milan-fiorentina",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 06, 2026, 01:45 AM",
+          "end_time_bst": "Jan 06, 2026, 04:45 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Milan",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Fiorentina",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Rayo Majadahonda – Atletico Madrid",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "rayo-majadahonda-atletico-madrid",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 06, 2026, 02:00 AM",
+          "end_time_bst": "Jan 06, 2026, 05:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Rayo Majadahonda",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Atletico Madrid",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Sunderland – Liverpool",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "sunderland-liverpool",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 06, 2026, 02:15 AM",
+          "end_time_bst": "Jan 06, 2026, 05:15 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Sunderland",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Liverpool",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Porto – Benfica",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "porto-benfica",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 06, 2026, 02:15 AM",
+          "end_time_bst": "Jan 06, 2026, 05:15 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Porto",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Benfica",
             "logo": null
           }
         },
