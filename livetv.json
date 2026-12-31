@@ -1,33 +1,8 @@
 {
-  "last_updated": "Dec 31, 2026, 04:47 PM",
-  "event_count": 230,
+  "last_updated": "Dec 31, 2026, 06:50 PM",
+  "event_count": 229,
   "events": {
     "events": [
-      {
-        "title": "Slavia Praha – Sparta Praha",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "slavia-praha-sparta-praha",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 31, 2026, 04:00 PM",
-          "end_time_bst": "Dec 31, 2026, 07:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Slavia Praha",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Sparta Praha",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
       {
         "title": "Felgueiras – Estrela",
         "sport": "Football",
@@ -55,19 +30,8 @@
           {
             "channel_name": "Stream #1",
             "stream_type": "HLS",
-            "url": "https://a52.azplay59.me/hls/streama268991/index.m3u8?cst=6dd18551ce894b11678c25a33035a4e7",
-            "raw_link": "https://a52.azplay59.me/hls/streama268991/index.m3u8?cst=6dd18551ce894b11678c25a33035a4e7|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp81.xyz/",
-              "Origin": "https://emb.tvp81.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a120.azplay59.me/hls/streama272709/index.m3u8?cst=7f3b6c43a20ba20c004c45866d16978b",
-            "raw_link": "https://a120.azplay59.me/hls/streama272709/index.m3u8?cst=7f3b6c43a20ba20c004c45866d16978b|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "url": "https://a93.azplay59.me/hls/streama268991/index.m3u8?cst=316f558573f2b5280b2ada86b7fee69c",
+            "raw_link": "https://a93.azplay59.me/hls/streama268991/index.m3u8?cst=316f558573f2b5280b2ada86b7fee69c|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://emb.tvp81.xyz/",
@@ -80,8 +44,8 @@
         "title": "Duhok – Al-Kahrabaa",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "duhok-al-kahrabaa",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -99,14 +63,33 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=k7ghNDFVUDs",
+            "raw_link": "https://www.youtube.com/watch?v=k7ghNDFVUDs|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          },
+          {
+            "channel_name": "YouTube Live #2",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=r9TbJPbAd_4",
+            "raw_link": "https://www.youtube.com/watch?v=r9TbJPbAd_4|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Al-Karkh – Zakho",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "al-karkh-zakho",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -124,14 +107,24 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=u912qYqLbpI",
+            "raw_link": "https://www.youtube.com/watch?v=u912qYqLbpI|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Doqarah – Al-Ramtha",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "doqarah-al-ramtha",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -152,11 +145,36 @@
         "channels": []
       },
       {
+        "title": "Iraq – Iran",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "iraq-iran",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 31, 2026, 06:00 PM",
+          "end_time_bst": "Dec 31, 2026, 09:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Iraq",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Iran",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Sur – Dhofar",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "sur-dhofar",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -180,8 +198,8 @@
         "title": "Zamalek – Al Sharkeyah-ENPPI",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "zamalek-al-sharkeyah-enppi",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -205,8 +223,8 @@
         "title": "Pyramids – National Bank",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "pyramids-national-bank",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -295,6 +313,31 @@
           },
           "team_b": {
             "name": "Al-Hazem",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Sohar – Saham",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "sohar-saham",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 31, 2026, 09:20 PM",
+          "end_time_bst": "Jan 01, 2027, 12:20 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Sohar",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Saham",
             "logo": null
           }
         },
@@ -3552,31 +3595,6 @@
         "channels": []
       },
       {
-        "title": "Ibis – Maguary PE",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "ENDED",
-        "is_hot": false,
-        "slug": "ibis-maguary-pe",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 04:00 AM",
-          "end_time_bst": "Jan 03, 2026, 07:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Ibis",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Maguary PE",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Melbourne Victory – Perth Glory",
         "sport": "Football",
         "sub_category": "Football",
@@ -4145,6 +4163,31 @@
           },
           "team_b": {
             "name": "Lyon",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Sao Joseense – Cascavel",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "sao-joseense-cascavel",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 08:00 PM",
+          "end_time_bst": "Jan 03, 2026, 11:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Sao Joseense",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Cascavel",
             "logo": null
           }
         },
@@ -4877,6 +4920,31 @@
         "channels": []
       },
       {
+        "title": "Parana – Paranavai",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "parana-paranavai",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 04, 2026, 01:00 AM",
+          "end_time_bst": "Jan 04, 2026, 04:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Parana",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Paranavai",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Bologna – Juventus",
         "sport": "Football",
         "sub_category": "Football",
@@ -5002,6 +5070,31 @@
         "channels": []
       },
       {
+        "title": "Retro – Academica Vitoria",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "retro-academica-vitoria",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 04, 2026, 02:00 AM",
+          "end_time_bst": "Jan 04, 2026, 05:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Retro",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Academica Vitoria",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "FUS Rabat – ASFAR",
         "sport": "Football",
         "sub_category": "Football",
@@ -5102,162 +5195,12 @@
         "channels": []
       },
       {
-        "title": "Athletico-PR – Azuriz",
+        "title": "Ibis – Maguary PE",
         "sport": "Football",
         "sub_category": "Football",
         "status": "ENDED",
         "is_hot": false,
-        "slug": "athletico-pr-azuriz",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 04, 2026, 05:00 AM",
-          "end_time_bst": "Jan 04, 2026, 08:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Athletico-PR",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Azuriz",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Parana – Paranavai",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "ENDED",
-        "is_hot": false,
-        "slug": "parana-paranavai",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 04, 2026, 05:00 AM",
-          "end_time_bst": "Jan 04, 2026, 08:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Parana",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Paranavai",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Sao Joseense – Cascavel",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "ENDED",
-        "is_hot": false,
-        "slug": "sao-joseense-cascavel",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 04, 2026, 05:00 AM",
-          "end_time_bst": "Jan 04, 2026, 08:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Sao Joseense",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Cascavel",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Foz do Iguacu – Londrina",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "ENDED",
-        "is_hot": false,
-        "slug": "foz-do-iguacu-londrina",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 04, 2026, 05:00 AM",
-          "end_time_bst": "Jan 04, 2026, 08:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Foz do Iguacu",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Londrina",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Operario FEC – Maringa",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "ENDED",
-        "is_hot": false,
-        "slug": "operario-fec-maringa",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 04, 2026, 05:00 AM",
-          "end_time_bst": "Jan 04, 2026, 08:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Operario FEC",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Maringa",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Coritiba – Cianorte",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "ENDED",
-        "is_hot": false,
-        "slug": "coritiba-cianorte",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 04, 2026, 05:00 AM",
-          "end_time_bst": "Jan 04, 2026, 08:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Coritiba",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Cianorte",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Retro – Academica Vitoria",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "ENDED",
-        "is_hot": false,
-        "slug": "retro-academica-vitoria",
+        "slug": "ibis-maguary-pe",
         "schedule": {
           "timezone": "BST (UTC+6)",
           "start_time_bst": "Jan 04, 2026, 05:30 AM",
@@ -5265,11 +5208,11 @@
         },
         "teams": {
           "team_a": {
-            "name": "Retro",
+            "name": "Ibis",
             "logo": null
           },
           "team_b": {
-            "name": "Academica Vitoria",
+            "name": "Maguary PE",
             "logo": null
           }
         },
@@ -5770,6 +5713,56 @@
           },
           "team_b": {
             "name": "Maritimo",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Coritiba – Cianorte",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "coritiba-cianorte",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 05, 2026, 05:00 AM",
+          "end_time_bst": "Jan 05, 2026, 08:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Coritiba",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Cianorte",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Hoffenheim – Bodoe/Glimt",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "hoffenheim-bodoe-glimt",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 05, 2026, 05:00 PM",
+          "end_time_bst": "Jan 05, 2026, 08:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Hoffenheim",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Bodoe/Glimt",
             "logo": null
           }
         },
