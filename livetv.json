@@ -1,73 +1,14 @@
 {
-  "last_updated": "Dec 31, 2026, 02:51 PM",
+  "last_updated": "Dec 31, 2026, 04:47 PM",
   "event_count": 230,
   "events": {
     "events": [
       {
-        "title": "Central Coast Mariners – Melbourne City",
+        "title": "Slavia Praha – Sparta Praha",
         "sport": "Football",
         "sub_category": "Football",
         "status": "LIVE",
         "is_hot": true,
-        "slug": "central-coast-mariners-melbourne-city",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 31, 2026, 02:00 PM",
-          "end_time_bst": "Dec 31, 2026, 05:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Central Coast Mariners",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Melbourne City",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a74.azplay59.me/hls/streama269484/index.m3u8?cst=7d84090091137a4ff12ce42fc5f9498b",
-            "raw_link": "https://a74.azplay59.me/hls/streama269484/index.m3u8?cst=7d84090091137a4ff12ce42fc5f9498b|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp81.xyz/",
-              "Origin": "https://emb.tvp81.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a50.azplay59.me/hls/streama272109/index.m3u8?cst=102ac99d9dbe526a17bc783067ba3f60",
-            "raw_link": "https://a50.azplay59.me/hls/streama272109/index.m3u8?cst=102ac99d9dbe526a17bc783067ba3f60|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp81.xyz/",
-              "Origin": "https://emb.tvp81.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #3",
-            "stream_type": "HLS",
-            "url": "https://a93.azplay59.me/hls/streama271192/index.m3u8?cst=ef799ed4d26575022a5217f2f7e6390b",
-            "raw_link": "https://a93.azplay59.me/hls/streama271192/index.m3u8?cst=ef799ed4d26575022a5217f2f7e6390b|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp81.xyz/",
-              "Origin": "https://emb.tvp81.xyz"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Slavia Praha – Sparta Praha",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
         "slug": "slavia-praha-sparta-praha",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -91,8 +32,8 @@
         "title": "Felgueiras – Estrela",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "felgueiras-estrela",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -110,7 +51,30 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a52.azplay59.me/hls/streama268991/index.m3u8?cst=6dd18551ce894b11678c25a33035a4e7",
+            "raw_link": "https://a52.azplay59.me/hls/streama268991/index.m3u8?cst=6dd18551ce894b11678c25a33035a4e7|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a120.azplay59.me/hls/streama272709/index.m3u8?cst=7f3b6c43a20ba20c004c45866d16978b",
+            "raw_link": "https://a120.azplay59.me/hls/streama272709/index.m3u8?cst=7f3b6c43a20ba20c004c45866d16978b|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Duhok – Al-Kahrabaa",
@@ -506,6 +470,31 @@
           },
           "team_b": {
             "name": "Brothers Union",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Sagaing United – Yangon United",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "sagaing-united-yangon-united",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 01, 2026, 03:00 PM",
+          "end_time_bst": "Jan 01, 2026, 06:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Sagaing United",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Yangon United",
             "logo": null
           }
         },
