@@ -1,33 +1,8 @@
 {
-  "last_updated": "Dec 31, 2026, 08:48 AM",
-  "event_count": 225,
+  "last_updated": "Dec 31, 2026, 10:53 AM",
+  "event_count": 224,
   "events": {
     "events": [
-      {
-        "title": "Cartagines – Deportivo Saprissa",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "cartagines-deportivo-saprissa",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 31, 2026, 08:00 AM",
-          "end_time_bst": "Dec 31, 2026, 11:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Cartagines",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Deportivo Saprissa",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
       {
         "title": "Central Coast Mariners – Melbourne City",
         "sport": "Football",
