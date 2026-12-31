@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 31, 2026, 10:53 AM",
+  "last_updated": "Dec 31, 2026, 01:01 PM",
   "event_count": 224,
   "events": {
     "events": [
@@ -7,8 +7,8 @@
         "title": "Central Coast Mariners – Melbourne City",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "central-coast-mariners-melbourne-city",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -26,7 +26,19 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a25.azplay59.me/hls/streama269484/index.m3u8?cst=ad1893609eeb134c9006bc64307ccb27",
+            "raw_link": "https://a25.azplay59.me/hls/streama269484/index.m3u8?cst=ad1893609eeb134c9006bc64307ccb27|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Duhok – Al-Kahrabaa",
