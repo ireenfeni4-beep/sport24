@@ -1,6 +1,6 @@
 {
-  "last_updated": "Dec 31, 2026, 01:01 PM",
-  "event_count": 224,
+  "last_updated": "Dec 31, 2026, 02:51 PM",
+  "event_count": 230,
   "events": {
     "events": [
       {
@@ -12,8 +12,8 @@
         "slug": "central-coast-mariners-melbourne-city",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 31, 2026, 11:15 AM",
-          "end_time_bst": "Dec 31, 2026, 02:15 PM"
+          "start_time_bst": "Dec 31, 2026, 02:00 PM",
+          "end_time_bst": "Dec 31, 2026, 05:00 PM"
         },
         "teams": {
           "team_a": {
@@ -30,8 +30,30 @@
           {
             "channel_name": "Stream #1",
             "stream_type": "HLS",
-            "url": "https://a25.azplay59.me/hls/streama269484/index.m3u8?cst=ad1893609eeb134c9006bc64307ccb27",
-            "raw_link": "https://a25.azplay59.me/hls/streama269484/index.m3u8?cst=ad1893609eeb134c9006bc64307ccb27|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "url": "https://a74.azplay59.me/hls/streama269484/index.m3u8?cst=7d84090091137a4ff12ce42fc5f9498b",
+            "raw_link": "https://a74.azplay59.me/hls/streama269484/index.m3u8?cst=7d84090091137a4ff12ce42fc5f9498b|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a50.azplay59.me/hls/streama272109/index.m3u8?cst=102ac99d9dbe526a17bc783067ba3f60",
+            "raw_link": "https://a50.azplay59.me/hls/streama272109/index.m3u8?cst=102ac99d9dbe526a17bc783067ba3f60|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #3",
+            "stream_type": "HLS",
+            "url": "https://a93.azplay59.me/hls/streama271192/index.m3u8?cst=ef799ed4d26575022a5217f2f7e6390b",
+            "raw_link": "https://a93.azplay59.me/hls/streama271192/index.m3u8?cst=ef799ed4d26575022a5217f2f7e6390b|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://emb.tvp81.xyz/",
@@ -39,6 +61,56 @@
             }
           }
         ]
+      },
+      {
+        "title": "Slavia Praha – Sparta Praha",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "slavia-praha-sparta-praha",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 31, 2026, 04:00 PM",
+          "end_time_bst": "Dec 31, 2026, 07:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Slavia Praha",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Sparta Praha",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Felgueiras – Estrela",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "felgueiras-estrela",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 31, 2026, 05:00 PM",
+          "end_time_bst": "Dec 31, 2026, 08:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Felgueiras",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Estrela",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
       },
       {
         "title": "Duhok – Al-Kahrabaa",
@@ -109,6 +181,31 @@
           },
           "team_b": {
             "name": "Al-Ramtha",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Sur – Dhofar",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "sur-dhofar",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 31, 2026, 06:45 PM",
+          "end_time_bst": "Dec 31, 2026, 09:45 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Sur",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Dhofar",
             "logo": null
           }
         },
@@ -4191,6 +4288,31 @@
         "channels": []
       },
       {
+        "title": "Farense – Academica",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "farense-academica",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2026, 09:30 PM",
+          "end_time_bst": "Jan 04, 2026, 12:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Farense",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Academica",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Al Wahda – Al Jazira",
         "sport": "Football",
         "sub_category": "Football",
@@ -4691,6 +4813,31 @@
         "channels": []
       },
       {
+        "title": "Gil Vicente – Braga",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "gil-vicente-braga",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 04, 2026, 12:00 AM",
+          "end_time_bst": "Jan 04, 2026, 03:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Gil Vicente",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Braga",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Hapoel Beer Sheva – Hapoel Petah Tikva",
         "sport": "Football",
         "sub_category": "Football",
@@ -5134,6 +5281,31 @@
           },
           "team_b": {
             "name": "Academica Vitoria",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Stuttgart – Austria Lustenau",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "stuttgart-austria-lustenau",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 04, 2026, 07:00 PM",
+          "end_time_bst": "Jan 04, 2026, 10:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Stuttgart",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Austria Lustenau",
             "logo": null
           }
         },
