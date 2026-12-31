@@ -1,174 +1,8 @@
 {
-  "last_updated": "Dec 31, 2026, 06:50 PM",
-  "event_count": 229,
+  "last_updated": "Dec 31, 2026, 08:49 PM",
+  "event_count": 227,
   "events": {
     "events": [
-      {
-        "title": "Felgueiras – Estrela",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "felgueiras-estrela",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 31, 2026, 05:00 PM",
-          "end_time_bst": "Dec 31, 2026, 08:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Felgueiras",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Estrela",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a93.azplay59.me/hls/streama268991/index.m3u8?cst=316f558573f2b5280b2ada86b7fee69c",
-            "raw_link": "https://a93.azplay59.me/hls/streama268991/index.m3u8?cst=316f558573f2b5280b2ada86b7fee69c|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp81.xyz/",
-              "Origin": "https://emb.tvp81.xyz"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Duhok – Al-Kahrabaa",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "duhok-al-kahrabaa",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 31, 2026, 05:15 PM",
-          "end_time_bst": "Dec 31, 2026, 08:15 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Duhok",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Al-Kahrabaa",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=k7ghNDFVUDs",
-            "raw_link": "https://www.youtube.com/watch?v=k7ghNDFVUDs|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          },
-          {
-            "channel_name": "YouTube Live #2",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=r9TbJPbAd_4",
-            "raw_link": "https://www.youtube.com/watch?v=r9TbJPbAd_4|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Al-Karkh – Zakho",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "al-karkh-zakho",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 31, 2026, 05:15 PM",
-          "end_time_bst": "Dec 31, 2026, 08:15 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Al-Karkh",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Zakho",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=u912qYqLbpI",
-            "raw_link": "https://www.youtube.com/watch?v=u912qYqLbpI|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Doqarah – Al-Ramtha",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "doqarah-al-ramtha",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 31, 2026, 06:00 PM",
-          "end_time_bst": "Dec 31, 2026, 09:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Doqarah",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Al-Ramtha",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Iraq – Iran",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "iraq-iran",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 31, 2026, 06:00 PM",
-          "end_time_bst": "Dec 31, 2026, 09:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Iraq",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Iran",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
       {
         "title": "Sur – Dhofar",
         "sport": "Football",
@@ -248,8 +82,8 @@
         "title": "Al-Ettifaq – Al-Fayha",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "al-ettifaq-al-fayha",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -273,8 +107,8 @@
         "title": "Al-Gharraf – Al-Karma",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "al-gharraf-al-karma",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -292,7 +126,17 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=EuP3Hj34pTc",
+            "raw_link": "https://www.youtube.com/watch?v=EuP3Hj34pTc|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Al-Kholood – Al-Hazem",
@@ -1420,31 +1264,6 @@
         "channels": []
       },
       {
-        "title": "Ghaz Al-Shamal – Zakho",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "ENDED",
-        "is_hot": false,
-        "slug": "ghaz-al-shamal-zakho",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 10:00 PM",
-          "end_time_bst": "Jan 02, 2026, 01:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Ghaz Al-Shamal",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Zakho",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Erbil – Al-Karkh",
         "sport": "Football",
         "sub_category": "Football",
@@ -1838,6 +1657,81 @@
           },
           "team_b": {
             "name": "Adelaide United",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Abahani – Fortis",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "abahani-fortis",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2026, 02:30 PM",
+          "end_time_bst": "Jan 02, 2026, 05:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Abahani",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Fortis",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Shan United – Yangon City",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "shan-united-yangon-city",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2026, 02:30 PM",
+          "end_time_bst": "Jan 02, 2026, 05:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Shan United",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Yangon City",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Hanthawaddy United – Dagon",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "hanthawaddy-united-dagon",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2026, 03:00 PM",
+          "end_time_bst": "Jan 02, 2026, 06:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Hanthawaddy United",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Dagon",
             "logo": null
           }
         },
@@ -2638,6 +2532,31 @@
           },
           "team_b": {
             "name": "Hibernian",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Al-Budaiya – Al-Ittihad",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "al-budaiya-al-ittihad",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2026, 09:00 PM",
+          "end_time_bst": "Jan 03, 2026, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Al-Budaiya",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Al-Ittihad",
             "logo": null
           }
         },

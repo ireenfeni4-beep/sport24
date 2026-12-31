@@ -1,12 +1,3 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="Football", Felgueiras – Estrela | Stream #1
-#EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp81.xyz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a93.azplay59.me/hls/streama268991/index.m3u8?cst=316f558573f2b5280b2ada86b7fee69c|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Duhok – Al-Kahrabaa | YouTube Live #1
-https://www.youtube.com/watch?v=k7ghNDFVUDs
-#EXTINF:-1 tvg-logo="" group-title="Football", Duhok – Al-Kahrabaa | YouTube Live #2
-https://www.youtube.com/watch?v=r9TbJPbAd_4
-#EXTINF:-1 tvg-logo="" group-title="Football", Al-Karkh – Zakho | YouTube Live #1
-https://www.youtube.com/watch?v=u912qYqLbpI
+#EXTINF:-1 tvg-logo="" group-title="Football", Al-Gharraf – Al-Karma | YouTube Live #1
+https://www.youtube.com/watch?v=EuP3Hj34pTc
