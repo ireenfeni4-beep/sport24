@@ -1,33 +1,8 @@
 {
-  "last_updated": "Dec 31, 2026, 04:37 AM",
-  "event_count": 226,
+  "last_updated": "Dec 31, 2026, 06:51 AM",
+  "event_count": 225,
   "events": {
     "events": [
-      {
-        "title": "Aston Villa – Liverpool",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "aston-villa-liverpool",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 31, 2026, 02:15 AM",
-          "end_time_bst": "Dec 31, 2026, 05:15 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Aston Villa",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Liverpool",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
       {
         "title": "Cartagines – Deportivo Saprissa",
         "sport": "Football",
