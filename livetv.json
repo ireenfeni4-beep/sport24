@@ -1,6 +1,6 @@
 {
-  "last_updated": "Jan 01, 2027, 02:37 AM",
-  "event_count": 239,
+  "last_updated": "Jan 01, 2027, 04:36 AM",
+  "event_count": 240,
   "events": {
     "events": [
       {
@@ -5972,6 +5972,31 @@
           },
           "team_b": {
             "name": "Benfica",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Ferroviario – Floresta",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "ENDED",
+        "is_hot": false,
+        "slug": "ferroviario-floresta",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 06, 2026, 04:30 AM",
+          "end_time_bst": "Jan 06, 2026, 07:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Ferroviario",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Floresta",
             "logo": null
           }
         },
