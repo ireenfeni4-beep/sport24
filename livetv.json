@@ -1,5 +1,5 @@
 {
-  "last_updated": "Jan 01, 2027, 06:55 AM",
+  "last_updated": "Jan 01, 2027, 08:50 AM",
   "event_count": 242,
   "events": {
     "events": [
@@ -322,6 +322,181 @@
           },
           "team_b": {
             "name": "Al Ahli Jeddah",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Southampton – Cardiff City",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "southampton-cardiff-city",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Southampton",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Cardiff City",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Norwich City – Lincoln City",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "norwich-city-lincoln-city",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Norwich City",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Lincoln City",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Middlesbrough – Preston",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "middlesbrough-preston",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Middlesbrough",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Preston",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Derby County – Blackburn",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "derby-county-blackburn",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Derby County",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Blackburn",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Bristol City – West Ham United",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "bristol-city-west-ham-united",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Bristol City",
+            "logo": null
+          },
+          "team_b": {
+            "name": "West Ham United",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Birmingham City – Portsmouth",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "birmingham-city-portsmouth",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Birmingham City",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Portsmouth",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Wrexham – Bolton Wanderers",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "wrexham-bolton-wanderers",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Wrexham",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Bolton Wanderers",
             "logo": null
           }
         },
@@ -872,181 +1047,6 @@
           },
           "team_b": {
             "name": "Charlton Athletic",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Southampton – Cardiff City",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "southampton-cardiff-city",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2027, 09:00 PM",
-          "end_time_bst": "Jan 02, 2027, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Southampton",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Cardiff City",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Norwich City – Lincoln City",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "norwich-city-lincoln-city",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2027, 09:00 PM",
-          "end_time_bst": "Jan 02, 2027, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Norwich City",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Lincoln City",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Middlesbrough – Preston",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "middlesbrough-preston",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2027, 09:00 PM",
-          "end_time_bst": "Jan 02, 2027, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Middlesbrough",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Preston",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Derby County – Blackburn",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "derby-county-blackburn",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2027, 09:00 PM",
-          "end_time_bst": "Jan 02, 2027, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Derby County",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Blackburn",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Bristol City – West Ham United",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "bristol-city-west-ham-united",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2027, 09:00 PM",
-          "end_time_bst": "Jan 02, 2027, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Bristol City",
-            "logo": null
-          },
-          "team_b": {
-            "name": "West Ham United",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Birmingham City – Portsmouth",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "birmingham-city-portsmouth",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2027, 09:00 PM",
-          "end_time_bst": "Jan 02, 2027, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Birmingham City",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Portsmouth",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Wrexham – Bolton Wanderers",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "wrexham-bolton-wanderers",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2027, 09:00 PM",
-          "end_time_bst": "Jan 02, 2027, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Wrexham",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Bolton Wanderers",
             "logo": null
           }
         },
