@@ -1,70 +1,8 @@
 {
-  "last_updated": "Jan 01, 2027, 02:50 PM",
-  "event_count": 242,
+  "last_updated": "Jan 01, 2027, 04:45 PM",
+  "event_count": 240,
   "events": {
     "events": [
-      {
-        "title": "Western Sydney – Macarthur",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "western-sydney-macarthur",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2027, 02:00 PM",
-          "end_time_bst": "Jan 01, 2027, 05:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Western Sydney",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Macarthur",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a27.azplay59.me/hls/streama269484/index.m3u8?cst=f48440b1bfd5711988cdd47b1e4e8965",
-            "raw_link": "https://a27.azplay59.me/hls/streama269484/index.m3u8?cst=f48440b1bfd5711988cdd47b1e4e8965|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp81.xyz/",
-              "Origin": "https://emb.tvp81.xyz"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Bangladesh Police – Bashundhara Kings",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "bangladesh-police-bashundhara-kings",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2027, 02:00 PM",
-          "end_time_bst": "Jan 01, 2027, 05:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Bangladesh Police",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Bashundhara Kings",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
       {
         "title": "Mohammedan – Brothers Union",
         "sport": "Football",
@@ -91,12 +29,12 @@
         "channels": []
       },
       {
-        "title": "Arambagh – PWD SC",
+        "title": "Bangladesh Police – Bashundhara Kings",
         "sport": "Football",
         "sub_category": "Football",
         "status": "LIVE",
         "is_hot": true,
-        "slug": "arambagh-pwd-sc",
+        "slug": "bangladesh-police-bashundhara-kings",
         "schedule": {
           "timezone": "BST (UTC+6)",
           "start_time_bst": "Jan 01, 2027, 02:30 PM",
@@ -104,11 +42,11 @@
         },
         "teams": {
           "team_a": {
-            "name": "Arambagh",
+            "name": "Bangladesh Police",
             "logo": null
           },
           "team_b": {
-            "name": "PWD SC",
+            "name": "Bashundhara Kings",
             "logo": null
           }
         },
@@ -138,7 +76,17 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=-3gsREYEZmA",
+            "raw_link": "https://www.youtube.com/watch?v=-3gsREYEZmA|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Millwall – Wolverhampton",
@@ -341,12 +289,12 @@
         "channels": []
       },
       {
-        "title": "Norwich City – Lincoln City",
+        "title": "Watford – Queens Park Rangers",
         "sport": "Football",
         "sub_category": "Football",
         "status": "UPCOMING",
         "is_hot": false,
-        "slug": "norwich-city-lincoln-city",
+        "slug": "watford-queens-park-rangers",
         "schedule": {
           "timezone": "BST (UTC+6)",
           "start_time_bst": "Jan 01, 2027, 09:00 PM",
@@ -354,11 +302,11 @@
         },
         "teams": {
           "team_a": {
-            "name": "Norwich City",
+            "name": "Watford",
             "logo": null
           },
           "team_b": {
-            "name": "Lincoln City",
+            "name": "Queens Park Rangers",
             "logo": null
           }
         },
@@ -966,31 +914,6 @@
         "channels": []
       },
       {
-        "title": "Watford – Queens Park Rangers",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "watford-queens-park-rangers",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2027, 09:00 PM",
-          "end_time_bst": "Jan 02, 2027, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Watford",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Queens Park Rangers",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Swansea City – Charlton Athletic",
         "sport": "Football",
         "sub_category": "Football",
@@ -1034,6 +957,31 @@
           },
           "team_b": {
             "name": "Cardiff City",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Norwich City – Lincoln City",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "norwich-city-lincoln-city",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Norwich City",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Lincoln City",
             "logo": null
           }
         },
