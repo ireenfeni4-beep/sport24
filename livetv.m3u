@@ -1,55 +1,111 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="Football", Colwyn Bay – Caernarfon Town | YouTube Live #1
-https://www.youtube.com/watch?v=DBKW1Td6_mA
-#EXTINF:-1 tvg-logo="" group-title="Football", Colwyn Bay – Caernarfon Town | YouTube Live #2
-https://www.youtube.com/watch?v=PvBWEv0Genc
-#EXTINF:-1 tvg-logo="" group-title="Football", Burnley – Sheffield Utd | Stream #1
-#EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp81.xyz
+#EXTINF:-1 tvg-logo="" group-title="Football", Leeds Utd – Everton | Stream #1
+#EXTVLCOPT:http-referrer=https://emb.tvp86.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp86.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a85.azplay59.me/hls/streama269469/index.m3u8?cst=4ef7e2d2b859f86694653c0ad7ef2bf1|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Burnley – Sheffield Utd | Stream #2
-#EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp81.xyz
+https://a75.azplay59.me/hls/streama269469/index.m3u8?cst=686a781a1b05e55e59cebcc7ac4d30d1|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Leeds Utd – Everton | Stream #2
+#EXTVLCOPT:http-referrer=https://emb.tvp86.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp86.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a94.azplay59.me/hls/streama269470/index.m3u8?cst=8fb9e503c7b5f8593490f707c84acbe6|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Burnley – Sheffield Utd | Stream #3
-#EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp81.xyz
+https://a73.azplay59.me/hls/streama269470/index.m3u8?cst=471bb97fc3adda74846bdb91fae77615|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Leeds Utd – Everton | Stream #3
+#EXTVLCOPT:http-referrer=https://emb.tvp86.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp86.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a90.azplay59.me/hls/streama271061/index.m3u8?cst=dcd05f2141837b12b3021bca879c5b2e|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Burnley – Sheffield Utd | Stream #4
-#EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp81.xyz
+https://a120.azplay59.me/hls/streama271103/index.m3u8?cst=4003d683c16c43bd2091ecb9c6ccf2b0|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Leeds Utd – Everton | Stream #4
+#EXTVLCOPT:http-referrer=https://emb.tvp86.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp86.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a93.azplay59.me/hls/streama271809/index.m3u8?cst=d880c659ef0f55be4434d855715f2e7f|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Burnley – Sheffield Utd | Stream #5
-#EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp81.xyz
+https://a25.azplay59.me/hls/streama271105/index.m3u8?cst=176da80c76ea6e175e388a90a475b7bf|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Leeds Utd – Everton | Stream #5
+#EXTVLCOPT:http-referrer=https://emb.tvp86.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp86.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a116.azplay59.me/hls/streama268641/index.m3u8?cst=3ca731a00d5d0df3636ef8d0c5983a25|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Burnley – Sheffield Utd | Stream #6
-#EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp81.xyz
+https://a90.azplay59.me/hls/streama272104/index.m3u8?cst=a6b7603fede0f6e7612349cd32bc365a|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Leeds Utd – Everton | Stream #6
+#EXTVLCOPT:http-referrer=https://emb.tvp86.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp86.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a122.azplay59.me/hls/streama268995/index.m3u8?cst=913ec528f55ba82de41628e8bb399e1d|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Burnley – Sheffield Utd | Stream #7
-#EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp81.xyz
+https://a78.azplay59.me/hls/streama268641/index.m3u8?cst=5f30d1316e5f559a0fa61ce68a888705|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Leeds Utd – Everton | Stream #7
+#EXTVLCOPT:http-referrer=https://emb.tvp86.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp86.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a73.azplay59.me/hls/streama271158/index.m3u8?cst=6ed7a4fc4a10f5260e25ca4699bce810|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Burnley – Sheffield Utd | Stream #8
-#EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp81.xyz
+https://a75.azplay59.me/hls/streama269489/index.m3u8?cst=7189e1d584ddefacdc6d272784bc7cd6|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Leeds Utd – Everton | Stream #8
+#EXTVLCOPT:http-referrer=https://emb.tvp86.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp86.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a27.azplay59.me/hls/streama271212/index.m3u8?cst=67e2e4d45d3535165b967b3c9e98cfe3|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Burnley – Sheffield Utd | Stream #9
-#EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp81.xyz
+https://a50.azplay59.me/hls/streama269774/index.m3u8?cst=d66a3935139027c422cca4cd4687990d|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Leeds Utd – Everton | Stream #9
+#EXTVLCOPT:http-referrer=https://emb.tvp86.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp86.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a121.azplay59.me/hls/streama271557/index.m3u8?cst=148194380d5d99e819ad3a077a9a4d3b|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Burnley – Sheffield Utd | Stream #10
-#EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp81.xyz
+https://a119.azplay59.me/hls/streama270118/index.m3u8?cst=e1271e47f39db33daebc5909996ab82f|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Leeds Utd – Everton | Stream #10
+#EXTVLCOPT:http-referrer=https://emb.tvp86.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp86.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a94.azplay59.me/hls/streama271930/index.m3u8?cst=55b3a396c9a4439d795a83c108406695|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a50.azplay59.me/hls/streama270253/index.m3u8?cst=0c67cabf269b7f4dd746d172758022ae|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Leeds Utd – Everton | Stream #11
+#EXTVLCOPT:http-referrer=https://emb.tvp86.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp86.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a27.azplay59.me/hls/streama270620/index.m3u8?cst=0448f69a1334b1d53e0a0c4c29842c5a|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Leeds Utd – Everton | Stream #12
+#EXTVLCOPT:http-referrer=https://emb.tvp86.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp86.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a122.azplay59.me/hls/streama270624/index.m3u8?cst=34f27d24f30b949b1e13cf7e2c32bac8|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Leeds Utd – Everton | Stream #13
+#EXTVLCOPT:http-referrer=https://emb.tvp86.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp86.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a74.azplay59.me/hls/streama271029/index.m3u8?cst=c77e6ed8b1cf9e79a78d44c1a76a94e3|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Leeds Utd – Everton | Stream #14
+#EXTVLCOPT:http-referrer=https://emb.tvp86.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp86.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a49.azplay59.me/hls/streama271154/index.m3u8?cst=38f6dcd5382442db3729c71bb7fee458|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Leeds Utd – Everton | Stream #15
+#EXTVLCOPT:http-referrer=https://emb.tvp86.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp86.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a80.azplay59.me/hls/streama271158/index.m3u8?cst=68a81c3018bbdcd26b54ed179f2e2c5b|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Leeds Utd – Everton | Stream #16
+#EXTVLCOPT:http-referrer=https://emb.tvp86.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp86.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a80.azplay59.me/hls/streama271199/index.m3u8?cst=4b5510e53386da520d3d4b63b233ec92|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Leeds Utd – Everton | Stream #17
+#EXTVLCOPT:http-referrer=https://emb.tvp86.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp86.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a51.azplay59.me/hls/streama271203/index.m3u8?cst=9a37e9cf21405fa2a6f22303b98945ad|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Leeds Utd – Everton | Stream #18
+#EXTVLCOPT:http-referrer=https://emb.tvp86.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp86.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a78.azplay59.me/hls/streama271207/index.m3u8?cst=7ea24a1149cefd2399818cb768dcba30|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Leeds Utd – Everton | Stream #19
+#EXTVLCOPT:http-referrer=https://emb.tvp86.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp86.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a85.azplay59.me/hls/streama271212/index.m3u8?cst=94389bae219b1d8a78920b07b6ae8828|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Leeds Utd – Everton | Stream #20
+#EXTVLCOPT:http-referrer=https://emb.tvp86.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp86.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a51.azplay59.me/hls/streama271557/index.m3u8?cst=920a0dcd3f4494852e7f642485c24028|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Leeds Utd – Everton | Stream #21
+#EXTVLCOPT:http-referrer=https://emb.tvp86.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp86.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a75.azplay59.me/hls/streama271930/index.m3u8?cst=9796b27c23a03b72a9d120112a3f4f4e|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Leeds Utd – Everton | Stream #22
+#EXTVLCOPT:http-referrer=https://emb.tvp86.xyz/
+#EXTVLCOPT:http-origin=https://emb.tvp86.xyz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a93.azplay59.me/hls/streama272226/index.m3u8?cst=debc9b4f9a1042ab1011a4cd2ff23aad|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
