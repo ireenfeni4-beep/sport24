@@ -1,19 +1,19 @@
 {
-  "last_updated": "Jan 01, 2027, 04:36 AM",
-  "event_count": 240,
+  "last_updated": "Jan 01, 2027, 06:55 AM",
+  "event_count": 242,
   "events": {
     "events": [
       {
         "title": "Auckland – Adelaide United",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "auckland-adelaide-united",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 10:00 AM",
-          "end_time_bst": "Jan 01, 2026, 01:00 PM"
+          "start_time_bst": "Jan 01, 2027, 10:00 AM",
+          "end_time_bst": "Jan 01, 2027, 01:00 PM"
         },
         "teams": {
           "team_a": {
@@ -32,13 +32,13 @@
         "title": "Newcastle Jets – Wellington Phoenix",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "newcastle-jets-wellington-phoenix",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 12:00 PM",
-          "end_time_bst": "Jan 01, 2026, 03:00 PM"
+          "start_time_bst": "Jan 01, 2027, 12:00 PM",
+          "end_time_bst": "Jan 01, 2027, 03:00 PM"
         },
         "teams": {
           "team_a": {
@@ -57,13 +57,13 @@
         "title": "Western Sydney – Macarthur",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "western-sydney-macarthur",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 02:00 PM",
-          "end_time_bst": "Jan 01, 2026, 05:00 PM"
+          "start_time_bst": "Jan 01, 2027, 02:00 PM",
+          "end_time_bst": "Jan 01, 2027, 05:00 PM"
         },
         "teams": {
           "team_a": {
@@ -82,13 +82,13 @@
         "title": "Bangladesh Police – Bashundhara Kings",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "bangladesh-police-bashundhara-kings",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 02:00 PM",
-          "end_time_bst": "Jan 01, 2026, 05:00 PM"
+          "start_time_bst": "Jan 01, 2027, 02:00 PM",
+          "end_time_bst": "Jan 01, 2027, 05:00 PM"
         },
         "teams": {
           "team_a": {
@@ -107,13 +107,13 @@
         "title": "Mohammedan – Brothers Union",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "mohammedan-brothers-union",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 02:30 PM",
-          "end_time_bst": "Jan 01, 2026, 05:30 PM"
+          "start_time_bst": "Jan 01, 2027, 02:30 PM",
+          "end_time_bst": "Jan 01, 2027, 05:30 PM"
         },
         "teams": {
           "team_a": {
@@ -132,13 +132,13 @@
         "title": "Sagaing United – Yangon United",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "sagaing-united-yangon-united",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 03:00 PM",
-          "end_time_bst": "Jan 01, 2026, 06:00 PM"
+          "start_time_bst": "Jan 01, 2027, 03:00 PM",
+          "end_time_bst": "Jan 01, 2027, 06:00 PM"
         },
         "teams": {
           "team_a": {
@@ -157,13 +157,13 @@
         "title": "Millwall – Wolverhampton",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "millwall-wolverhampton",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 06:30 PM",
-          "end_time_bst": "Jan 01, 2026, 09:30 PM"
+          "start_time_bst": "Jan 01, 2027, 06:30 PM",
+          "end_time_bst": "Jan 01, 2027, 09:30 PM"
         },
         "teams": {
           "team_a": {
@@ -182,13 +182,13 @@
         "title": "Abha – Al-Fateh",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "abha-al-fateh",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 06:50 PM",
-          "end_time_bst": "Jan 01, 2026, 09:50 PM"
+          "start_time_bst": "Jan 01, 2027, 06:50 PM",
+          "end_time_bst": "Jan 01, 2027, 09:50 PM"
         },
         "teams": {
           "team_a": {
@@ -207,13 +207,13 @@
         "title": "Maccabi Ahi Nazareth – Maccabi Jaffa",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "maccabi-ahi-nazareth-maccabi-jaffa",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 07:00 PM",
-          "end_time_bst": "Jan 01, 2026, 10:00 PM"
+          "start_time_bst": "Jan 01, 2027, 07:00 PM",
+          "end_time_bst": "Jan 01, 2027, 10:00 PM"
         },
         "teams": {
           "team_a": {
@@ -232,13 +232,13 @@
         "title": "Maccabi Kiryat Gat – Ironi Modiin",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "maccabi-kiryat-gat-ironi-modiin",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 07:00 PM",
-          "end_time_bst": "Jan 01, 2026, 10:00 PM"
+          "start_time_bst": "Jan 01, 2027, 07:00 PM",
+          "end_time_bst": "Jan 01, 2027, 10:00 PM"
         },
         "teams": {
           "team_a": {
@@ -257,13 +257,13 @@
         "title": "Hapoel Kfar Saba – Maccabi Herzliya",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "hapoel-kfar-saba-maccabi-herzliya",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 07:00 PM",
-          "end_time_bst": "Jan 01, 2026, 10:00 PM"
+          "start_time_bst": "Jan 01, 2027, 07:00 PM",
+          "end_time_bst": "Jan 01, 2027, 10:00 PM"
         },
         "teams": {
           "team_a": {
@@ -282,13 +282,13 @@
         "title": "Ghaz Al-Shamal – Diyala",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "ghaz-al-shamal-diyala",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 07:30 PM",
-          "end_time_bst": "Jan 01, 2026, 10:30 PM"
+          "start_time_bst": "Jan 01, 2027, 07:30 PM",
+          "end_time_bst": "Jan 01, 2027, 10:30 PM"
         },
         "teams": {
           "team_a": {
@@ -307,13 +307,13 @@
         "title": "Neom – Al Ahli Jeddah",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "neom-al-ahli-jeddah",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 08:00 PM",
-          "end_time_bst": "Jan 01, 2026, 11:00 PM"
+          "start_time_bst": "Jan 01, 2027, 08:00 PM",
+          "end_time_bst": "Jan 01, 2027, 11:00 PM"
         },
         "teams": {
           "team_a": {
@@ -332,13 +332,13 @@
         "title": "Wycombe – Leicester City",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "wycombe-leicester-city",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 09:00 PM",
-          "end_time_bst": "Jan 02, 2026, 12:00 AM"
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -357,13 +357,13 @@
         "title": "Wigan Athletic – Bradford City",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "wigan-athletic-bradford-city",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 09:00 PM",
-          "end_time_bst": "Jan 02, 2026, 12:00 AM"
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -382,13 +382,13 @@
         "title": "Sheffield Wednesday – Huddersfield",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "sheffield-wednesday-huddersfield",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 09:00 PM",
-          "end_time_bst": "Jan 02, 2026, 12:00 AM"
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -407,13 +407,13 @@
         "title": "Reading – Milton Keynes",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "reading-milton-keynes",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 09:00 PM",
-          "end_time_bst": "Jan 02, 2026, 12:00 AM"
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -432,13 +432,13 @@
         "title": "Leyton Orient – Oxford Utd",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "leyton-orient-oxford-utd",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 09:00 PM",
-          "end_time_bst": "Jan 02, 2026, 12:00 AM"
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -457,13 +457,13 @@
         "title": "Bromley – Stevenage",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "bromley-stevenage",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 09:00 PM",
-          "end_time_bst": "Jan 02, 2026, 12:00 AM"
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -482,13 +482,13 @@
         "title": "Blackpool – Doncaster Rovers",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "blackpool-doncaster-rovers",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 09:00 PM",
-          "end_time_bst": "Jan 02, 2026, 12:00 AM"
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -507,13 +507,13 @@
         "title": "Barnsley – Notts County",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "barnsley-notts-county",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 09:00 PM",
-          "end_time_bst": "Jan 02, 2026, 12:00 AM"
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -532,13 +532,13 @@
         "title": "AFC Wimbledon – Peterborough United",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "afc-wimbledon-peterborough-united",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 09:00 PM",
-          "end_time_bst": "Jan 02, 2026, 12:00 AM"
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -557,13 +557,13 @@
         "title": "York City – Salford City",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "york-city-salford-city",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 09:00 PM",
-          "end_time_bst": "Jan 02, 2026, 12:00 AM"
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -582,13 +582,13 @@
         "title": "Walsall – Cheltenham Town",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "walsall-cheltenham-town",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 09:00 PM",
-          "end_time_bst": "Jan 02, 2026, 12:00 AM"
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -607,13 +607,13 @@
         "title": "Swindon – Crawley Town",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "swindon-crawley-town",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 09:00 PM",
-          "end_time_bst": "Jan 02, 2026, 12:00 AM"
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -632,13 +632,13 @@
         "title": "Rochdale – Chesterfield",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "rochdale-chesterfield",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 09:00 PM",
-          "end_time_bst": "Jan 02, 2026, 12:00 AM"
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -657,13 +657,13 @@
         "title": "Port Vale – Fleetwood Town",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "port-vale-fleetwood-town",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 09:00 PM",
-          "end_time_bst": "Jan 02, 2026, 12:00 AM"
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -682,13 +682,13 @@
         "title": "Newport County – Barnet",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "newport-county-barnet",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 09:00 PM",
-          "end_time_bst": "Jan 02, 2026, 12:00 AM"
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -707,13 +707,13 @@
         "title": "Grimsby Town – Tranmere Rovers",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "grimsby-town-tranmere-rovers",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 09:00 PM",
-          "end_time_bst": "Jan 02, 2026, 12:00 AM"
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -732,13 +732,13 @@
         "title": "Crewe Alexandra – Oldham Athletic",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "crewe-alexandra-oldham-athletic",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 09:00 PM",
-          "end_time_bst": "Jan 02, 2026, 12:00 AM"
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -757,13 +757,13 @@
         "title": "Colchester Utd – Rotherham Utd",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "colchester-utd-rotherham-utd",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 09:00 PM",
-          "end_time_bst": "Jan 02, 2026, 12:00 AM"
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -782,13 +782,13 @@
         "title": "Accrington Stanley – Shrewsbury Town",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "accrington-stanley-shrewsbury-town",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 09:00 PM",
-          "end_time_bst": "Jan 02, 2026, 12:00 AM"
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -807,13 +807,13 @@
         "title": "West Bromwich Albion – Stoke City",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "west-bromwich-albion-stoke-city",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 09:00 PM",
-          "end_time_bst": "Jan 02, 2026, 12:00 AM"
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -832,13 +832,13 @@
         "title": "Watford – Queens Park Rangers",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "watford-queens-park-rangers",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 09:00 PM",
-          "end_time_bst": "Jan 02, 2026, 12:00 AM"
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -857,13 +857,13 @@
         "title": "Swansea City – Charlton Athletic",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "swansea-city-charlton-athletic",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 09:00 PM",
-          "end_time_bst": "Jan 02, 2026, 12:00 AM"
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -882,13 +882,13 @@
         "title": "Southampton – Cardiff City",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "southampton-cardiff-city",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 09:00 PM",
-          "end_time_bst": "Jan 02, 2026, 12:00 AM"
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -907,13 +907,13 @@
         "title": "Norwich City – Lincoln City",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "norwich-city-lincoln-city",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 09:00 PM",
-          "end_time_bst": "Jan 02, 2026, 12:00 AM"
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -932,13 +932,13 @@
         "title": "Middlesbrough – Preston",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "middlesbrough-preston",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 09:00 PM",
-          "end_time_bst": "Jan 02, 2026, 12:00 AM"
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -957,13 +957,13 @@
         "title": "Derby County – Blackburn",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "derby-county-blackburn",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 09:00 PM",
-          "end_time_bst": "Jan 02, 2026, 12:00 AM"
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -982,13 +982,13 @@
         "title": "Bristol City – West Ham United",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "bristol-city-west-ham-united",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 09:00 PM",
-          "end_time_bst": "Jan 02, 2026, 12:00 AM"
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -1007,13 +1007,13 @@
         "title": "Birmingham City – Portsmouth",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "birmingham-city-portsmouth",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 09:00 PM",
-          "end_time_bst": "Jan 02, 2026, 12:00 AM"
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -1032,13 +1032,13 @@
         "title": "Wrexham – Bolton Wanderers",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "wrexham-bolton-wanderers",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 09:00 PM",
-          "end_time_bst": "Jan 02, 2026, 12:00 AM"
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -1057,13 +1057,13 @@
         "title": "Al-Ahly Cairo – Petrojet",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "al-ahly-cairo-petrojet",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 09:00 PM",
-          "end_time_bst": "Jan 02, 2026, 12:00 AM"
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -1082,13 +1082,13 @@
         "title": "Karbalaa – Al-Shorta",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "karbalaa-al-shorta",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 10:00 PM",
-          "end_time_bst": "Jan 02, 2026, 01:00 AM"
+          "start_time_bst": "Jan 01, 2027, 10:00 PM",
+          "end_time_bst": "Jan 02, 2027, 01:00 AM"
         },
         "teams": {
           "team_a": {
@@ -1107,13 +1107,13 @@
         "title": "Erbil – Al-Karkh",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "erbil-al-karkh",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 10:00 PM",
-          "end_time_bst": "Jan 02, 2026, 01:00 AM"
+          "start_time_bst": "Jan 01, 2027, 10:00 PM",
+          "end_time_bst": "Jan 02, 2027, 01:00 AM"
         },
         "teams": {
           "team_a": {
@@ -1132,13 +1132,13 @@
         "title": "Duhok – Newroz",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "duhok-newroz",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 10:00 PM",
-          "end_time_bst": "Jan 02, 2026, 01:00 AM"
+          "start_time_bst": "Jan 01, 2027, 10:00 PM",
+          "end_time_bst": "Jan 02, 2027, 01:00 AM"
         },
         "teams": {
           "team_a": {
@@ -1157,13 +1157,13 @@
         "title": "Diyala – Al-Quwa",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "diyala-al-quwa",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 10:00 PM",
-          "end_time_bst": "Jan 02, 2026, 01:00 AM"
+          "start_time_bst": "Jan 01, 2027, 10:00 PM",
+          "end_time_bst": "Jan 02, 2027, 01:00 AM"
         },
         "teams": {
           "team_a": {
@@ -1182,13 +1182,13 @@
         "title": "Al-Talaba – Naft Maysan",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "al-talaba-naft-maysan",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 10:00 PM",
-          "end_time_bst": "Jan 02, 2026, 01:00 AM"
+          "start_time_bst": "Jan 01, 2027, 10:00 PM",
+          "end_time_bst": "Jan 02, 2027, 01:00 AM"
         },
         "teams": {
           "team_a": {
@@ -1207,13 +1207,13 @@
         "title": "Al-Naft – Al-Mosul",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "al-naft-al-mosul",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 10:00 PM",
-          "end_time_bst": "Jan 02, 2026, 01:00 AM"
+          "start_time_bst": "Jan 01, 2027, 10:00 PM",
+          "end_time_bst": "Jan 02, 2027, 01:00 AM"
         },
         "teams": {
           "team_a": {
@@ -1232,13 +1232,13 @@
         "title": "Al-Minaa – Al-Zawraa",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "al-minaa-al-zawraa",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 10:00 PM",
-          "end_time_bst": "Jan 02, 2026, 01:00 AM"
+          "start_time_bst": "Jan 01, 2027, 10:00 PM",
+          "end_time_bst": "Jan 02, 2027, 01:00 AM"
         },
         "teams": {
           "team_a": {
@@ -1257,13 +1257,13 @@
         "title": "Al-Karma – Al-Kahrabaa",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "al-karma-al-kahrabaa",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 10:00 PM",
-          "end_time_bst": "Jan 02, 2026, 01:00 AM"
+          "start_time_bst": "Jan 01, 2027, 10:00 PM",
+          "end_time_bst": "Jan 02, 2027, 01:00 AM"
         },
         "teams": {
           "team_a": {
@@ -1282,13 +1282,13 @@
         "title": "Al Jolan – Al-Gharraf",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "al-jolan-al-gharraf",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 10:00 PM",
-          "end_time_bst": "Jan 02, 2026, 01:00 AM"
+          "start_time_bst": "Jan 01, 2027, 10:00 PM",
+          "end_time_bst": "Jan 02, 2027, 01:00 AM"
         },
         "teams": {
           "team_a": {
@@ -1307,13 +1307,13 @@
         "title": "Al Nassr – Al-Hilal Riyadh",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "al-nassr-al-hilal-riyadh",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 10:30 PM",
-          "end_time_bst": "Jan 02, 2026, 01:30 AM"
+          "start_time_bst": "Jan 01, 2027, 10:30 PM",
+          "end_time_bst": "Jan 02, 2027, 01:30 AM"
         },
         "teams": {
           "team_a": {
@@ -1332,13 +1332,13 @@
         "title": "Colwyn Bay – Caernarfon Town",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "colwyn-bay-caernarfon-town",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 11:15 PM",
-          "end_time_bst": "Jan 02, 2026, 02:15 AM"
+          "start_time_bst": "Jan 01, 2027, 11:15 PM",
+          "end_time_bst": "Jan 02, 2027, 02:15 AM"
         },
         "teams": {
           "team_a": {
@@ -1357,13 +1357,13 @@
         "title": "Burnley – Sheffield Utd",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "burnley-sheffield-utd",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2026, 11:30 PM",
-          "end_time_bst": "Jan 02, 2026, 02:30 AM"
+          "start_time_bst": "Jan 01, 2027, 11:30 PM",
+          "end_time_bst": "Jan 02, 2027, 02:30 AM"
         },
         "teams": {
           "team_a": {
@@ -1382,13 +1382,13 @@
         "title": "Leeds Utd – Everton",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "leeds-utd-everton",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 02:00 AM",
-          "end_time_bst": "Jan 02, 2026, 05:00 AM"
+          "start_time_bst": "Jan 02, 2027, 02:00 AM",
+          "end_time_bst": "Jan 02, 2027, 05:00 AM"
         },
         "teams": {
           "team_a": {
@@ -1407,13 +1407,13 @@
         "title": "Wellington Phoenix – Newcastle Jets",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "wellington-phoenix-newcastle-jets",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 10:00 AM",
-          "end_time_bst": "Jan 02, 2026, 01:00 PM"
+          "start_time_bst": "Jan 02, 2027, 10:00 AM",
+          "end_time_bst": "Jan 02, 2027, 01:00 PM"
         },
         "teams": {
           "team_a": {
@@ -1432,13 +1432,13 @@
         "title": "Sydney – Brisbane Roar",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "sydney-brisbane-roar",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 11:50 AM",
-          "end_time_bst": "Jan 02, 2026, 02:50 PM"
+          "start_time_bst": "Jan 02, 2027, 11:50 AM",
+          "end_time_bst": "Jan 02, 2027, 02:50 PM"
         },
         "teams": {
           "team_a": {
@@ -1457,13 +1457,13 @@
         "title": "Canberra United – Melbourne Victory",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "canberra-united-melbourne-victory",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 12:00 PM",
-          "end_time_bst": "Jan 02, 2026, 03:00 PM"
+          "start_time_bst": "Jan 02, 2027, 12:00 PM",
+          "end_time_bst": "Jan 02, 2027, 03:00 PM"
         },
         "teams": {
           "team_a": {
@@ -1482,13 +1482,13 @@
         "title": "Western Sydney – Adelaide United",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "western-sydney-adelaide-united",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 01:00 PM",
-          "end_time_bst": "Jan 02, 2026, 04:00 PM"
+          "start_time_bst": "Jan 02, 2027, 01:00 PM",
+          "end_time_bst": "Jan 02, 2027, 04:00 PM"
         },
         "teams": {
           "team_a": {
@@ -1507,13 +1507,13 @@
         "title": "Abahani – Fortis",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "abahani-fortis",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 02:30 PM",
-          "end_time_bst": "Jan 02, 2026, 05:30 PM"
+          "start_time_bst": "Jan 02, 2027, 02:30 PM",
+          "end_time_bst": "Jan 02, 2027, 05:30 PM"
         },
         "teams": {
           "team_a": {
@@ -1532,13 +1532,13 @@
         "title": "Shan United – Yangon City",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "shan-united-yangon-city",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 02:30 PM",
-          "end_time_bst": "Jan 02, 2026, 05:30 PM"
+          "start_time_bst": "Jan 02, 2027, 02:30 PM",
+          "end_time_bst": "Jan 02, 2027, 05:30 PM"
         },
         "teams": {
           "team_a": {
@@ -1557,13 +1557,13 @@
         "title": "Hanthawaddy United – Dagon",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "hanthawaddy-united-dagon",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 03:00 PM",
-          "end_time_bst": "Jan 02, 2026, 06:00 PM"
+          "start_time_bst": "Jan 02, 2027, 03:00 PM",
+          "end_time_bst": "Jan 02, 2027, 06:00 PM"
         },
         "teams": {
           "team_a": {
@@ -1582,13 +1582,13 @@
         "title": "Cagliari – Genoa",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "cagliari-genoa",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 05:30 PM",
-          "end_time_bst": "Jan 02, 2026, 08:30 PM"
+          "start_time_bst": "Jan 02, 2027, 05:30 PM",
+          "end_time_bst": "Jan 02, 2027, 08:30 PM"
         },
         "teams": {
           "team_a": {
@@ -1607,13 +1607,13 @@
         "title": "Brighton – Manchester Utd",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "brighton-manchester-utd",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 06:30 PM",
-          "end_time_bst": "Jan 02, 2026, 09:30 PM"
+          "start_time_bst": "Jan 02, 2027, 06:30 PM",
+          "end_time_bst": "Jan 02, 2027, 09:30 PM"
         },
         "teams": {
           "team_a": {
@@ -1632,13 +1632,13 @@
         "title": "Dundee – Dundee United",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "dundee-dundee-united",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 06:30 PM",
-          "end_time_bst": "Jan 02, 2026, 09:30 PM"
+          "start_time_bst": "Jan 02, 2027, 06:30 PM",
+          "end_time_bst": "Jan 02, 2027, 09:30 PM"
         },
         "teams": {
           "team_a": {
@@ -1657,13 +1657,13 @@
         "title": "United – Al Ain",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "united-al-ain",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 06:55 PM",
-          "end_time_bst": "Jan 02, 2026, 09:55 PM"
+          "start_time_bst": "Jan 02, 2027, 06:55 PM",
+          "end_time_bst": "Jan 02, 2027, 09:55 PM"
         },
         "teams": {
           "team_a": {
@@ -1682,13 +1682,13 @@
         "title": "Al Dhafra – Ajman",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "al-dhafra-ajman",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 06:55 PM",
-          "end_time_bst": "Jan 02, 2026, 09:55 PM"
+          "start_time_bst": "Jan 02, 2027, 06:55 PM",
+          "end_time_bst": "Jan 02, 2027, 09:55 PM"
         },
         "teams": {
           "team_a": {
@@ -1707,13 +1707,13 @@
         "title": "Maccabi Haifa – Kiryat Shmona",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "maccabi-haifa-kiryat-shmona",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 07:00 PM",
-          "end_time_bst": "Jan 02, 2026, 10:00 PM"
+          "start_time_bst": "Jan 02, 2027, 07:00 PM",
+          "end_time_bst": "Jan 02, 2027, 10:00 PM"
         },
         "teams": {
           "team_a": {
@@ -1732,13 +1732,13 @@
         "title": "Rayo Vallecano – Atletico Madrid",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "rayo-vallecano-atletico-madrid",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 07:00 PM",
-          "end_time_bst": "Jan 02, 2026, 10:00 PM"
+          "start_time_bst": "Jan 02, 2027, 07:00 PM",
+          "end_time_bst": "Jan 02, 2027, 10:00 PM"
         },
         "teams": {
           "team_a": {
@@ -1757,13 +1757,13 @@
         "title": "Eibar – Real Sociedad B",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "eibar-real-sociedad-b",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 07:00 PM",
-          "end_time_bst": "Jan 02, 2026, 10:00 PM"
+          "start_time_bst": "Jan 02, 2027, 07:00 PM",
+          "end_time_bst": "Jan 02, 2027, 10:00 PM"
         },
         "teams": {
           "team_a": {
@@ -1782,13 +1782,13 @@
         "title": "Novara – Juventus NG",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "novara-juventus-ng",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 07:30 PM",
-          "end_time_bst": "Jan 02, 2026, 10:30 PM"
+          "start_time_bst": "Jan 02, 2027, 07:30 PM",
+          "end_time_bst": "Jan 02, 2027, 10:30 PM"
         },
         "teams": {
           "team_a": {
@@ -1807,13 +1807,13 @@
         "title": "Torres – Livorno",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "torres-livorno",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 07:30 PM",
-          "end_time_bst": "Jan 02, 2026, 10:30 PM"
+          "start_time_bst": "Jan 02, 2027, 07:30 PM",
+          "end_time_bst": "Jan 02, 2027, 10:30 PM"
         },
         "teams": {
           "team_a": {
@@ -1832,13 +1832,13 @@
         "title": "Spezia – Grosseto",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "spezia-grosseto",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 07:30 PM",
-          "end_time_bst": "Jan 02, 2026, 10:30 PM"
+          "start_time_bst": "Jan 02, 2027, 07:30 PM",
+          "end_time_bst": "Jan 02, 2027, 10:30 PM"
         },
         "teams": {
           "team_a": {
@@ -1857,13 +1857,13 @@
         "title": "Pianese – Campobasso",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "pianese-campobasso",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 07:30 PM",
-          "end_time_bst": "Jan 02, 2026, 10:30 PM"
+          "start_time_bst": "Jan 02, 2027, 07:30 PM",
+          "end_time_bst": "Jan 02, 2027, 10:30 PM"
         },
         "teams": {
           "team_a": {
@@ -1882,13 +1882,13 @@
         "title": "Forli – Sambenedettese",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "forli-sambenedettese",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 07:30 PM",
-          "end_time_bst": "Jan 02, 2026, 10:30 PM"
+          "start_time_bst": "Jan 02, 2027, 07:30 PM",
+          "end_time_bst": "Jan 02, 2027, 10:30 PM"
         },
         "teams": {
           "team_a": {
@@ -1907,13 +1907,13 @@
         "title": "Sorrento – Salernitana",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "sorrento-salernitana",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 07:30 PM",
-          "end_time_bst": "Jan 02, 2026, 10:30 PM"
+          "start_time_bst": "Jan 02, 2027, 07:30 PM",
+          "end_time_bst": "Jan 02, 2027, 10:30 PM"
         },
         "teams": {
           "team_a": {
@@ -1932,13 +1932,13 @@
         "title": "Al Faisaly – Al-Riyadh",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "al-faisaly-al-riyadh",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 07:30 PM",
-          "end_time_bst": "Jan 02, 2026, 10:30 PM"
+          "start_time_bst": "Jan 02, 2027, 07:30 PM",
+          "end_time_bst": "Jan 02, 2027, 10:30 PM"
         },
         "teams": {
           "team_a": {
@@ -1957,13 +1957,13 @@
         "title": "Torino – Venezia",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "torino-venezia",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 08:00 PM",
-          "end_time_bst": "Jan 02, 2026, 11:00 PM"
+          "start_time_bst": "Jan 02, 2027, 08:00 PM",
+          "end_time_bst": "Jan 02, 2027, 11:00 PM"
         },
         "teams": {
           "team_a": {
@@ -1982,13 +1982,13 @@
         "title": "Fiorentina – Lazio",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "fiorentina-lazio",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 08:00 PM",
-          "end_time_bst": "Jan 02, 2026, 11:00 PM"
+          "start_time_bst": "Jan 02, 2027, 08:00 PM",
+          "end_time_bst": "Jan 02, 2027, 11:00 PM"
         },
         "teams": {
           "team_a": {
@@ -2007,13 +2007,13 @@
         "title": "Al-Diriyah – Al-Shabab Riyadh",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "al-diriyah-al-shabab-riyadh",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 08:55 PM",
-          "end_time_bst": "Jan 02, 2026, 11:55 PM"
+          "start_time_bst": "Jan 02, 2027, 08:55 PM",
+          "end_time_bst": "Jan 02, 2027, 11:55 PM"
         },
         "teams": {
           "team_a": {
@@ -2032,13 +2032,13 @@
         "title": "Stockport – Burton Albion",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "stockport-burton-albion",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 09:00 PM",
-          "end_time_bst": "Jan 03, 2026, 12:00 AM"
+          "start_time_bst": "Jan 02, 2027, 09:00 PM",
+          "end_time_bst": "Jan 03, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -2057,13 +2057,13 @@
         "title": "Plymouth Argyle – Luton Town",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "plymouth-argyle-luton-town",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 09:00 PM",
-          "end_time_bst": "Jan 03, 2026, 12:00 AM"
+          "start_time_bst": "Jan 02, 2027, 09:00 PM",
+          "end_time_bst": "Jan 03, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -2082,13 +2082,13 @@
         "title": "Cambridge Utd – Mansfield Town",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "cambridge-utd-mansfield-town",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 09:00 PM",
-          "end_time_bst": "Jan 03, 2026, 12:00 AM"
+          "start_time_bst": "Jan 02, 2027, 09:00 PM",
+          "end_time_bst": "Jan 03, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -2107,13 +2107,13 @@
         "title": "Northampton Town – Bristol Rovers",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "northampton-town-bristol-rovers",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 09:00 PM",
-          "end_time_bst": "Jan 03, 2026, 12:00 AM"
+          "start_time_bst": "Jan 02, 2027, 09:00 PM",
+          "end_time_bst": "Jan 03, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -2132,13 +2132,13 @@
         "title": "Gillingham – Exeter City",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "gillingham-exeter-city",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 09:00 PM",
-          "end_time_bst": "Jan 03, 2026, 12:00 AM"
+          "start_time_bst": "Jan 02, 2027, 09:00 PM",
+          "end_time_bst": "Jan 03, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -2157,13 +2157,13 @@
         "title": "Sunderland – Hull City",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "sunderland-hull-city",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 09:00 PM",
-          "end_time_bst": "Jan 03, 2026, 12:00 AM"
+          "start_time_bst": "Jan 02, 2027, 09:00 PM",
+          "end_time_bst": "Jan 03, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -2182,13 +2182,13 @@
         "title": "Nottingham Forest – Fulham",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "nottingham-forest-fulham",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 09:00 PM",
-          "end_time_bst": "Jan 03, 2026, 12:00 AM"
+          "start_time_bst": "Jan 02, 2027, 09:00 PM",
+          "end_time_bst": "Jan 03, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -2207,13 +2207,13 @@
         "title": "Liverpool – Coventry City",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "liverpool-coventry-city",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 09:00 PM",
-          "end_time_bst": "Jan 03, 2026, 12:00 AM"
+          "start_time_bst": "Jan 02, 2027, 09:00 PM",
+          "end_time_bst": "Jan 03, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -2232,13 +2232,13 @@
         "title": "Brentford – Crystal Palace",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "brentford-crystal-palace",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 09:00 PM",
-          "end_time_bst": "Jan 03, 2026, 12:00 AM"
+          "start_time_bst": "Jan 02, 2027, 09:00 PM",
+          "end_time_bst": "Jan 03, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -2257,13 +2257,13 @@
         "title": "Arsenal – Ipswich Town",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "arsenal-ipswich-town",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 09:00 PM",
-          "end_time_bst": "Jan 03, 2026, 12:00 AM"
+          "start_time_bst": "Jan 02, 2027, 09:00 PM",
+          "end_time_bst": "Jan 03, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -2282,13 +2282,13 @@
         "title": "APOEL – Anorthosis",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "apoel-anorthosis",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 09:00 PM",
-          "end_time_bst": "Jan 03, 2026, 12:00 AM"
+          "start_time_bst": "Jan 02, 2027, 09:00 PM",
+          "end_time_bst": "Jan 03, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -2307,13 +2307,13 @@
         "title": "Motherwell – St Johnstone",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "motherwell-st-johnstone",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 09:00 PM",
-          "end_time_bst": "Jan 03, 2026, 12:00 AM"
+          "start_time_bst": "Jan 02, 2027, 09:00 PM",
+          "end_time_bst": "Jan 03, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -2332,13 +2332,13 @@
         "title": "Hearts – Kilmarnock",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "hearts-kilmarnock",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 09:00 PM",
-          "end_time_bst": "Jan 03, 2026, 12:00 AM"
+          "start_time_bst": "Jan 02, 2027, 09:00 PM",
+          "end_time_bst": "Jan 03, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -2357,13 +2357,13 @@
         "title": "Falkirk – Hibernian",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "falkirk-hibernian",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 09:00 PM",
-          "end_time_bst": "Jan 03, 2026, 12:00 AM"
+          "start_time_bst": "Jan 02, 2027, 09:00 PM",
+          "end_time_bst": "Jan 03, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -2382,13 +2382,13 @@
         "title": "Al-Budaiya – Al-Ittihad",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "al-budaiya-al-ittihad",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 09:00 PM",
-          "end_time_bst": "Jan 03, 2026, 12:00 AM"
+          "start_time_bst": "Jan 02, 2027, 09:00 PM",
+          "end_time_bst": "Jan 03, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -2407,13 +2407,13 @@
         "title": "Levante – Valencia",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "levante-valencia",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 09:15 PM",
-          "end_time_bst": "Jan 03, 2026, 12:15 AM"
+          "start_time_bst": "Jan 02, 2027, 09:15 PM",
+          "end_time_bst": "Jan 03, 2027, 12:15 AM"
         },
         "teams": {
           "team_a": {
@@ -2432,13 +2432,13 @@
         "title": "Girona – Sabadell",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "girona-sabadell",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 09:15 PM",
-          "end_time_bst": "Jan 03, 2026, 12:15 AM"
+          "start_time_bst": "Jan 02, 2027, 09:15 PM",
+          "end_time_bst": "Jan 03, 2027, 12:15 AM"
         },
         "teams": {
           "team_a": {
@@ -2457,13 +2457,13 @@
         "title": "Maccabi Netanya – Hapoel Ramat Gan",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "maccabi-netanya-hapoel-ramat-gan",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 09:30 PM",
-          "end_time_bst": "Jan 03, 2026, 12:30 AM"
+          "start_time_bst": "Jan 02, 2027, 09:30 PM",
+          "end_time_bst": "Jan 03, 2027, 12:30 AM"
         },
         "teams": {
           "team_a": {
@@ -2482,13 +2482,13 @@
         "title": "Bnei Sakhnin – Hapoel Haifa",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "bnei-sakhnin-hapoel-haifa",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 10:00 PM",
-          "end_time_bst": "Jan 03, 2026, 01:00 AM"
+          "start_time_bst": "Jan 02, 2027, 10:00 PM",
+          "end_time_bst": "Jan 03, 2027, 01:00 AM"
         },
         "teams": {
           "team_a": {
@@ -2507,13 +2507,13 @@
         "title": "Hapoel Jerusalem – Ironi Tiberias",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "hapoel-jerusalem-ironi-tiberias",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 10:00 PM",
-          "end_time_bst": "Jan 03, 2026, 01:00 AM"
+          "start_time_bst": "Jan 02, 2027, 10:00 PM",
+          "end_time_bst": "Jan 03, 2027, 01:00 AM"
         },
         "teams": {
           "team_a": {
@@ -2532,13 +2532,13 @@
         "title": "Pafos – AEK Larnaca",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "pafos-aek-larnaca",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 10:00 PM",
-          "end_time_bst": "Jan 03, 2026, 01:00 AM"
+          "start_time_bst": "Jan 02, 2027, 10:00 PM",
+          "end_time_bst": "Jan 03, 2027, 01:00 AM"
         },
         "teams": {
           "team_a": {
@@ -2557,13 +2557,13 @@
         "title": "Al Wasl – Al Nasr Dubai",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "al-wasl-al-nasr-dubai",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 10:00 PM",
-          "end_time_bst": "Jan 03, 2026, 01:00 AM"
+          "start_time_bst": "Jan 02, 2027, 10:00 PM",
+          "end_time_bst": "Jan 03, 2027, 01:00 AM"
         },
         "teams": {
           "team_a": {
@@ -2582,13 +2582,13 @@
         "title": "Brest – Marseille",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "brest-marseille",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 10:00 PM",
-          "end_time_bst": "Jan 03, 2026, 01:00 AM"
+          "start_time_bst": "Jan 02, 2027, 10:00 PM",
+          "end_time_bst": "Jan 03, 2027, 01:00 AM"
         },
         "teams": {
           "team_a": {
@@ -2607,13 +2607,13 @@
         "title": "HUSA – Amal Tiznit",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "husa-amal-tiznit",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 10:00 PM",
-          "end_time_bst": "Jan 03, 2026, 01:00 AM"
+          "start_time_bst": "Jan 02, 2027, 10:00 PM",
+          "end_time_bst": "Jan 03, 2027, 01:00 AM"
         },
         "teams": {
           "team_a": {
@@ -2632,13 +2632,13 @@
         "title": "Pineto – Latina",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "pineto-latina",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 10:30 PM",
-          "end_time_bst": "Jan 03, 2026, 01:30 AM"
+          "start_time_bst": "Jan 02, 2027, 10:30 PM",
+          "end_time_bst": "Jan 03, 2027, 01:30 AM"
         },
         "teams": {
           "team_a": {
@@ -2657,13 +2657,13 @@
         "title": "Savoia – Picerno",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "savoia-picerno",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 10:30 PM",
-          "end_time_bst": "Jan 03, 2026, 01:30 AM"
+          "start_time_bst": "Jan 02, 2027, 10:30 PM",
+          "end_time_bst": "Jan 03, 2027, 01:30 AM"
         },
         "teams": {
           "team_a": {
@@ -2682,13 +2682,13 @@
         "title": "Monopoli – Altamura",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "monopoli-altamura",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 10:30 PM",
-          "end_time_bst": "Jan 03, 2026, 01:30 AM"
+          "start_time_bst": "Jan 02, 2027, 10:30 PM",
+          "end_time_bst": "Jan 03, 2027, 01:30 AM"
         },
         "teams": {
           "team_a": {
@@ -2707,13 +2707,13 @@
         "title": "Cosenza – Audace Cerignola",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "cosenza-audace-cerignola",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 10:30 PM",
-          "end_time_bst": "Jan 03, 2026, 01:30 AM"
+          "start_time_bst": "Jan 02, 2027, 10:30 PM",
+          "end_time_bst": "Jan 03, 2027, 01:30 AM"
         },
         "teams": {
           "team_a": {
@@ -2732,13 +2732,13 @@
         "title": "Al Quadisiya – Al-Khaleej",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "al-quadisiya-al-khaleej",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 10:30 PM",
-          "end_time_bst": "Jan 03, 2026, 01:30 AM"
+          "start_time_bst": "Jan 02, 2027, 10:30 PM",
+          "end_time_bst": "Jan 03, 2027, 01:30 AM"
         },
         "teams": {
           "team_a": {
@@ -2757,13 +2757,13 @@
         "title": "Bahrain SC – Qalali",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "bahrain-sc-qalali",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 10:30 PM",
-          "end_time_bst": "Jan 03, 2026, 01:30 AM"
+          "start_time_bst": "Jan 02, 2027, 10:30 PM",
+          "end_time_bst": "Jan 03, 2027, 01:30 AM"
         },
         "teams": {
           "team_a": {
@@ -2782,13 +2782,13 @@
         "title": "Roma – Frosinone",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "roma-frosinone",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 11:00 PM",
-          "end_time_bst": "Jan 03, 2026, 02:00 AM"
+          "start_time_bst": "Jan 02, 2027, 11:00 PM",
+          "end_time_bst": "Jan 03, 2027, 02:00 AM"
         },
         "teams": {
           "team_a": {
@@ -2807,13 +2807,13 @@
         "title": "Nea Salamina – AEL Limassol",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "nea-salamina-ael-limassol",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 11:00 PM",
-          "end_time_bst": "Jan 03, 2026, 02:00 AM"
+          "start_time_bst": "Jan 02, 2027, 11:00 PM",
+          "end_time_bst": "Jan 03, 2027, 02:00 AM"
         },
         "teams": {
           "team_a": {
@@ -2832,13 +2832,13 @@
         "title": "Bournemouth – Aston Villa",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "bournemouth-aston-villa",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 11:30 PM",
-          "end_time_bst": "Jan 03, 2026, 02:30 AM"
+          "start_time_bst": "Jan 02, 2027, 11:30 PM",
+          "end_time_bst": "Jan 03, 2027, 02:30 AM"
         },
         "teams": {
           "team_a": {
@@ -2857,13 +2857,13 @@
         "title": "Maccabi Petah Tikva – Beitar Jerusalem",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "maccabi-petah-tikva-beitar-jerusalem",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 11:30 PM",
-          "end_time_bst": "Jan 03, 2026, 02:30 AM"
+          "start_time_bst": "Jan 02, 2027, 11:30 PM",
+          "end_time_bst": "Jan 03, 2027, 02:30 AM"
         },
         "teams": {
           "team_a": {
@@ -2882,13 +2882,13 @@
         "title": "Real Sociedad – Osasuna",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "real-sociedad-osasuna",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 11:30 PM",
-          "end_time_bst": "Jan 03, 2026, 02:30 AM"
+          "start_time_bst": "Jan 02, 2027, 11:30 PM",
+          "end_time_bst": "Jan 03, 2027, 02:30 AM"
         },
         "teams": {
           "team_a": {
@@ -2907,13 +2907,13 @@
         "title": "Real Valladolid – Burgos",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "real-valladolid-burgos",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2026, 11:30 PM",
-          "end_time_bst": "Jan 03, 2026, 02:30 AM"
+          "start_time_bst": "Jan 02, 2027, 11:30 PM",
+          "end_time_bst": "Jan 03, 2027, 02:30 AM"
         },
         "teams": {
           "team_a": {
@@ -2932,13 +2932,13 @@
         "title": "Clermont – Pau",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "clermont-pau",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 12:00 AM",
-          "end_time_bst": "Jan 03, 2026, 03:00 AM"
+          "start_time_bst": "Jan 03, 2027, 12:00 AM",
+          "end_time_bst": "Jan 03, 2027, 03:00 AM"
         },
         "teams": {
           "team_a": {
@@ -2957,13 +2957,13 @@
         "title": "Rodez – Red Star",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "rodez-red-star",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 12:00 AM",
-          "end_time_bst": "Jan 03, 2026, 03:00 AM"
+          "start_time_bst": "Jan 03, 2027, 12:00 AM",
+          "end_time_bst": "Jan 03, 2027, 03:00 AM"
         },
         "teams": {
           "team_a": {
@@ -2982,13 +2982,13 @@
         "title": "Montpellier – Guingamp",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "montpellier-guingamp",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 12:00 AM",
-          "end_time_bst": "Jan 03, 2026, 03:00 AM"
+          "start_time_bst": "Jan 03, 2027, 12:00 AM",
+          "end_time_bst": "Jan 03, 2027, 03:00 AM"
         },
         "teams": {
           "team_a": {
@@ -3007,13 +3007,13 @@
         "title": "Grenoble – Sochaux",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "grenoble-sochaux",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 12:00 AM",
-          "end_time_bst": "Jan 03, 2026, 03:00 AM"
+          "start_time_bst": "Jan 03, 2027, 12:00 AM",
+          "end_time_bst": "Jan 03, 2027, 03:00 AM"
         },
         "teams": {
           "team_a": {
@@ -3032,13 +3032,13 @@
         "title": "Dunkerque – Boulogne",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "dunkerque-boulogne",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 12:00 AM",
-          "end_time_bst": "Jan 03, 2026, 03:00 AM"
+          "start_time_bst": "Jan 03, 2027, 12:00 AM",
+          "end_time_bst": "Jan 03, 2027, 03:00 AM"
         },
         "teams": {
           "team_a": {
@@ -3057,13 +3057,13 @@
         "title": "Dijon – Nantes",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "dijon-nantes",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 12:00 AM",
-          "end_time_bst": "Jan 03, 2026, 03:00 AM"
+          "start_time_bst": "Jan 03, 2027, 12:00 AM",
+          "end_time_bst": "Jan 03, 2027, 03:00 AM"
         },
         "teams": {
           "team_a": {
@@ -3082,13 +3082,13 @@
         "title": "Widad Temara – DHJ",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "widad-temara-dhj",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 12:00 AM",
-          "end_time_bst": "Jan 03, 2026, 03:00 AM"
+          "start_time_bst": "Jan 03, 2027, 12:00 AM",
+          "end_time_bst": "Jan 03, 2027, 03:00 AM"
         },
         "teams": {
           "team_a": {
@@ -3107,13 +3107,13 @@
         "title": "RS Zemamra – Maghreb Tetouan",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "rs-zemamra-maghreb-tetouan",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 12:00 AM",
-          "end_time_bst": "Jan 03, 2026, 03:00 AM"
+          "start_time_bst": "Jan 03, 2027, 12:00 AM",
+          "end_time_bst": "Jan 03, 2027, 03:00 AM"
         },
         "teams": {
           "team_a": {
@@ -3132,13 +3132,13 @@
         "title": "Sport Recife – Decisao",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "sport-recife-decisao",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 01:30 AM",
-          "end_time_bst": "Jan 03, 2026, 04:30 AM"
+          "start_time_bst": "Jan 03, 2027, 01:30 AM",
+          "end_time_bst": "Jan 03, 2027, 04:30 AM"
         },
         "teams": {
           "team_a": {
@@ -3157,13 +3157,13 @@
         "title": "Monza – Milan",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "monza-milan",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 01:45 AM",
-          "end_time_bst": "Jan 03, 2026, 04:45 AM"
+          "start_time_bst": "Jan 03, 2027, 01:45 AM",
+          "end_time_bst": "Jan 03, 2027, 04:45 AM"
         },
         "teams": {
           "team_a": {
@@ -3182,13 +3182,13 @@
         "title": "Espanyol – Barcelona",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "espanyol-barcelona",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 02:00 AM",
-          "end_time_bst": "Jan 03, 2026, 05:00 AM"
+          "start_time_bst": "Jan 03, 2027, 02:00 AM",
+          "end_time_bst": "Jan 03, 2027, 05:00 AM"
         },
         "teams": {
           "team_a": {
@@ -3207,13 +3207,13 @@
         "title": "Granada – Almeria",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "granada-almeria",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 02:00 AM",
-          "end_time_bst": "Jan 03, 2026, 05:00 AM"
+          "start_time_bst": "Jan 03, 2027, 02:00 AM",
+          "end_time_bst": "Jan 03, 2027, 05:00 AM"
         },
         "teams": {
           "team_a": {
@@ -3232,13 +3232,13 @@
         "title": "Troyes – Rennes",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "troyes-rennes",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 02:00 AM",
-          "end_time_bst": "Jan 03, 2026, 05:00 AM"
+          "start_time_bst": "Jan 03, 2027, 02:00 AM",
+          "end_time_bst": "Jan 03, 2027, 05:00 AM"
         },
         "teams": {
           "team_a": {
@@ -3257,13 +3257,13 @@
         "title": "Toulouse – Angers",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "toulouse-angers",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 02:00 AM",
-          "end_time_bst": "Jan 03, 2026, 05:00 AM"
+          "start_time_bst": "Jan 03, 2027, 02:00 AM",
+          "end_time_bst": "Jan 03, 2027, 05:00 AM"
         },
         "teams": {
           "team_a": {
@@ -3282,13 +3282,13 @@
         "title": "AS Monaco – Nice",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "as-monaco-nice",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 02:00 AM",
-          "end_time_bst": "Jan 03, 2026, 05:00 AM"
+          "start_time_bst": "Jan 03, 2027, 02:00 AM",
+          "end_time_bst": "Jan 03, 2027, 05:00 AM"
         },
         "teams": {
           "team_a": {
@@ -3307,13 +3307,13 @@
         "title": "Lorient – Auxerre",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "lorient-auxerre",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 02:00 AM",
-          "end_time_bst": "Jan 03, 2026, 05:00 AM"
+          "start_time_bst": "Jan 03, 2027, 02:00 AM",
+          "end_time_bst": "Jan 03, 2027, 05:00 AM"
         },
         "teams": {
           "team_a": {
@@ -3332,13 +3332,13 @@
         "title": "Ittihad Tanger – CODM Meknes",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "ittihad-tanger-codm-meknes",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 02:00 AM",
-          "end_time_bst": "Jan 03, 2026, 05:00 AM"
+          "start_time_bst": "Jan 03, 2027, 02:00 AM",
+          "end_time_bst": "Jan 03, 2027, 05:00 AM"
         },
         "teams": {
           "team_a": {
@@ -3357,13 +3357,13 @@
         "title": "Sporting – Santa Clara",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "sporting-santa-clara",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 02:30 AM",
-          "end_time_bst": "Jan 03, 2026, 05:30 AM"
+          "start_time_bst": "Jan 03, 2027, 02:30 AM",
+          "end_time_bst": "Jan 03, 2027, 05:30 AM"
         },
         "teams": {
           "team_a": {
@@ -3382,13 +3382,13 @@
         "title": "Melbourne Victory – Perth Glory",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "melbourne-victory-perth-glory",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 12:00 PM",
-          "end_time_bst": "Jan 03, 2026, 03:00 PM"
+          "start_time_bst": "Jan 03, 2027, 12:00 PM",
+          "end_time_bst": "Jan 03, 2027, 03:00 PM"
         },
         "teams": {
           "team_a": {
@@ -3407,13 +3407,13 @@
         "title": "East Bengal – Odisha",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "east-bengal-odisha",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 05:30 PM",
-          "end_time_bst": "Jan 03, 2026, 08:30 PM"
+          "start_time_bst": "Jan 03, 2027, 05:30 PM",
+          "end_time_bst": "Jan 03, 2027, 08:30 PM"
         },
         "teams": {
           "team_a": {
@@ -3432,13 +3432,13 @@
         "title": "Inter – Sassuolo",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "inter-sassuolo",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 05:30 PM",
-          "end_time_bst": "Jan 03, 2026, 08:30 PM"
+          "start_time_bst": "Jan 03, 2027, 05:30 PM",
+          "end_time_bst": "Jan 03, 2027, 08:30 PM"
         },
         "teams": {
           "team_a": {
@@ -3457,13 +3457,13 @@
         "title": "Lumezzane – Ospitaletto",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "lumezzane-ospitaletto",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 05:30 PM",
-          "end_time_bst": "Jan 03, 2026, 08:30 PM"
+          "start_time_bst": "Jan 03, 2027, 05:30 PM",
+          "end_time_bst": "Jan 03, 2027, 08:30 PM"
         },
         "teams": {
           "team_a": {
@@ -3482,13 +3482,13 @@
         "title": "Foggia – Crotone",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "foggia-crotone",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 05:30 PM",
-          "end_time_bst": "Jan 03, 2026, 08:30 PM"
+          "start_time_bst": "Jan 03, 2027, 05:30 PM",
+          "end_time_bst": "Jan 03, 2027, 08:30 PM"
         },
         "teams": {
           "team_a": {
@@ -3507,13 +3507,13 @@
         "title": "Cavese – Bari",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "cavese-bari",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 05:30 PM",
-          "end_time_bst": "Jan 03, 2026, 08:30 PM"
+          "start_time_bst": "Jan 03, 2027, 05:30 PM",
+          "end_time_bst": "Jan 03, 2027, 08:30 PM"
         },
         "teams": {
           "team_a": {
@@ -3532,13 +3532,13 @@
         "title": "Rangers – Celtic",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "rangers-celtic",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 06:00 PM",
-          "end_time_bst": "Jan 03, 2026, 09:00 PM"
+          "start_time_bst": "Jan 03, 2027, 06:00 PM",
+          "end_time_bst": "Jan 03, 2027, 09:00 PM"
         },
         "teams": {
           "team_a": {
@@ -3557,13 +3557,13 @@
         "title": "Khor Fakkan – Kalba",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "khor-fakkan-kalba",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 06:55 PM",
-          "end_time_bst": "Jan 03, 2026, 09:55 PM"
+          "start_time_bst": "Jan 03, 2027, 06:55 PM",
+          "end_time_bst": "Jan 03, 2027, 09:55 PM"
         },
         "teams": {
           "team_a": {
@@ -3582,13 +3582,13 @@
         "title": "Bani Yas – Sharjah",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "bani-yas-sharjah",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 06:55 PM",
-          "end_time_bst": "Jan 03, 2026, 09:55 PM"
+          "start_time_bst": "Jan 03, 2027, 06:55 PM",
+          "end_time_bst": "Jan 03, 2027, 09:55 PM"
         },
         "teams": {
           "team_a": {
@@ -3607,13 +3607,13 @@
         "title": "Villarreal – Sevilla",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "villarreal-sevilla",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 07:00 PM",
-          "end_time_bst": "Jan 03, 2026, 10:00 PM"
+          "start_time_bst": "Jan 03, 2027, 07:00 PM",
+          "end_time_bst": "Jan 03, 2027, 10:00 PM"
         },
         "teams": {
           "team_a": {
@@ -3632,13 +3632,13 @@
         "title": "Cordoba – FC Andorra",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "cordoba-fc-andorra",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 07:00 PM",
-          "end_time_bst": "Jan 03, 2026, 10:00 PM"
+          "start_time_bst": "Jan 03, 2027, 07:00 PM",
+          "end_time_bst": "Jan 03, 2027, 10:00 PM"
         },
         "teams": {
           "team_a": {
@@ -3657,13 +3657,13 @@
         "title": "Omonia Aradippou – Karmiotissa",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "omonia-aradippou-karmiotissa",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 07:00 PM",
-          "end_time_bst": "Jan 03, 2026, 10:00 PM"
+          "start_time_bst": "Jan 03, 2027, 07:00 PM",
+          "end_time_bst": "Jan 03, 2027, 10:00 PM"
         },
         "teams": {
           "team_a": {
@@ -3682,13 +3682,13 @@
         "title": "Dolomiti Bellunesi – Folgore Caratese",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "dolomiti-bellunesi-folgore-caratese",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 07:30 PM",
-          "end_time_bst": "Jan 03, 2026, 10:30 PM"
+          "start_time_bst": "Jan 03, 2027, 07:30 PM",
+          "end_time_bst": "Jan 03, 2027, 10:30 PM"
         },
         "teams": {
           "team_a": {
@@ -3707,13 +3707,13 @@
         "title": "Arzignano Valchiampo – Lecco",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "arzignano-valchiampo-lecco",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 07:30 PM",
-          "end_time_bst": "Jan 03, 2026, 10:30 PM"
+          "start_time_bst": "Jan 03, 2027, 07:30 PM",
+          "end_time_bst": "Jan 03, 2027, 10:30 PM"
         },
         "teams": {
           "team_a": {
@@ -3732,13 +3732,13 @@
         "title": "AlbinoLeffe – Giana Erminio",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "albinoleffe-giana-erminio",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 07:30 PM",
-          "end_time_bst": "Jan 03, 2026, 10:30 PM"
+          "start_time_bst": "Jan 03, 2027, 07:30 PM",
+          "end_time_bst": "Jan 03, 2027, 10:30 PM"
         },
         "teams": {
           "team_a": {
@@ -3757,13 +3757,13 @@
         "title": "Gubbio – Guidonia Montecelio",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "gubbio-guidonia-montecelio",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 07:30 PM",
-          "end_time_bst": "Jan 03, 2026, 10:30 PM"
+          "start_time_bst": "Jan 03, 2027, 07:30 PM",
+          "end_time_bst": "Jan 03, 2027, 10:30 PM"
         },
         "teams": {
           "team_a": {
@@ -3782,13 +3782,13 @@
         "title": "Atalanta – Vado",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "atalanta-vado",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 07:30 PM",
-          "end_time_bst": "Jan 03, 2026, 10:30 PM"
+          "start_time_bst": "Jan 03, 2027, 07:30 PM",
+          "end_time_bst": "Jan 03, 2027, 10:30 PM"
         },
         "teams": {
           "team_a": {
@@ -3807,13 +3807,13 @@
         "title": "Inter – Catania",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "inter-catania",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 07:30 PM",
-          "end_time_bst": "Jan 03, 2026, 10:30 PM"
+          "start_time_bst": "Jan 03, 2027, 07:30 PM",
+          "end_time_bst": "Jan 03, 2027, 10:30 PM"
         },
         "teams": {
           "team_a": {
@@ -3832,13 +3832,13 @@
         "title": "Chelsea – Newcastle United",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "chelsea-newcastle-united",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 08:00 PM",
-          "end_time_bst": "Jan 03, 2026, 11:00 PM"
+          "start_time_bst": "Jan 03, 2027, 08:00 PM",
+          "end_time_bst": "Jan 03, 2027, 11:00 PM"
         },
         "teams": {
           "team_a": {
@@ -3857,13 +3857,13 @@
         "title": "Bengaluru – Kerala Blasters",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "bengaluru-kerala-blasters",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 08:00 PM",
-          "end_time_bst": "Jan 03, 2026, 11:00 PM"
+          "start_time_bst": "Jan 03, 2027, 08:00 PM",
+          "end_time_bst": "Jan 03, 2027, 11:00 PM"
         },
         "teams": {
           "team_a": {
@@ -3882,13 +3882,13 @@
         "title": "Udinese – Atalanta",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "udinese-atalanta",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 08:00 PM",
-          "end_time_bst": "Jan 03, 2026, 11:00 PM"
+          "start_time_bst": "Jan 03, 2027, 08:00 PM",
+          "end_time_bst": "Jan 03, 2027, 11:00 PM"
         },
         "teams": {
           "team_a": {
@@ -3907,13 +3907,13 @@
         "title": "Como – Lecce",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "como-lecce",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 08:00 PM",
-          "end_time_bst": "Jan 03, 2026, 11:00 PM"
+          "start_time_bst": "Jan 03, 2027, 08:00 PM",
+          "end_time_bst": "Jan 03, 2027, 11:00 PM"
         },
         "teams": {
           "team_a": {
@@ -3932,13 +3932,13 @@
         "title": "Le Mans – Lyon",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "le-mans-lyon",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 08:00 PM",
-          "end_time_bst": "Jan 03, 2026, 11:00 PM"
+          "start_time_bst": "Jan 03, 2027, 08:00 PM",
+          "end_time_bst": "Jan 03, 2027, 11:00 PM"
         },
         "teams": {
           "team_a": {
@@ -3957,13 +3957,13 @@
         "title": "Sao Joseense – Cascavel",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "sao-joseense-cascavel",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 08:00 PM",
-          "end_time_bst": "Jan 03, 2026, 11:00 PM"
+          "start_time_bst": "Jan 03, 2027, 08:00 PM",
+          "end_time_bst": "Jan 03, 2027, 11:00 PM"
         },
         "teams": {
           "team_a": {
@@ -3982,13 +3982,13 @@
         "title": "St Mirren – Aberdeen",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "st-mirren-aberdeen",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 08:30 PM",
-          "end_time_bst": "Jan 03, 2026, 11:30 PM"
+          "start_time_bst": "Jan 03, 2027, 08:30 PM",
+          "end_time_bst": "Jan 03, 2027, 11:30 PM"
         },
         "teams": {
           "team_a": {
@@ -4007,13 +4007,13 @@
         "title": "ALS Omonia – Olympiakos Nicosia",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "als-omonia-olympiakos-nicosia",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 09:00 PM",
-          "end_time_bst": "Jan 04, 2026, 12:00 AM"
+          "start_time_bst": "Jan 03, 2027, 09:00 PM",
+          "end_time_bst": "Jan 04, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -4032,13 +4032,13 @@
         "title": "Real Madrid RM – Getafe",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "real-madrid-rm-getafe",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 09:15 PM",
-          "end_time_bst": "Jan 04, 2026, 12:15 AM"
+          "start_time_bst": "Jan 03, 2027, 09:15 PM",
+          "end_time_bst": "Jan 04, 2027, 12:15 AM"
         },
         "teams": {
           "team_a": {
@@ -4057,13 +4057,13 @@
         "title": "Cadiz – Albacete",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "cadiz-albacete",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 09:15 PM",
-          "end_time_bst": "Jan 04, 2026, 12:15 AM"
+          "start_time_bst": "Jan 03, 2027, 09:15 PM",
+          "end_time_bst": "Jan 04, 2027, 12:15 AM"
         },
         "teams": {
           "team_a": {
@@ -4082,13 +4082,13 @@
         "title": "Porto B – Torreense",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "porto-b-torreense",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 09:30 PM",
-          "end_time_bst": "Jan 04, 2026, 12:30 AM"
+          "start_time_bst": "Jan 03, 2027, 09:30 PM",
+          "end_time_bst": "Jan 04, 2027, 12:30 AM"
         },
         "teams": {
           "team_a": {
@@ -4107,13 +4107,13 @@
         "title": "Farense – Academica",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "farense-academica",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 09:30 PM",
-          "end_time_bst": "Jan 04, 2026, 12:30 AM"
+          "start_time_bst": "Jan 03, 2027, 09:30 PM",
+          "end_time_bst": "Jan 04, 2027, 12:30 AM"
         },
         "teams": {
           "team_a": {
@@ -4132,13 +4132,13 @@
         "title": "Al Wahda – Al Jazira",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "al-wahda-al-jazira",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 10:00 PM",
-          "end_time_bst": "Jan 04, 2026, 01:00 AM"
+          "start_time_bst": "Jan 03, 2027, 10:00 PM",
+          "end_time_bst": "Jan 04, 2027, 01:00 AM"
         },
         "teams": {
           "team_a": {
@@ -4157,13 +4157,13 @@
         "title": "Hatta – Shabab Al Ahli",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "hatta-shabab-al-ahli",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 10:00 PM",
-          "end_time_bst": "Jan 04, 2026, 01:00 AM"
+          "start_time_bst": "Jan 03, 2027, 10:00 PM",
+          "end_time_bst": "Jan 04, 2027, 01:00 AM"
         },
         "teams": {
           "team_a": {
@@ -4182,13 +4182,13 @@
         "title": "Maghreb de Fes – Union Touarga",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "maghreb-de-fes-union-touarga",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 10:00 PM",
-          "end_time_bst": "Jan 04, 2026, 01:00 AM"
+          "start_time_bst": "Jan 03, 2027, 10:00 PM",
+          "end_time_bst": "Jan 04, 2027, 01:00 AM"
         },
         "teams": {
           "team_a": {
@@ -4207,13 +4207,13 @@
         "title": "RS Berkane – WAC",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "rs-berkane-wac",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 10:00 PM",
-          "end_time_bst": "Jan 04, 2026, 01:00 AM"
+          "start_time_bst": "Jan 03, 2027, 10:00 PM",
+          "end_time_bst": "Jan 04, 2027, 01:00 AM"
         },
         "teams": {
           "team_a": {
@@ -4232,13 +4232,13 @@
         "title": "Lille – Strasbourg",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "lille-strasbourg",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 10:15 PM",
-          "end_time_bst": "Jan 04, 2026, 01:15 AM"
+          "start_time_bst": "Jan 03, 2027, 10:15 PM",
+          "end_time_bst": "Jan 04, 2027, 01:15 AM"
         },
         "teams": {
           "team_a": {
@@ -4257,13 +4257,13 @@
         "title": "Paris – Le Havre",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "paris-le-havre",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 10:15 PM",
-          "end_time_bst": "Jan 04, 2026, 01:15 AM"
+          "start_time_bst": "Jan 03, 2027, 10:15 PM",
+          "end_time_bst": "Jan 04, 2027, 01:15 AM"
         },
         "teams": {
           "team_a": {
@@ -4282,13 +4282,13 @@
         "title": "Manchester City – Tottenham",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "manchester-city-tottenham",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 10:30 PM",
-          "end_time_bst": "Jan 04, 2026, 01:30 AM"
+          "start_time_bst": "Jan 03, 2027, 10:30 PM",
+          "end_time_bst": "Jan 04, 2027, 01:30 AM"
         },
         "teams": {
           "team_a": {
@@ -4307,13 +4307,13 @@
         "title": "Treviso – Trento",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "treviso-trento",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 10:30 PM",
-          "end_time_bst": "Jan 04, 2026, 01:30 AM"
+          "start_time_bst": "Jan 03, 2027, 10:30 PM",
+          "end_time_bst": "Jan 04, 2027, 01:30 AM"
         },
         "teams": {
           "team_a": {
@@ -4332,13 +4332,13 @@
         "title": "Renate – Alcione",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "renate-alcione",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 10:30 PM",
-          "end_time_bst": "Jan 04, 2026, 01:30 AM"
+          "start_time_bst": "Jan 03, 2027, 10:30 PM",
+          "end_time_bst": "Jan 04, 2027, 01:30 AM"
         },
         "teams": {
           "team_a": {
@@ -4357,13 +4357,13 @@
         "title": "Pergolettese – Cittadella",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "pergolettese-cittadella",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 10:30 PM",
-          "end_time_bst": "Jan 04, 2026, 01:30 AM"
+          "start_time_bst": "Jan 03, 2027, 10:30 PM",
+          "end_time_bst": "Jan 04, 2027, 01:30 AM"
         },
         "teams": {
           "team_a": {
@@ -4382,13 +4382,13 @@
         "title": "Desenzano Calvina – Pro Vercelli",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "desenzano-calvina-pro-vercelli",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 10:30 PM",
-          "end_time_bst": "Jan 04, 2026, 01:30 AM"
+          "start_time_bst": "Jan 03, 2027, 10:30 PM",
+          "end_time_bst": "Jan 04, 2027, 01:30 AM"
         },
         "teams": {
           "team_a": {
@@ -4407,13 +4407,13 @@
         "title": "Carpi – Union Brescia",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "carpi-union-brescia",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 10:30 PM",
-          "end_time_bst": "Jan 04, 2026, 01:30 AM"
+          "start_time_bst": "Jan 03, 2027, 10:30 PM",
+          "end_time_bst": "Jan 04, 2027, 01:30 AM"
         },
         "teams": {
           "team_a": {
@@ -4432,13 +4432,13 @@
         "title": "Ravenna – Reggiana",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "ravenna-reggiana",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 10:30 PM",
-          "end_time_bst": "Jan 04, 2026, 01:30 AM"
+          "start_time_bst": "Jan 03, 2027, 10:30 PM",
+          "end_time_bst": "Jan 04, 2027, 01:30 AM"
         },
         "teams": {
           "team_a": {
@@ -4457,13 +4457,13 @@
         "title": "Parma – Napoli",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "parma-napoli",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 11:00 PM",
-          "end_time_bst": "Jan 04, 2026, 02:00 AM"
+          "start_time_bst": "Jan 03, 2027, 11:00 PM",
+          "end_time_bst": "Jan 04, 2027, 02:00 AM"
         },
         "teams": {
           "team_a": {
@@ -4482,13 +4482,13 @@
         "title": "Apollon Limassol – Omonia",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "apollon-limassol-omonia",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 11:00 PM",
-          "end_time_bst": "Jan 04, 2026, 02:00 AM"
+          "start_time_bst": "Jan 03, 2027, 11:00 PM",
+          "end_time_bst": "Jan 04, 2027, 02:00 AM"
         },
         "teams": {
           "team_a": {
@@ -4507,13 +4507,13 @@
         "title": "Racing – Athletic Bilbao",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "racing-athletic-bilbao",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 11:30 PM",
-          "end_time_bst": "Jan 04, 2026, 02:30 AM"
+          "start_time_bst": "Jan 03, 2027, 11:30 PM",
+          "end_time_bst": "Jan 04, 2027, 02:30 AM"
         },
         "teams": {
           "team_a": {
@@ -4532,13 +4532,13 @@
         "title": "Malaga – Elche",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "malaga-elche",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 11:30 PM",
-          "end_time_bst": "Jan 04, 2026, 02:30 AM"
+          "start_time_bst": "Jan 03, 2027, 11:30 PM",
+          "end_time_bst": "Jan 04, 2027, 02:30 AM"
         },
         "teams": {
           "team_a": {
@@ -4557,13 +4557,13 @@
         "title": "Real Oviedo – Castellon",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "real-oviedo-castellon",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 11:30 PM",
-          "end_time_bst": "Jan 04, 2026, 02:30 AM"
+          "start_time_bst": "Jan 03, 2027, 11:30 PM",
+          "end_time_bst": "Jan 04, 2027, 02:30 AM"
         },
         "teams": {
           "team_a": {
@@ -4582,13 +4582,13 @@
         "title": "Las Palmas – Tenerife",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "las-palmas-tenerife",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 03, 2026, 11:30 PM",
-          "end_time_bst": "Jan 04, 2026, 02:30 AM"
+          "start_time_bst": "Jan 03, 2027, 11:30 PM",
+          "end_time_bst": "Jan 04, 2027, 02:30 AM"
         },
         "teams": {
           "team_a": {
@@ -4607,13 +4607,13 @@
         "title": "Raja CA – KACM",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "raja-ca-kacm",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 04, 2026, 12:00 AM",
-          "end_time_bst": "Jan 04, 2026, 03:00 AM"
+          "start_time_bst": "Jan 04, 2027, 12:00 AM",
+          "end_time_bst": "Jan 04, 2027, 03:00 AM"
         },
         "teams": {
           "team_a": {
@@ -4632,13 +4632,13 @@
         "title": "Gil Vicente – Braga",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "gil-vicente-braga",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 04, 2026, 12:00 AM",
-          "end_time_bst": "Jan 04, 2026, 03:00 AM"
+          "start_time_bst": "Jan 04, 2027, 12:00 AM",
+          "end_time_bst": "Jan 04, 2027, 03:00 AM"
         },
         "teams": {
           "team_a": {
@@ -4657,13 +4657,13 @@
         "title": "Hapoel Beer Sheva – Hapoel Petah Tikva",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "hapoel-beer-sheva-hapoel-petah-tikva",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 04, 2026, 12:15 AM",
-          "end_time_bst": "Jan 04, 2026, 03:15 AM"
+          "start_time_bst": "Jan 04, 2027, 12:15 AM",
+          "end_time_bst": "Jan 04, 2027, 03:15 AM"
         },
         "teams": {
           "team_a": {
@@ -4682,13 +4682,13 @@
         "title": "Petrolina – Santa Cruz",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "petrolina-santa-cruz",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 04, 2026, 01:00 AM",
-          "end_time_bst": "Jan 04, 2026, 04:00 AM"
+          "start_time_bst": "Jan 04, 2027, 01:00 AM",
+          "end_time_bst": "Jan 04, 2027, 04:00 AM"
         },
         "teams": {
           "team_a": {
@@ -4707,13 +4707,13 @@
         "title": "Parana – Paranavai",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "parana-paranavai",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 04, 2026, 01:00 AM",
-          "end_time_bst": "Jan 04, 2026, 04:00 AM"
+          "start_time_bst": "Jan 04, 2027, 01:00 AM",
+          "end_time_bst": "Jan 04, 2027, 04:00 AM"
         },
         "teams": {
           "team_a": {
@@ -4732,13 +4732,13 @@
         "title": "Bologna – Juventus",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "bologna-juventus",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 04, 2026, 01:45 AM",
-          "end_time_bst": "Jan 04, 2026, 04:45 AM"
+          "start_time_bst": "Jan 04, 2027, 01:45 AM",
+          "end_time_bst": "Jan 04, 2027, 04:45 AM"
         },
         "teams": {
           "team_a": {
@@ -4757,13 +4757,13 @@
         "title": "Lens – PSG",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "lens-psg",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 04, 2026, 01:45 AM",
-          "end_time_bst": "Jan 04, 2026, 04:45 AM"
+          "start_time_bst": "Jan 04, 2027, 01:45 AM",
+          "end_time_bst": "Jan 04, 2027, 04:45 AM"
         },
         "teams": {
           "team_a": {
@@ -4782,13 +4782,13 @@
         "title": "Celta – Deportivo",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "celta-deportivo",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 04, 2026, 02:00 AM",
-          "end_time_bst": "Jan 04, 2026, 05:00 AM"
+          "start_time_bst": "Jan 04, 2027, 02:00 AM",
+          "end_time_bst": "Jan 04, 2027, 05:00 AM"
         },
         "teams": {
           "team_a": {
@@ -4807,13 +4807,13 @@
         "title": "Mallorca – Sporting Gijon",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "mallorca-sporting-gijon",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 04, 2026, 02:00 AM",
-          "end_time_bst": "Jan 04, 2026, 05:00 AM"
+          "start_time_bst": "Jan 04, 2027, 02:00 AM",
+          "end_time_bst": "Jan 04, 2027, 05:00 AM"
         },
         "teams": {
           "team_a": {
@@ -4832,13 +4832,13 @@
         "title": "Icasa – Maranguape",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "icasa-maranguape",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 04, 2026, 02:00 AM",
-          "end_time_bst": "Jan 04, 2026, 05:00 AM"
+          "start_time_bst": "Jan 04, 2027, 02:00 AM",
+          "end_time_bst": "Jan 04, 2027, 05:00 AM"
         },
         "teams": {
           "team_a": {
@@ -4857,13 +4857,13 @@
         "title": "Retro – Academica Vitoria",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "retro-academica-vitoria",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 04, 2026, 02:00 AM",
-          "end_time_bst": "Jan 04, 2026, 05:00 AM"
+          "start_time_bst": "Jan 04, 2027, 02:00 AM",
+          "end_time_bst": "Jan 04, 2027, 05:00 AM"
         },
         "teams": {
           "team_a": {
@@ -4882,13 +4882,13 @@
         "title": "FUS Rabat – ASFAR",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "fus-rabat-asfar",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 04, 2026, 02:00 AM",
-          "end_time_bst": "Jan 04, 2026, 05:00 AM"
+          "start_time_bst": "Jan 04, 2027, 02:00 AM",
+          "end_time_bst": "Jan 04, 2027, 05:00 AM"
         },
         "teams": {
           "team_a": {
@@ -4907,13 +4907,13 @@
         "title": "Vitoria – Rio Ave",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "vitoria-rio-ave",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 04, 2026, 02:30 AM",
-          "end_time_bst": "Jan 04, 2026, 05:30 AM"
+          "start_time_bst": "Jan 04, 2027, 02:30 AM",
+          "end_time_bst": "Jan 04, 2027, 05:30 AM"
         },
         "teams": {
           "team_a": {
@@ -4932,13 +4932,13 @@
         "title": "Nautico – Central",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "nautico-central",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 04, 2026, 03:15 AM",
-          "end_time_bst": "Jan 04, 2026, 06:15 AM"
+          "start_time_bst": "Jan 04, 2027, 03:15 AM",
+          "end_time_bst": "Jan 04, 2027, 06:15 AM"
         },
         "teams": {
           "team_a": {
@@ -4957,13 +4957,13 @@
         "title": "Deportivo Saprissa – Cartagines",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "deportivo-saprissa-cartagines",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 04, 2026, 04:00 AM",
-          "end_time_bst": "Jan 04, 2026, 07:00 AM"
+          "start_time_bst": "Jan 04, 2027, 04:00 AM",
+          "end_time_bst": "Jan 04, 2027, 07:00 AM"
         },
         "teams": {
           "team_a": {
@@ -4982,13 +4982,13 @@
         "title": "Ibis – Maguary PE",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "ibis-maguary-pe",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 04, 2026, 05:30 AM",
-          "end_time_bst": "Jan 04, 2026, 08:30 AM"
+          "start_time_bst": "Jan 04, 2027, 05:30 AM",
+          "end_time_bst": "Jan 04, 2027, 08:30 AM"
         },
         "teams": {
           "team_a": {
@@ -5007,13 +5007,13 @@
         "title": "Stuttgart – Austria Lustenau",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "stuttgart-austria-lustenau",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 04, 2026, 07:00 PM",
-          "end_time_bst": "Jan 04, 2026, 10:00 PM"
+          "start_time_bst": "Jan 04, 2027, 07:00 PM",
+          "end_time_bst": "Jan 04, 2027, 10:00 PM"
         },
         "teams": {
           "team_a": {
@@ -5032,13 +5032,13 @@
         "title": "Pyramids – Al Mokawloon",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "pyramids-al-mokawloon",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 04, 2026, 09:00 PM",
-          "end_time_bst": "Jan 05, 2026, 12:00 AM"
+          "start_time_bst": "Jan 04, 2027, 09:00 PM",
+          "end_time_bst": "Jan 05, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -5057,13 +5057,13 @@
         "title": "Aris Limassol – Krasava Ypsonas",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "aris-limassol-krasava-ypsonas",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 04, 2026, 11:00 PM",
-          "end_time_bst": "Jan 05, 2026, 02:00 AM"
+          "start_time_bst": "Jan 04, 2027, 11:00 PM",
+          "end_time_bst": "Jan 05, 2027, 02:00 AM"
         },
         "teams": {
           "team_a": {
@@ -5082,13 +5082,13 @@
         "title": "Galatasaray – Konyaspor",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "galatasaray-konyaspor",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 04, 2026, 11:30 PM",
-          "end_time_bst": "Jan 05, 2026, 02:30 AM"
+          "start_time_bst": "Jan 04, 2027, 11:30 PM",
+          "end_time_bst": "Jan 05, 2027, 02:30 AM"
         },
         "teams": {
           "team_a": {
@@ -5107,13 +5107,13 @@
         "title": "Zamalek – Wadi Degla",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "zamalek-wadi-degla",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 05, 2026, 12:00 AM",
-          "end_time_bst": "Jan 05, 2026, 03:00 AM"
+          "start_time_bst": "Jan 05, 2027, 12:00 AM",
+          "end_time_bst": "Jan 05, 2027, 03:00 AM"
         },
         "teams": {
           "team_a": {
@@ -5132,13 +5132,13 @@
         "title": "Smouha – Modern Sport",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "smouha-modern-sport",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 05, 2026, 12:00 AM",
-          "end_time_bst": "Jan 05, 2026, 03:00 AM"
+          "start_time_bst": "Jan 05, 2027, 12:00 AM",
+          "end_time_bst": "Jan 05, 2027, 03:00 AM"
         },
         "teams": {
           "team_a": {
@@ -5157,13 +5157,13 @@
         "title": "Leganes – Celta Vigo B",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "leganes-celta-vigo-b",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 05, 2026, 12:00 AM",
-          "end_time_bst": "Jan 05, 2026, 03:00 AM"
+          "start_time_bst": "Jan 05, 2027, 12:00 AM",
+          "end_time_bst": "Jan 05, 2027, 03:00 AM"
         },
         "teams": {
           "team_a": {
@@ -5182,13 +5182,13 @@
         "title": "Vizela – Leixoes",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "vizela-leixoes",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 05, 2026, 12:00 AM",
-          "end_time_bst": "Jan 05, 2026, 03:00 AM"
+          "start_time_bst": "Jan 05, 2027, 12:00 AM",
+          "end_time_bst": "Jan 05, 2027, 03:00 AM"
         },
         "teams": {
           "team_a": {
@@ -5207,13 +5207,13 @@
         "title": "Hapoel Tel Aviv – Maccabi Tel Aviv",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "hapoel-tel-aviv-maccabi-tel-aviv",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 05, 2026, 12:30 AM",
-          "end_time_bst": "Jan 05, 2026, 03:30 AM"
+          "start_time_bst": "Jan 05, 2027, 12:30 AM",
+          "end_time_bst": "Jan 05, 2027, 03:30 AM"
         },
         "teams": {
           "team_a": {
@@ -5232,13 +5232,13 @@
         "title": "Vis Pesaro – Pescara",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "vis-pesaro-pescara",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 05, 2026, 01:30 AM",
-          "end_time_bst": "Jan 05, 2026, 04:30 AM"
+          "start_time_bst": "Jan 05, 2027, 01:30 AM",
+          "end_time_bst": "Jan 05, 2027, 04:30 AM"
         },
         "teams": {
           "team_a": {
@@ -5257,13 +5257,13 @@
         "title": "Ostiamare – Perugia",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "ostiamare-perugia",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 05, 2026, 01:30 AM",
-          "end_time_bst": "Jan 05, 2026, 04:30 AM"
+          "start_time_bst": "Jan 05, 2027, 01:30 AM",
+          "end_time_bst": "Jan 05, 2027, 04:30 AM"
         },
         "teams": {
           "team_a": {
@@ -5282,13 +5282,13 @@
         "title": "Scafatese – Giugliano",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "scafatese-giugliano",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 05, 2026, 01:30 AM",
-          "end_time_bst": "Jan 05, 2026, 04:30 AM"
+          "start_time_bst": "Jan 05, 2027, 01:30 AM",
+          "end_time_bst": "Jan 05, 2027, 04:30 AM"
         },
         "teams": {
           "team_a": {
@@ -5307,13 +5307,13 @@
         "title": "Casarano – Potenza",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "casarano-potenza",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 05, 2026, 01:30 AM",
-          "end_time_bst": "Jan 05, 2026, 04:30 AM"
+          "start_time_bst": "Jan 05, 2027, 01:30 AM",
+          "end_time_bst": "Jan 05, 2027, 04:30 AM"
         },
         "teams": {
           "team_a": {
@@ -5332,13 +5332,13 @@
         "title": "Barletta – Casertana",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "barletta-casertana",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 05, 2026, 01:30 AM",
-          "end_time_bst": "Jan 05, 2026, 04:30 AM"
+          "start_time_bst": "Jan 05, 2027, 01:30 AM",
+          "end_time_bst": "Jan 05, 2027, 04:30 AM"
         },
         "teams": {
           "team_a": {
@@ -5357,13 +5357,13 @@
         "title": "Reims – Laval",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "reims-laval",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 05, 2026, 01:45 AM",
-          "end_time_bst": "Jan 05, 2026, 04:45 AM"
+          "start_time_bst": "Jan 05, 2027, 01:45 AM",
+          "end_time_bst": "Jan 05, 2027, 04:45 AM"
         },
         "teams": {
           "team_a": {
@@ -5382,13 +5382,13 @@
         "title": "Metz – Nancy",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "metz-nancy",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 05, 2026, 01:45 AM",
-          "end_time_bst": "Jan 05, 2026, 04:45 AM"
+          "start_time_bst": "Jan 05, 2027, 01:45 AM",
+          "end_time_bst": "Jan 05, 2027, 04:45 AM"
         },
         "teams": {
           "team_a": {
@@ -5407,13 +5407,13 @@
         "title": "Annecy – Saint-Etienne",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "annecy-saint-etienne",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 05, 2026, 01:45 AM",
-          "end_time_bst": "Jan 05, 2026, 04:45 AM"
+          "start_time_bst": "Jan 05, 2027, 01:45 AM",
+          "end_time_bst": "Jan 05, 2027, 04:45 AM"
         },
         "teams": {
           "team_a": {
@@ -5432,13 +5432,13 @@
         "title": "Real Betis – Alaves",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "real-betis-alaves",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 05, 2026, 02:00 AM",
-          "end_time_bst": "Jan 05, 2026, 05:00 AM"
+          "start_time_bst": "Jan 05, 2027, 02:00 AM",
+          "end_time_bst": "Jan 05, 2027, 05:00 AM"
         },
         "teams": {
           "team_a": {
@@ -5457,13 +5457,13 @@
         "title": "Eldense – Ceuta",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "eldense-ceuta",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 05, 2026, 02:00 AM",
-          "end_time_bst": "Jan 05, 2026, 05:00 AM"
+          "start_time_bst": "Jan 05, 2027, 02:00 AM",
+          "end_time_bst": "Jan 05, 2027, 05:00 AM"
         },
         "teams": {
           "team_a": {
@@ -5482,13 +5482,13 @@
         "title": "Estoril Praia – Maritimo",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "estoril-praia-maritimo",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 05, 2026, 02:15 AM",
-          "end_time_bst": "Jan 05, 2026, 05:15 AM"
+          "start_time_bst": "Jan 05, 2027, 02:15 AM",
+          "end_time_bst": "Jan 05, 2027, 05:15 AM"
         },
         "teams": {
           "team_a": {
@@ -5507,13 +5507,13 @@
         "title": "Coritiba – Cianorte",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "coritiba-cianorte",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 05, 2026, 05:00 AM",
-          "end_time_bst": "Jan 05, 2026, 08:00 AM"
+          "start_time_bst": "Jan 05, 2027, 05:00 AM",
+          "end_time_bst": "Jan 05, 2027, 08:00 AM"
         },
         "teams": {
           "team_a": {
@@ -5532,13 +5532,13 @@
         "title": "Hoffenheim – Bodoe/Glimt",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "hoffenheim-bodoe-glimt",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 05, 2026, 05:00 PM",
-          "end_time_bst": "Jan 05, 2026, 08:00 PM"
+          "start_time_bst": "Jan 05, 2027, 05:00 PM",
+          "end_time_bst": "Jan 05, 2027, 08:00 PM"
         },
         "teams": {
           "team_a": {
@@ -5557,13 +5557,13 @@
         "title": "El Gouna – Al-Ahly Cairo",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "el-gouna-al-ahly-cairo",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 05, 2026, 09:00 PM",
-          "end_time_bst": "Jan 06, 2026, 12:00 AM"
+          "start_time_bst": "Jan 05, 2027, 09:00 PM",
+          "end_time_bst": "Jan 06, 2027, 12:00 AM"
         },
         "teams": {
           "team_a": {
@@ -5582,13 +5582,13 @@
         "title": "Bayern Munich – Ajax",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "bayern-munich-ajax",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 05, 2026, 11:15 PM",
-          "end_time_bst": "Jan 06, 2026, 02:15 AM"
+          "start_time_bst": "Jan 05, 2027, 11:15 PM",
+          "end_time_bst": "Jan 06, 2027, 02:15 AM"
         },
         "teams": {
           "team_a": {
@@ -5607,13 +5607,13 @@
         "title": "Venezia – Roma",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "venezia-roma",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 05, 2026, 11:30 PM",
-          "end_time_bst": "Jan 06, 2026, 02:30 AM"
+          "start_time_bst": "Jan 05, 2027, 11:30 PM",
+          "end_time_bst": "Jan 06, 2027, 02:30 AM"
         },
         "teams": {
           "team_a": {
@@ -5632,13 +5632,13 @@
         "title": "Genoa – Monza",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "genoa-monza",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 05, 2026, 11:30 PM",
-          "end_time_bst": "Jan 06, 2026, 02:30 AM"
+          "start_time_bst": "Jan 05, 2027, 11:30 PM",
+          "end_time_bst": "Jan 06, 2027, 02:30 AM"
         },
         "teams": {
           "team_a": {
@@ -5657,13 +5657,13 @@
         "title": "Trabzonspor – Fenerbahce",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "trabzonspor-fenerbahce",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 05, 2026, 11:30 PM",
-          "end_time_bst": "Jan 06, 2026, 02:30 AM"
+          "start_time_bst": "Jan 05, 2027, 11:30 PM",
+          "end_time_bst": "Jan 06, 2027, 02:30 AM"
         },
         "teams": {
           "team_a": {
@@ -5682,13 +5682,13 @@
         "title": "Mamelodi Sundowns – Orlando Pirates",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "mamelodi-sundowns-orlando-pirates",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 05, 2026, 11:30 PM",
-          "end_time_bst": "Jan 06, 2026, 02:30 AM"
+          "start_time_bst": "Jan 05, 2027, 11:30 PM",
+          "end_time_bst": "Jan 06, 2027, 02:30 AM"
         },
         "teams": {
           "team_a": {
@@ -5707,13 +5707,13 @@
         "title": "Petrojet – ENPPI",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "petrojet-enppi",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 06, 2026, 12:00 AM",
-          "end_time_bst": "Jan 06, 2026, 03:00 AM"
+          "start_time_bst": "Jan 06, 2027, 12:00 AM",
+          "end_time_bst": "Jan 06, 2027, 03:00 AM"
         },
         "teams": {
           "team_a": {
@@ -5732,13 +5732,13 @@
         "title": "Ghazl El Mehalla – ZED",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "ghazl-el-mehalla-zed",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 06, 2026, 12:00 AM",
-          "end_time_bst": "Jan 06, 2026, 03:00 AM"
+          "start_time_bst": "Jan 06, 2027, 12:00 AM",
+          "end_time_bst": "Jan 06, 2027, 03:00 AM"
         },
         "teams": {
           "team_a": {
@@ -5757,13 +5757,13 @@
         "title": "Nottingham Forest – Hull City",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "nottingham-forest-hull-city",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 06, 2026, 01:30 AM",
-          "end_time_bst": "Jan 06, 2026, 04:30 AM"
+          "start_time_bst": "Jan 06, 2027, 01:30 AM",
+          "end_time_bst": "Jan 06, 2027, 04:30 AM"
         },
         "teams": {
           "team_a": {
@@ -5782,13 +5782,13 @@
         "title": "Everton – Aston Villa",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "everton-aston-villa",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 06, 2026, 01:30 AM",
-          "end_time_bst": "Jan 06, 2026, 04:30 AM"
+          "start_time_bst": "Jan 06, 2027, 01:30 AM",
+          "end_time_bst": "Jan 06, 2027, 04:30 AM"
         },
         "teams": {
           "team_a": {
@@ -5807,13 +5807,13 @@
         "title": "Brighton – Bournemouth",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "brighton-bournemouth",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 06, 2026, 01:30 AM",
-          "end_time_bst": "Jan 06, 2026, 04:30 AM"
+          "start_time_bst": "Jan 06, 2027, 01:30 AM",
+          "end_time_bst": "Jan 06, 2027, 04:30 AM"
         },
         "teams": {
           "team_a": {
@@ -5832,13 +5832,13 @@
         "title": "Arsenal – Brentford",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "arsenal-brentford",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 06, 2026, 01:30 AM",
-          "end_time_bst": "Jan 06, 2026, 04:30 AM"
+          "start_time_bst": "Jan 06, 2027, 01:30 AM",
+          "end_time_bst": "Jan 06, 2027, 04:30 AM"
         },
         "teams": {
           "team_a": {
@@ -5857,13 +5857,13 @@
         "title": "Fleetwood Town – Sheffield Wednesday",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "fleetwood-town-sheffield-wednesday",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 06, 2026, 01:45 AM",
-          "end_time_bst": "Jan 06, 2026, 04:45 AM"
+          "start_time_bst": "Jan 06, 2027, 01:45 AM",
+          "end_time_bst": "Jan 06, 2027, 04:45 AM"
         },
         "teams": {
           "team_a": {
@@ -5882,13 +5882,13 @@
         "title": "Milan – Fiorentina",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "milan-fiorentina",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 06, 2026, 01:45 AM",
-          "end_time_bst": "Jan 06, 2026, 04:45 AM"
+          "start_time_bst": "Jan 06, 2027, 01:45 AM",
+          "end_time_bst": "Jan 06, 2027, 04:45 AM"
         },
         "teams": {
           "team_a": {
@@ -5907,13 +5907,13 @@
         "title": "Rayo Majadahonda – Atletico Madrid",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "rayo-majadahonda-atletico-madrid",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 06, 2026, 02:00 AM",
-          "end_time_bst": "Jan 06, 2026, 05:00 AM"
+          "start_time_bst": "Jan 06, 2027, 02:00 AM",
+          "end_time_bst": "Jan 06, 2027, 05:00 AM"
         },
         "teams": {
           "team_a": {
@@ -5932,13 +5932,13 @@
         "title": "Sunderland – Liverpool",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "sunderland-liverpool",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 06, 2026, 02:15 AM",
-          "end_time_bst": "Jan 06, 2026, 05:15 AM"
+          "start_time_bst": "Jan 06, 2027, 02:15 AM",
+          "end_time_bst": "Jan 06, 2027, 05:15 AM"
         },
         "teams": {
           "team_a": {
@@ -5957,13 +5957,13 @@
         "title": "Porto – Benfica",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "porto-benfica",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 06, 2026, 02:15 AM",
-          "end_time_bst": "Jan 06, 2026, 05:15 AM"
+          "start_time_bst": "Jan 06, 2027, 02:15 AM",
+          "end_time_bst": "Jan 06, 2027, 05:15 AM"
         },
         "teams": {
           "team_a": {
@@ -5982,13 +5982,13 @@
         "title": "Ferroviario – Floresta",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "ENDED",
+        "status": "UPCOMING",
         "is_hot": false,
         "slug": "ferroviario-floresta",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 06, 2026, 04:30 AM",
-          "end_time_bst": "Jan 06, 2026, 07:30 AM"
+          "start_time_bst": "Jan 06, 2027, 04:30 AM",
+          "end_time_bst": "Jan 06, 2027, 07:30 AM"
         },
         "teams": {
           "team_a": {
@@ -5997,6 +5997,56 @@
           },
           "team_b": {
             "name": "Floresta",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Athletico-PR – Azuriz",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "athletico-pr-azuriz",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 06, 2027, 05:00 AM",
+          "end_time_bst": "Jan 06, 2027, 08:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Athletico-PR",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Azuriz",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Horizonte – Ceara",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "horizonte-ceara",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 06, 2027, 06:00 AM",
+          "end_time_bst": "Jan 06, 2027, 09:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Horizonte",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Ceara",
             "logo": null
           }
         },
