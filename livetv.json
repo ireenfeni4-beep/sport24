@@ -1,51 +1,14 @@
 {
-  "last_updated": "Jan 01, 2027, 10:56 AM",
+  "last_updated": "Jan 01, 2027, 01:04 PM",
   "event_count": 242,
   "events": {
     "events": [
       {
-        "title": "Auckland – Adelaide United",
+        "title": "Newcastle Jets – Wellington Phoenix",
         "sport": "Football",
         "sub_category": "Football",
         "status": "LIVE",
         "is_hot": true,
-        "slug": "auckland-adelaide-united",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2027, 10:00 AM",
-          "end_time_bst": "Jan 01, 2027, 01:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Auckland",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Adelaide United",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a78.azplay59.me/hls/streama269484/index.m3u8?cst=e93d8ac6f25f3dd91a11d41b949cd784",
-            "raw_link": "https://a78.azplay59.me/hls/streama269484/index.m3u8?cst=e93d8ac6f25f3dd91a11d41b949cd784|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp81.xyz/",
-              "Origin": "https://emb.tvp81.xyz"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Newcastle Jets – Wellington Phoenix",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
         "slug": "newcastle-jets-wellington-phoenix",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -63,7 +26,41 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a119.azplay59.me/hls/streama269484/index.m3u8?cst=87dc3b02e8665fc6e865badf75e84d6b",
+            "raw_link": "https://a119.azplay59.me/hls/streama269484/index.m3u8?cst=87dc3b02e8665fc6e865badf75e84d6b|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a118.azplay59.me/hls/streama272616/index.m3u8?cst=5fec9028d5de7faddd82269224d98429",
+            "raw_link": "https://a118.azplay59.me/hls/streama272616/index.m3u8?cst=5fec9028d5de7faddd82269224d98429|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #3",
+            "stream_type": "HLS",
+            "url": "https://a27.azplay59.me/hls/streama272617/index.m3u8?cst=bbb0ebe6bc3efee22ee62fff514b297b",
+            "raw_link": "https://a27.azplay59.me/hls/streama272617/index.m3u8?cst=bbb0ebe6bc3efee22ee62fff514b297b|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Western Sydney – Macarthur",
@@ -6059,6 +6056,31 @@
           },
           "team_b": {
             "name": "Ceara",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Melbourne City – Western Sydney",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "melbourne-city-western-sydney",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 06, 2027, 12:30 PM",
+          "end_time_bst": "Jan 06, 2027, 03:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Melbourne City",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Western Sydney",
             "logo": null
           }
         },
