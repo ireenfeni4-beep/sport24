@@ -1,151 +1,55 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="Football", Bristol City – West Ham United | Stream #1
+#EXTINF:-1 tvg-logo="" group-title="Football", Colwyn Bay – Caernarfon Town | YouTube Live #1
+https://www.youtube.com/watch?v=DBKW1Td6_mA
+#EXTINF:-1 tvg-logo="" group-title="Football", Colwyn Bay – Caernarfon Town | YouTube Live #2
+https://www.youtube.com/watch?v=PvBWEv0Genc
+#EXTINF:-1 tvg-logo="" group-title="Football", Burnley – Sheffield Utd | Stream #1
 #EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
 #EXTVLCOPT:http-origin=https://emb.tvp81.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a93.azplay59.me/hls/streama271818/index.m3u8?cst=4d21f257bf4759aead8eb625acdf4bfc|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Bristol City – West Ham United | Stream #2
+https://a85.azplay59.me/hls/streama269469/index.m3u8?cst=4ef7e2d2b859f86694653c0ad7ef2bf1|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Burnley – Sheffield Utd | Stream #2
 #EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
 #EXTVLCOPT:http-origin=https://emb.tvp81.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a78.azplay59.me/hls/streama269774/index.m3u8?cst=992f4dbd775fe9d24ee9a8dd2335691c|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Bristol City – West Ham United | Stream #3
+https://a94.azplay59.me/hls/streama269470/index.m3u8?cst=8fb9e503c7b5f8593490f707c84acbe6|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Burnley – Sheffield Utd | Stream #3
 #EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
 #EXTVLCOPT:http-origin=https://emb.tvp81.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a59.azplay59.me/hls/streama271158/index.m3u8?cst=61b10b98d1573aadb6448dd59a96e717|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Wrexham – Bolton Wanderers | Stream #1
+https://a90.azplay59.me/hls/streama271061/index.m3u8?cst=dcd05f2141837b12b3021bca879c5b2e|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Burnley – Sheffield Utd | Stream #4
 #EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
 #EXTVLCOPT:http-origin=https://emb.tvp81.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a27.azplay59.me/hls/streama272104/index.m3u8?cst=b91ba922ea1c4c40841457d274c6195e|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Wrexham – Bolton Wanderers | Stream #2
+https://a93.azplay59.me/hls/streama271809/index.m3u8?cst=d880c659ef0f55be4434d855715f2e7f|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Burnley – Sheffield Utd | Stream #5
 #EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
 #EXTVLCOPT:http-origin=https://emb.tvp81.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a117.azplay59.me/hls/streama272548/index.m3u8?cst=bb3b2b4f859ecfdd089fdaea0c8cb2ef|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Wrexham – Bolton Wanderers | Stream #3
+https://a116.azplay59.me/hls/streama268641/index.m3u8?cst=3ca731a00d5d0df3636ef8d0c5983a25|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Burnley – Sheffield Utd | Stream #6
 #EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
 #EXTVLCOPT:http-origin=https://emb.tvp81.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a25.azplay59.me/hls/streama268641/index.m3u8?cst=356652759427a597d1da3138519629db|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Wrexham – Bolton Wanderers | Stream #4
+https://a122.azplay59.me/hls/streama268995/index.m3u8?cst=913ec528f55ba82de41628e8bb399e1d|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Burnley – Sheffield Utd | Stream #7
 #EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
 #EXTVLCOPT:http-origin=https://emb.tvp81.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a120.azplay59.me/hls/streama269421/index.m3u8?cst=6931c14faa08d5349392b735b478f7c6|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Wrexham – Bolton Wanderers | Stream #5
+https://a73.azplay59.me/hls/streama271158/index.m3u8?cst=6ed7a4fc4a10f5260e25ca4699bce810|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Burnley – Sheffield Utd | Stream #8
 #EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
 #EXTVLCOPT:http-origin=https://emb.tvp81.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a51.azplay59.me/hls/streama271165/index.m3u8?cst=b29a2206b0328434a7e37c73b9794377|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Wrexham – Bolton Wanderers | Stream #6
+https://a27.azplay59.me/hls/streama271212/index.m3u8?cst=67e2e4d45d3535165b967b3c9e98cfe3|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Burnley – Sheffield Utd | Stream #9
 #EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
 #EXTVLCOPT:http-origin=https://emb.tvp81.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a115.azplay59.me/hls/streama271207/index.m3u8?cst=fc07cca383218e666ee274030858cd83|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Wrexham – Bolton Wanderers | Stream #7
+https://a121.azplay59.me/hls/streama271557/index.m3u8?cst=148194380d5d99e819ad3a077a9a4d3b|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Burnley – Sheffield Utd | Stream #10
 #EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
 #EXTVLCOPT:http-origin=https://emb.tvp81.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a27.azplay59.me/hls/streama271212/index.m3u8?cst=a1a7a8efd0fedae3973ddefab842e14d|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Wrexham – Bolton Wanderers | Stream #8
-#EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp81.xyz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a121.azplay59.me/hls/streama271930/index.m3u8?cst=e935fa339dd60332a106a2d49c6b9f16|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Accrington Stanley – Shrewsbury Town | Stream #1
-#EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp81.xyz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a74.azplay59.me/hls/streama271809/index.m3u8?cst=f26ff173e4f608e56376ddfa69bcfa3b|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Accrington Stanley – Shrewsbury Town | Stream #2
-#EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp81.xyz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a90.azplay59.me/hls/streama268642/index.m3u8?cst=b68efa94a459040b2cc396a693deef39|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Watford – Queens Park Rangers | Stream #1
-#EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp81.xyz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a114.azplay59.me/hls/streama271656/index.m3u8?cst=e2f33bd44cf058d2f3cb64ec1e908fd1|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Al Nassr – Al-Hilal Riyadh | Stream #1
-#EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp81.xyz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a93.azplay59.me/hls/streama265374/index.m3u8?cst=69db6cb445bc1b7470806ad978744a6c|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Al Nassr – Al-Hilal Riyadh | Stream #2
-#EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp81.xyz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a118.azplay59.me/hls/streama270623/index.m3u8?cst=65a81abc233420042c9275b403f5e635|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Al Nassr – Al-Hilal Riyadh | Stream #3
-#EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp81.xyz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a59.azplay59.me/hls/streama269121/index.m3u8?cst=792f31f2ee13e9ad2a60e39c0fe4619c|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Al Nassr – Al-Hilal Riyadh | Stream #4
-#EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp81.xyz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a50.azplay59.me/hls/streama270167/index.m3u8?cst=f665e87312d2687c4374fda2cc3cc186|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Al Nassr – Al-Hilal Riyadh | Stream #5
-#EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp81.xyz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a52.azplay59.me/hls/streama268668/index.m3u8?cst=e750b5ef195423495238e9c9cb9a8f5b|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Al Nassr – Al-Hilal Riyadh | Stream #6
-#EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp81.xyz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a90.azplay59.me/hls/streama270509/index.m3u8?cst=59f60c1ee5347a774fde9e1a9609c6a4|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Al Nassr – Al-Hilal Riyadh | Stream #7
-#EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp81.xyz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a94.azplay59.me/hls/streama270576/index.m3u8?cst=6b5973d4605f910bf075b86ec8d5bdd5|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Al Nassr – Al-Hilal Riyadh | Stream #8
-#EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp81.xyz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a120.azplay59.me/hls/streama270620/index.m3u8?cst=96f8927621f6e96e0be69b708b72dee2|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Al Nassr – Al-Hilal Riyadh | Stream #9
-#EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp81.xyz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a122.azplay59.me/hls/streama270939/index.m3u8?cst=f429455e335bca74ed77d7e90dedd384|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Al Nassr – Al-Hilal Riyadh | Stream #10
-#EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp81.xyz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a117.azplay59.me/hls/streama270961/index.m3u8?cst=cf8f8bef686a3860024311d1c115d5cb|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Al Nassr – Al-Hilal Riyadh | Stream #11
-#EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp81.xyz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a93.azplay59.me/hls/streama271192/index.m3u8?cst=6560ec043109cb93e98aecd4a7377cd2|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Al Nassr – Al-Hilal Riyadh | Stream #12
-#EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp81.xyz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a90.azplay59.me/hls/streama271208/index.m3u8?cst=71e0a0f53aae3dadb563fd18a4590731|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Al Nassr – Al-Hilal Riyadh | Stream #13
-#EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp81.xyz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a120.azplay59.me/hls/streama271763/index.m3u8?cst=a733ab27476f4b8a443c7b3eb23373c7|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Al Nassr – Al-Hilal Riyadh | Stream #14
-#EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp81.xyz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a115.azplay59.me/hls/streama272663/index.m3u8?cst=08fde7cba4d7f7e4138a78192411ee16|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Al Nassr – Al-Hilal Riyadh | Stream #15
-#EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp81.xyz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a114.azplay59.me/hls/streama272672/index.m3u8?cst=326f7caf1b65d8dc668029d632a73e9c|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Al Nassr – Al-Hilal Riyadh | Stream #16
-#EXTVLCOPT:http-referrer=https://emb.tvp81.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp81.xyz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a118.azplay59.me/hls/streama272804/index.m3u8?cst=9291a65f5cba89f8376e4d6314165e4c|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a94.azplay59.me/hls/streama271930/index.m3u8?cst=55b3a396c9a4439d795a83c108406695|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
