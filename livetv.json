@@ -1,73 +1,14 @@
 {
-  "last_updated": "Jan 01, 2027, 01:04 PM",
+  "last_updated": "Jan 01, 2027, 02:50 PM",
   "event_count": 242,
   "events": {
     "events": [
       {
-        "title": "Newcastle Jets – Wellington Phoenix",
+        "title": "Western Sydney – Macarthur",
         "sport": "Football",
         "sub_category": "Football",
         "status": "LIVE",
         "is_hot": true,
-        "slug": "newcastle-jets-wellington-phoenix",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2027, 12:00 PM",
-          "end_time_bst": "Jan 01, 2027, 03:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Newcastle Jets",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Wellington Phoenix",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a119.azplay59.me/hls/streama269484/index.m3u8?cst=87dc3b02e8665fc6e865badf75e84d6b",
-            "raw_link": "https://a119.azplay59.me/hls/streama269484/index.m3u8?cst=87dc3b02e8665fc6e865badf75e84d6b|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp81.xyz/",
-              "Origin": "https://emb.tvp81.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a118.azplay59.me/hls/streama272616/index.m3u8?cst=5fec9028d5de7faddd82269224d98429",
-            "raw_link": "https://a118.azplay59.me/hls/streama272616/index.m3u8?cst=5fec9028d5de7faddd82269224d98429|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp81.xyz/",
-              "Origin": "https://emb.tvp81.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #3",
-            "stream_type": "HLS",
-            "url": "https://a27.azplay59.me/hls/streama272617/index.m3u8?cst=bbb0ebe6bc3efee22ee62fff514b297b",
-            "raw_link": "https://a27.azplay59.me/hls/streama272617/index.m3u8?cst=bbb0ebe6bc3efee22ee62fff514b297b|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp81.xyz/",
-              "Origin": "https://emb.tvp81.xyz"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Western Sydney – Macarthur",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
         "slug": "western-sydney-macarthur",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -85,14 +26,26 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a27.azplay59.me/hls/streama269484/index.m3u8?cst=f48440b1bfd5711988cdd47b1e4e8965",
+            "raw_link": "https://a27.azplay59.me/hls/streama269484/index.m3u8?cst=f48440b1bfd5711988cdd47b1e4e8965|Referer=https://emb.tvp81.xyz/&Origin=https://emb.tvp81.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp81.xyz/",
+              "Origin": "https://emb.tvp81.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Bangladesh Police – Bashundhara Kings",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "bangladesh-police-bashundhara-kings",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -116,8 +69,8 @@
         "title": "Mohammedan – Brothers Union",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "mohammedan-brothers-union",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -138,11 +91,36 @@
         "channels": []
       },
       {
+        "title": "Arambagh – PWD SC",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "LIVE",
+        "is_hot": true,
+        "slug": "arambagh-pwd-sc",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 01, 2027, 02:30 PM",
+          "end_time_bst": "Jan 01, 2027, 05:30 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Arambagh",
+            "logo": null
+          },
+          "team_b": {
+            "name": "PWD SC",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Sagaing United – Yangon United",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "sagaing-united-yangon-united",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -338,12 +316,12 @@
         "channels": []
       },
       {
-        "title": "Southampton – Cardiff City",
+        "title": "West Bromwich Albion – Stoke City",
         "sport": "Football",
         "sub_category": "Football",
         "status": "UPCOMING",
         "is_hot": false,
-        "slug": "southampton-cardiff-city",
+        "slug": "west-bromwich-albion-stoke-city",
         "schedule": {
           "timezone": "BST (UTC+6)",
           "start_time_bst": "Jan 01, 2027, 09:00 PM",
@@ -351,11 +329,11 @@
         },
         "teams": {
           "team_a": {
-            "name": "Southampton",
+            "name": "West Bromwich Albion",
             "logo": null
           },
           "team_b": {
-            "name": "Cardiff City",
+            "name": "Stoke City",
             "logo": null
           }
         },
@@ -988,31 +966,6 @@
         "channels": []
       },
       {
-        "title": "West Bromwich Albion – Stoke City",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "west-bromwich-albion-stoke-city",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 01, 2027, 09:00 PM",
-          "end_time_bst": "Jan 02, 2027, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "West Bromwich Albion",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Stoke City",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Watford – Queens Park Rangers",
         "sport": "Football",
         "sub_category": "Football",
@@ -1056,6 +1009,31 @@
           },
           "team_b": {
             "name": "Charlton Athletic",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Southampton – Cardiff City",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "southampton-cardiff-city",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 01, 2027, 09:00 PM",
+          "end_time_bst": "Jan 02, 2027, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Southampton",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Cardiff City",
             "logo": null
           }
         },
