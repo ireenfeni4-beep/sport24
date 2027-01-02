@@ -1,6 +1,6 @@
 {
-  "last_updated": "Jan 02, 2027, 04:34 AM",
-  "event_count": 214,
+  "last_updated": "Jan 02, 2027, 06:51 AM",
+  "event_count": 217,
   "events": {
     "events": [
       {
@@ -5347,6 +5347,81 @@
           },
           "team_b": {
             "name": "Iguatu",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Operario FEC – Maringa",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "operario-fec-maringa",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 07, 2027, 05:30 AM",
+          "end_time_bst": "Jan 07, 2027, 08:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Operario FEC",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Maringa",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Fortaleza – Itapipoca",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "fortaleza-itapipoca",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 07, 2027, 05:30 AM",
+          "end_time_bst": "Jan 07, 2027, 08:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Fortaleza",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Itapipoca",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Central – Santa Cruz",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "central-santa-cruz",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 07, 2027, 05:30 AM",
+          "end_time_bst": "Jan 07, 2027, 08:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Central",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Santa Cruz",
             "logo": null
           }
         },
