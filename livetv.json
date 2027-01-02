@@ -1,5 +1,5 @@
 {
-  "last_updated": "Jan 02, 2027, 06:51 AM",
+  "last_updated": "Jan 02, 2027, 08:44 AM",
   "event_count": 217,
   "events": {
     "events": [
@@ -679,131 +679,6 @@
         "channels": []
       },
       {
-        "title": "Stockport – Burton Albion",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "stockport-burton-albion",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2027, 09:00 PM",
-          "end_time_bst": "Jan 03, 2027, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Stockport",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Burton Albion",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Plymouth Argyle – Luton Town",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "plymouth-argyle-luton-town",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2027, 09:00 PM",
-          "end_time_bst": "Jan 03, 2027, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Plymouth Argyle",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Luton Town",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Cambridge Utd – Mansfield Town",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "cambridge-utd-mansfield-town",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2027, 09:00 PM",
-          "end_time_bst": "Jan 03, 2027, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Cambridge Utd",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Mansfield Town",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Northampton Town – Bristol Rovers",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "northampton-town-bristol-rovers",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2027, 09:00 PM",
-          "end_time_bst": "Jan 03, 2027, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Northampton Town",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Bristol Rovers",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
-        "title": "Gillingham – Exeter City",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "gillingham-exeter-city",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2027, 09:00 PM",
-          "end_time_bst": "Jan 03, 2027, 12:00 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Gillingham",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Exeter City",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Sunderland – Hull City",
         "sport": "Football",
         "sub_category": "Football",
@@ -922,6 +797,131 @@
           },
           "team_b": {
             "name": "Ipswich Town",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Stockport – Burton Albion",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "stockport-burton-albion",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2027, 09:00 PM",
+          "end_time_bst": "Jan 03, 2027, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Stockport",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Burton Albion",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Plymouth Argyle – Luton Town",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "plymouth-argyle-luton-town",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2027, 09:00 PM",
+          "end_time_bst": "Jan 03, 2027, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Plymouth Argyle",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Luton Town",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Cambridge Utd – Mansfield Town",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "cambridge-utd-mansfield-town",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2027, 09:00 PM",
+          "end_time_bst": "Jan 03, 2027, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Cambridge Utd",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Mansfield Town",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Northampton Town – Bristol Rovers",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "northampton-town-bristol-rovers",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2027, 09:00 PM",
+          "end_time_bst": "Jan 03, 2027, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Northampton Town",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Bristol Rovers",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Gillingham – Exeter City",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "gillingham-exeter-city",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2027, 09:00 PM",
+          "end_time_bst": "Jan 03, 2027, 12:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Gillingham",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Exeter City",
             "logo": null
           }
         },
@@ -1504,31 +1504,6 @@
         "channels": []
       },
       {
-        "title": "Maccabi Petah Tikva – Beitar Jerusalem",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "maccabi-petah-tikva-beitar-jerusalem",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2027, 11:30 PM",
-          "end_time_bst": "Jan 03, 2027, 02:30 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Maccabi Petah Tikva",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Beitar Jerusalem",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Real Sociedad – Osasuna",
         "sport": "Football",
         "sub_category": "Football",
@@ -1547,6 +1522,31 @@
           },
           "team_b": {
             "name": "Osasuna",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Maccabi Petah Tikva – Beitar Jerusalem",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "maccabi-petah-tikva-beitar-jerusalem",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2027, 11:30 PM",
+          "end_time_bst": "Jan 03, 2027, 02:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Maccabi Petah Tikva",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Beitar Jerusalem",
             "logo": null
           }
         },
