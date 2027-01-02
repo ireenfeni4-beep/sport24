@@ -1,80 +1,8 @@
 {
-  "last_updated": "Jan 02, 2027, 02:41 PM",
-  "event_count": 233,
+  "last_updated": "Jan 02, 2027, 04:31 PM",
+  "event_count": 231,
   "events": {
     "events": [
-      {
-        "title": "Western Sydney – Adelaide United",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "western-sydney-adelaide-united",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2027, 01:00 PM",
-          "end_time_bst": "Jan 02, 2027, 04:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Western Sydney",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Adelaide United",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a119.azplay59.me/hls/streama268834/index.m3u8?cst=4ceb8e6cd02ef8d6bb469cb7294add31",
-            "raw_link": "https://a119.azplay59.me/hls/streama268834/index.m3u8?cst=4ceb8e6cd02ef8d6bb469cb7294add31|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp86.xyz/",
-              "Origin": "https://emb.tvp86.xyz"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Taichung Blue (W) – Taipei Bravo (W)",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "taichung-blue-w-taipei-bravo-w",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2027, 01:30 PM",
-          "end_time_bst": "Jan 02, 2027, 04:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Taichung Blue (W)",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Taipei Bravo (W)",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=s4T1fVCvd3M",
-            "raw_link": "https://www.youtube.com/watch?v=s4T1fVCvd3M|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
       {
         "title": "Abahani – Fortis",
         "sport": "Football",
@@ -133,52 +61,7 @@
           }
         },
         "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=XaOmtC6Do7M",
-            "raw_link": "https://www.youtube.com/watch?v=XaOmtC6Do7M|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Dhaka Wanderers – Rahmatganj",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "dhaka-wanderers-rahmatganj",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2027, 02:30 PM",
-          "end_time_bst": "Jan 02, 2027, 05:30 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Dhaka Wanderers",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Rahmatganj",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "YouTube Live #1",
-            "stream_type": "YouTube",
-            "url": "https://www.youtube.com/watch?v=O9CdfFgOrzE",
-            "raw_link": "https://www.youtube.com/watch?v=O9CdfFgOrzE|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-            }
-          }
-        ]
+        "channels": []
       },
       {
         "title": "Dhaka Wanderers Club – Rahmatganj",
@@ -230,21 +113,19 @@
         "logo": null,
         "channels": [
           {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a122.azplay59.me/hls/streama269484/index.m3u8?cst=9e7a7d05ef68bb35a91fa1981ee5fcd2",
-            "raw_link": "https://a122.azplay59.me/hls/streama269484/index.m3u8?cst=9e7a7d05ef68bb35a91fa1981ee5fcd2|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=Ebz3dmpem5E",
+            "raw_link": "https://www.youtube.com/watch?v=Ebz3dmpem5E|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp86.xyz/",
-              "Origin": "https://emb.tvp86.xyz"
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
             }
           },
           {
             "channel_name": "Stream #2",
             "stream_type": "HLS",
-            "url": "https://a51.azplay59.me/hls/streama271192/index.m3u8?cst=a291fc4031f720fa7a7c2813e7861b8b",
-            "raw_link": "https://a51.azplay59.me/hls/streama271192/index.m3u8?cst=a291fc4031f720fa7a7c2813e7861b8b|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "url": "https://a52.azplay59.me/hls/streama269484/index.m3u8?cst=77369ef9404f1321b5e1a3c1b274a1d6",
+            "raw_link": "https://a52.azplay59.me/hls/streama269484/index.m3u8?cst=77369ef9404f1321b5e1a3c1b274a1d6|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
               "Referer": "https://emb.tvp86.xyz/",
@@ -257,8 +138,8 @@
         "title": "Hanthawaddy United – Dagon",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "hanthawaddy-united-dagon",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -276,7 +157,17 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "YouTube Live #1",
+            "stream_type": "YouTube",
+            "url": "https://www.youtube.com/watch?v=fVPMUKayuPs",
+            "raw_link": "https://www.youtube.com/watch?v=fVPMUKayuPs|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+          }
+        ]
       },
       {
         "title": "Cagliari – Genoa",
@@ -297,6 +188,31 @@
           },
           "team_b": {
             "name": "Genoa",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "America SP U20 – Athletic Club U20",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "america-sp-u20-athletic-club-u20",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2027, 05:45 PM",
+          "end_time_bst": "Jan 02, 2027, 08:45 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "America SP U20",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Athletic Club U20",
             "logo": null
           }
         },
@@ -1929,31 +1845,6 @@
         "channels": []
       },
       {
-        "title": "Real Sociedad – Osasuna",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "real-sociedad-osasuna",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2027, 11:30 PM",
-          "end_time_bst": "Jan 03, 2027, 02:30 AM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Real Sociedad",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Osasuna",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Maccabi Petah Tikva – Beitar Jerusalem",
         "sport": "Football",
         "sub_category": "Football",
@@ -1972,6 +1863,31 @@
           },
           "team_b": {
             "name": "Beitar Jerusalem",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Real Sociedad – Osasuna",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "real-sociedad-osasuna",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2027, 11:30 PM",
+          "end_time_bst": "Jan 03, 2027, 02:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Real Sociedad",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Osasuna",
             "logo": null
           }
         },

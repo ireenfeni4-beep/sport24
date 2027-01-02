@@ -1,24 +1,12 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="Football", Western Sydney – Adelaide United | Stream #1
-#EXTVLCOPT:http-referrer=https://emb.tvp86.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp86.xyz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a119.azplay59.me/hls/streama268834/index.m3u8?cst=4ceb8e6cd02ef8d6bb469cb7294add31|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="" group-title="Football", Taichung Blue (W) – Taipei Bravo (W) | YouTube Live #1
-https://www.youtube.com/watch?v=s4T1fVCvd3M
 #EXTINF:-1 tvg-logo="" group-title="Football", Abahani – Fortis | YouTube Live #1
 https://www.youtube.com/watch?v=gvm89Kzf0aE
-#EXTINF:-1 tvg-logo="" group-title="Football", Shan United – Yangon City | YouTube Live #1
-https://www.youtube.com/watch?v=XaOmtC6Do7M
-#EXTINF:-1 tvg-logo="" group-title="Football", Dhaka Wanderers – Rahmatganj | YouTube Live #1
-https://www.youtube.com/watch?v=O9CdfFgOrzE
-#EXTINF:-1 tvg-logo="" group-title="Football", Sydney – Brisbane Roar | Stream #1
-#EXTVLCOPT:http-referrer=https://emb.tvp86.xyz/
-#EXTVLCOPT:http-origin=https://emb.tvp86.xyz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a122.azplay59.me/hls/streama269484/index.m3u8?cst=9e7a7d05ef68bb35a91fa1981ee5fcd2|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Sydney – Brisbane Roar | YouTube Live #1
+https://www.youtube.com/watch?v=Ebz3dmpem5E
 #EXTINF:-1 tvg-logo="" group-title="Football", Sydney – Brisbane Roar | Stream #2
 #EXTVLCOPT:http-referrer=https://emb.tvp86.xyz/
 #EXTVLCOPT:http-origin=https://emb.tvp86.xyz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://a51.azplay59.me/hls/streama271192/index.m3u8?cst=a291fc4031f720fa7a7c2813e7861b8b|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://a52.azplay59.me/hls/streama269484/index.m3u8?cst=77369ef9404f1321b5e1a3c1b274a1d6|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="" group-title="Football", Hanthawaddy United – Dagon | YouTube Live #1
+https://www.youtube.com/watch?v=fVPMUKayuPs
