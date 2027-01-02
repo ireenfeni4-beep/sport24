@@ -1,62 +1,14 @@
 {
-  "last_updated": "Jan 02, 2027, 10:44 AM",
-  "event_count": 217,
+  "last_updated": "Jan 02, 2027, 12:49 PM",
+  "event_count": 218,
   "events": {
     "events": [
-      {
-        "title": "Wellington Phoenix – Newcastle Jets",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "LIVE",
-        "is_hot": true,
-        "slug": "wellington-phoenix-newcastle-jets",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2027, 10:00 AM",
-          "end_time_bst": "Jan 02, 2027, 01:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Wellington Phoenix",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Newcastle Jets",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": [
-          {
-            "channel_name": "Stream #1",
-            "stream_type": "HLS",
-            "url": "https://a78.azplay59.me/hls/streama269436/index.m3u8?cst=adf770ded8841d677aa3b67090148879",
-            "raw_link": "https://a78.azplay59.me/hls/streama269436/index.m3u8?cst=adf770ded8841d677aa3b67090148879|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp86.xyz/",
-              "Origin": "https://emb.tvp86.xyz"
-            }
-          },
-          {
-            "channel_name": "Stream #2",
-            "stream_type": "HLS",
-            "url": "https://a49.azplay59.me/hls/streama269484/index.m3u8?cst=a29e0d8484af39f988c6f421e36db9e5",
-            "raw_link": "https://a49.azplay59.me/hls/streama269484/index.m3u8?cst=a29e0d8484af39f988c6f421e36db9e5|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-              "Referer": "https://emb.tvp86.xyz/",
-              "Origin": "https://emb.tvp86.xyz"
-            }
-          }
-        ]
-      },
       {
         "title": "Sydney – Brisbane Roar",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "sydney-brisbane-roar",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -74,14 +26,70 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a51.azplay59.me/hls/streama270465/index.m3u8?cst=be449caacde668cd83f837677c1071c1",
+            "raw_link": "https://a51.azplay59.me/hls/streama270465/index.m3u8?cst=be449caacde668cd83f837677c1071c1|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp86.xyz/",
+              "Origin": "https://emb.tvp86.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a85.azplay59.me/hls/streama272616/index.m3u8?cst=a2a6af2d210bb6e41423737f59c80790",
+            "raw_link": "https://a85.azplay59.me/hls/streama272616/index.m3u8?cst=a2a6af2d210bb6e41423737f59c80790|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp86.xyz/",
+              "Origin": "https://emb.tvp86.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #3",
+            "stream_type": "HLS",
+            "url": "https://a120.azplay59.me/hls/streama272617/index.m3u8?cst=4454590e23fc763f163714dcc654e4a4",
+            "raw_link": "https://a120.azplay59.me/hls/streama272617/index.m3u8?cst=4454590e23fc763f163714dcc654e4a4|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp86.xyz/",
+              "Origin": "https://emb.tvp86.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #4",
+            "stream_type": "HLS",
+            "url": "https://a120.azplay59.me/hls/streama271192/index.m3u8?cst=44af5e0353d381260a17c503ef12ba31",
+            "raw_link": "https://a120.azplay59.me/hls/streama271192/index.m3u8?cst=44af5e0353d381260a17c503ef12ba31|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp86.xyz/",
+              "Origin": "https://emb.tvp86.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #5",
+            "stream_type": "HLS",
+            "url": "https://a121.azplay59.me/hls/streama272804/index.m3u8?cst=f4e3b9a3d87a1c9b50ded9d2164dd3b6",
+            "raw_link": "https://a121.azplay59.me/hls/streama272804/index.m3u8?cst=f4e3b9a3d87a1c9b50ded9d2164dd3b6|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp86.xyz/",
+              "Origin": "https://emb.tvp86.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Canberra United – Melbourne Victory",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "canberra-united-melbourne-victory",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -99,14 +107,26 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a75.azplay59.me/hls/streama269484/index.m3u8?cst=a15d903202f3ab37ef480c2c023a6b9c",
+            "raw_link": "https://a75.azplay59.me/hls/streama269484/index.m3u8?cst=a15d903202f3ab37ef480c2c023a6b9c|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp86.xyz/",
+              "Origin": "https://emb.tvp86.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Western Sydney – Adelaide United",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "western-sydney-adelaide-united",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -124,7 +144,19 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a115.azplay59.me/hls/streama268834/index.m3u8?cst=16a5ce0eb3fbe79a011c6099035e07c0",
+            "raw_link": "https://a115.azplay59.me/hls/streama268834/index.m3u8?cst=16a5ce0eb3fbe79a011c6099035e07c0|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp86.xyz/",
+              "Origin": "https://emb.tvp86.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Taichung Blue (W) – Taipei Bravo (W)",
@@ -377,31 +409,6 @@
         "channels": []
       },
       {
-        "title": "Maccabi Haifa – Kiryat Shmona",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
-        "slug": "maccabi-haifa-kiryat-shmona",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Jan 02, 2027, 07:00 PM",
-          "end_time_bst": "Jan 02, 2027, 10:00 PM"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Maccabi Haifa",
-            "logo": null
-          },
-          "team_b": {
-            "name": "Kiryat Shmona",
-            "logo": null
-          }
-        },
-        "logo": null,
-        "channels": []
-      },
-      {
         "title": "Rayo Vallecano – Atletico Madrid",
         "sport": "Football",
         "sub_category": "Football",
@@ -420,6 +427,31 @@
           },
           "team_b": {
             "name": "Atletico Madrid",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Maccabi Haifa – Kiryat Shmona",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "maccabi-haifa-kiryat-shmona",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 02, 2027, 07:00 PM",
+          "end_time_bst": "Jan 02, 2027, 10:00 PM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Maccabi Haifa",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Kiryat Shmona",
             "logo": null
           }
         },
@@ -2952,6 +2984,31 @@
         "channels": []
       },
       {
+        "title": "Al-Hala – Al Tadamun Buri",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "al-hala-al-tadamun-buri",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2027, 10:00 PM",
+          "end_time_bst": "Jan 04, 2027, 01:00 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Al-Hala",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Al Tadamun Buri",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
         "title": "Lille – Strasbourg",
         "sport": "Football",
         "sub_category": "Football",
@@ -3170,6 +3227,31 @@
           },
           "team_b": {
             "name": "Reggiana",
+            "logo": null
+          }
+        },
+        "logo": null,
+        "channels": []
+      },
+      {
+        "title": "Al-Shabab Manama – Busaiteen",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "UPCOMING",
+        "is_hot": false,
+        "slug": "al-shabab-manama-busaiteen",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Jan 03, 2027, 10:30 PM",
+          "end_time_bst": "Jan 04, 2027, 01:30 AM"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Al-Shabab Manama",
+            "logo": null
+          },
+          "team_b": {
+            "name": "Busaiteen",
             "logo": null
           }
         },
