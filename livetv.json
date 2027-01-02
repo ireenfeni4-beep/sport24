@@ -1,5 +1,5 @@
 {
-  "last_updated": "Jan 02, 2027, 08:44 AM",
+  "last_updated": "Jan 02, 2027, 10:44 AM",
   "event_count": 217,
   "events": {
     "events": [
@@ -7,8 +7,8 @@
         "title": "Wellington Phoenix – Newcastle Jets",
         "sport": "Football",
         "sub_category": "Football",
-        "status": "UPCOMING",
-        "is_hot": false,
+        "status": "LIVE",
+        "is_hot": true,
         "slug": "wellington-phoenix-newcastle-jets",
         "schedule": {
           "timezone": "BST (UTC+6)",
@@ -26,7 +26,30 @@
           }
         },
         "logo": null,
-        "channels": []
+        "channels": [
+          {
+            "channel_name": "Stream #1",
+            "stream_type": "HLS",
+            "url": "https://a78.azplay59.me/hls/streama269436/index.m3u8?cst=adf770ded8841d677aa3b67090148879",
+            "raw_link": "https://a78.azplay59.me/hls/streama269436/index.m3u8?cst=adf770ded8841d677aa3b67090148879|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp86.xyz/",
+              "Origin": "https://emb.tvp86.xyz"
+            }
+          },
+          {
+            "channel_name": "Stream #2",
+            "stream_type": "HLS",
+            "url": "https://a49.azplay59.me/hls/streama269484/index.m3u8?cst=a29e0d8484af39f988c6f421e36db9e5",
+            "raw_link": "https://a49.azplay59.me/hls/streama269484/index.m3u8?cst=a29e0d8484af39f988c6f421e36db9e5|Referer=https://emb.tvp86.xyz/&Origin=https://emb.tvp86.xyz&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "https://emb.tvp86.xyz/",
+              "Origin": "https://emb.tvp86.xyz"
+            }
+          }
+        ]
       },
       {
         "title": "Sydney – Brisbane Roar",
